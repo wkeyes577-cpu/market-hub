@@ -29,12 +29,12 @@ def parse_release(text: str) -> dict:
     pct = r"\s*(?:%|percent)"
     sgn = r"([-+−–]?\d+(?:\.\d+)?)"
     # Form A/C: "Occupancy: 58.6% (-1.6%)" or "Occupancy: 57.8 percent (+1.0 percent)"
-    m = re.search(r"Occupancy:?\s*(\d{1,3}\.\d)" + pct + r"\s*\(" + sgn + pct + r"\)", text, re.I)
+    m = re.search(r"Occupancy\s*:?\s*(\d{1,3}\.\d)" + pct + r"\s*\(" + sgn + pct + r"\)", text, re.I)
     if m:
         out["occupancy"] = float(m.group(1))
         out["occupancy_yoy"] = float(m.group(2).replace("−", "-").replace("–", "-"))
     for key, label in (("adr", r"(?:\(ADR\)|\bADR)"), ("revpar", r"(?:\(RevPAR\)|\bRevPAR)")):
-        m = re.search(label + r":?\s*(?:US)?\$\s?([\d,]+\.\d{2})\s*\(" + sgn + pct + r"\)", text, re.I)
+        m = re.search(label + r"\s*:?\s*(?:US)?\$\s?([\d,]+\.\d{2})\s*\(" + sgn + pct + r"\)", text, re.I)
         if m:
             out[key] = _num(m.group(1))
             out[key + "_yoy"] = float(m.group(2).replace("−", "-").replace("–", "-"))
