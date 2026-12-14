@@ -1,6 +1,7 @@
 """News and brands tab: trade feeds plus Google News searches, tagged by market, brand and topic."""
 from __future__ import annotations
 
+import html
 import re
 import time
 from datetime import datetime, timedelta, timezone
@@ -48,7 +49,13 @@ def _mentions(item, market_id) -> bool:
 
 
 def _clean(s: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or "")).replace("\xa0", " ")).strip()
+
+
+def _summary(title: str, raw: str) -> str:
+    """Feed summary, or empty when it only repeats headlines (as Google News summaries do)."""
+    s = _clean(raw)
+    return "" if s[:40].lower() == (title or "")[:40].lower() else s[:280]
 
 
 def _entry_image(e):
@@ -95,7 +102,7 @@ def _fetch(url: str, source_name: str | None, status: Status, label: str):
             "link": e.get("link"),
             "source": src,
             "published": pub_iso,
-            "summary": _clean(e.get("summary", ""))[:280],
+            "summary": _summary(title, e.get("summary", "")),
             "image": current_image(_entry_image(e), title, pub_iso),
         })
     status.ok(label, f"{len(items)} items")

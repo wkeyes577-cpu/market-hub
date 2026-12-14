@@ -26,8 +26,8 @@ def _taken(meta) -> date | None:
 
 
 SKIP = re.compile(r"\b(hotel|resort|room|lobby|interior|suite|restaurant|menu|food|fish|bird|insect|flower|plant|"
-                  r"lizard|animal|portrait|selfie|logo|sign|map|car|truck|bus|train|nissan|gt-r|hq)\b|\(", re.I)
-SCENE = re.compile(r"skyline|downtown|beach|bay|river|riverwalk|street|avenue|bridge|capitol|monument|plaza|"
+                  r"lizard|animal|portrait|selfie|logo|sign|map|car|truck|bus|train|nissan|gt-r|hq|citizenm|marriott|hilton|hyatt|petsmart|station|store|shop|mall|gas|parking|construction|site|office|school|church|sculpture|statue|mural)\b|\(", re.I)
+SCENE = re.compile(r"skyline|downtown|beach|bay|river|riverwalk|street|avenue|bridge|capitol|monument|"
                    r"harbor|harbour|marina|panorama|aerial|night|sunset|sunrise|arch|mountain|pueblo|"
                    r"lighthouse|historic|cathedral|square|waterfront|city|view|coast|ocean|ski", re.I)
 

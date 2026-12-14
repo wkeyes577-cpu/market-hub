@@ -208,7 +208,7 @@ function renderEconomy() {
       <div class="label">${esc(i.name)} · <span title="${esc(i.why)}">${esc(i.freq)}</span></div>
       <div class="value">${nf(i.latest.value, i.unit === "index" && i.latest.value > 1000 ? 0 : i.unit.startsWith("k") ? 0 : 2)}<span class="small muted"> ${esc(i.unit)}</span></div>
       <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, goodUp[i.id] ?? true)} ${esc(i.change.label)}` : ""}</div>
-      <div class="recap">${esc(recap(i.name, i.latest.value, i.unit, i.change, i.unit === "index" && i.latest.value > 1000 ? 0 : 2))}</div>
+      <div class="recap">${esc(recap(i.name, i.latest.value, i.unit, i.change, (i.unit === "index" && i.latest.value > 1000) || /k/.test(i.unit || "") ? 0 : 2))}</div>
       <div class="sub">${esc(i.why)}</div>
       ${chartBox(spark(i.history, { unit: i.unit === "%" ? "%" : " " + i.unit, h: 110, cls: "chart" }), `${fdate(i.history?.[0]?.[0])} to ${fdate(i.latest.date)}`)}
       <div class="sub">${fdate(i.latest.date)} · <a href="${esc(i.source_url)}" target="_blank" rel="noopener">${esc(i.source)}</a> ${flag(i.check)}
