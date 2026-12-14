@@ -33,12 +33,19 @@ SCENE = re.compile(r"skyline|downtown|beach|bay|river|riverwalk|street|avenue|br
 
 
 def find_photo(query: str, cutoff: date, must: str):
-    time.sleep(1.5)  # Commons rate limit
-    r = get(API, params={
+    time.sleep(3)  # Commons rate limit
+    params = {
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"filetype:bitmap {query}", "gsrlimit": 40,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1200,
-    })
+    }
+    try:
+        r = get(API, params=params)
+    except Exception as e:  # noqa: BLE001
+        if "429" not in str(e):
+            raise
+        time.sleep(45)  # throttled: wait once, then try again
+        r = get(API, params=params)
     pages = sorted((r.json().get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 999))
     for p in pages:
         title = p.get("title", "")
