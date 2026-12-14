@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:38:38+00:00",
+ "updated": "2026-12-14T20:46:14+00:00",
  "sections": [
   {
    "section": "economy",
@@ -102,6 +102,106 @@
    ]
   },
   {
+   "section": "markets",
+   "items": [
+    {
+     "source": "BLS metro employment",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "QCEW 35055",
+     "ok": true,
+     "detail": "2026 Q2"
+    },
+    {
+     "source": "SeatGeek Austin, TX",
+     "ok": true,
+     "detail": "660"
+    },
+    {
+     "source": "SeatGeek San Antonio, TX",
+     "ok": true,
+     "detail": "404"
+    },
+    {
+     "source": "SeatGeek New York, NY",
+     "ok": true,
+     "detail": "6609"
+    },
+    {
+     "source": "SeatGeek Washington, DC",
+     "ok": true,
+     "detail": "1467"
+    },
+    {
+     "source": "SeatGeek Miami and Miami Beach, FL",
+     "ok": true,
+     "detail": "413"
+    },
+    {
+     "source": "SeatGeek Jupiter, FL",
+     "ok": true,
+     "detail": "318"
+    },
+    {
+     "source": "SeatGeek Taos, NM",
+     "ok": true,
+     "detail": "0"
+    },
+    {
+     "source": "SeatGeek Huntsville, AL",
+     "ok": true,
+     "detail": "132"
+    },
+    {
+     "source": "SeatGeek Los Cabos, Mexico",
+     "ok": true,
+     "detail": "0"
+    },
+    {
+     "source": "SeatGeek Puerto Escondido, Mexico",
+     "ok": true,
+     "detail": "0"
+    },
+    {
+     "source": "SeatGeek Scottsdale, AZ",
+     "ok": true,
+     "detail": "1424"
+    },
+    {
+     "source": "SeatGeek Nashville, TN",
+     "ok": true,
+     "detail": "798"
+    },
+    {
+     "source": "SeatGeek Charleston, SC",
+     "ok": true,
+     "detail": "266"
+    },
+    {
+     "source": "SeatGeek Aspen, CO",
+     "ok": true,
+     "detail": "76"
+    },
+    {
+     "source": "National Hurricane Center",
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "section": "brief",
+   "items": [
+    {
+     "source": "Daily brief",
+     "ok": true,
+     "detail": "57 candidates, fallback written"
+    }
+   ]
+  },
+  {
    "section": "news",
    "items": [
     {
@@ -152,7 +252,7 @@
     {
      "source": "Google News: New York, NY",
      "ok": true,
-     "detail": "48 items"
+     "detail": "49 items"
     },
     {
      "source": "Deal news: New York, NY",
@@ -302,7 +402,7 @@
     {
      "source": "Google News: Accor",
      "ok": true,
-     "detail": "54 items"
+     "detail": "52 items"
     },
     {
      "source": "Google News: Four Seasons",
@@ -312,7 +412,7 @@
     {
      "source": "Google News: Rosewood",
      "ok": true,
-     "detail": "56 items"
+     "detail": "58 items"
     },
     {
      "source": "Google News: Auberge Resorts",
@@ -327,7 +427,7 @@
     {
      "source": "Google News: Aman",
      "ok": true,
-     "detail": "36 items"
+     "detail": "35 items"
     },
     {
      "source": "Google News: 1 Hotels",
@@ -367,7 +467,7 @@
     {
      "source": "BBC World",
      "ok": true,
-     "detail": "25 items"
+     "detail": "26 items"
     },
     {
      "source": "Google News: global markets",
@@ -392,107 +492,7 @@
     {
      "source": "Google News: CRE finance",
      "ok": true,
-     "detail": "22 items"
-    }
-   ]
-  },
-  {
-   "section": "markets",
-   "items": [
-    {
-     "source": "BLS metro employment",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "QCEW 35055",
-     "ok": true,
-     "detail": "2026 Q2"
-    },
-    {
-     "source": "SeatGeek Austin, TX",
-     "ok": true,
-     "detail": "660"
-    },
-    {
-     "source": "SeatGeek San Antonio, TX",
-     "ok": true,
-     "detail": "404"
-    },
-    {
-     "source": "SeatGeek New York, NY",
-     "ok": true,
-     "detail": "6609"
-    },
-    {
-     "source": "SeatGeek Washington, DC",
-     "ok": true,
-     "detail": "1467"
-    },
-    {
-     "source": "SeatGeek Miami and Miami Beach, FL",
-     "ok": true,
-     "detail": "413"
-    },
-    {
-     "source": "SeatGeek Jupiter, FL",
-     "ok": true,
-     "detail": "318"
-    },
-    {
-     "source": "SeatGeek Taos, NM",
-     "ok": true,
-     "detail": "0"
-    },
-    {
-     "source": "SeatGeek Huntsville, AL",
-     "ok": true,
-     "detail": "132"
-    },
-    {
-     "source": "SeatGeek Los Cabos, Mexico",
-     "ok": true,
-     "detail": "0"
-    },
-    {
-     "source": "SeatGeek Puerto Escondido, Mexico",
-     "ok": true,
-     "detail": "0"
-    },
-    {
-     "source": "SeatGeek Scottsdale, AZ",
-     "ok": true,
-     "detail": "1424"
-    },
-    {
-     "source": "SeatGeek Nashville, TN",
-     "ok": true,
-     "detail": "798"
-    },
-    {
-     "source": "SeatGeek Charleston, SC",
-     "ok": true,
-     "detail": "266"
-    },
-    {
-     "source": "SeatGeek Aspen, CO",
-     "ok": true,
-     "detail": "76"
-    },
-    {
-     "source": "National Hurricane Center",
-     "ok": true,
-     "detail": ""
-    }
-   ]
-  },
-  {
-   "section": "brief",
-   "items": [
-    {
-     "source": "Daily brief",
-     "ok": true,
-     "detail": "57 candidates, fallback written"
+     "detail": "21 items"
     }
    ]
   },
@@ -502,42 +502,42 @@
     {
      "source": "Photo Austin, TX",
      "ok": true,
-     "detail": "2026-03-03"
+     "detail": "2025-03-23"
     },
     {
      "source": "Photo San Antonio, TX",
      "ok": true,
-     "detail": "2026-03-21"
+     "detail": "2026-01-10"
     },
     {
      "source": "Photo New York, NY",
      "ok": true,
-     "detail": "2026-04-17"
+     "detail": "no current photo; colored panel shown"
     },
     {
      "source": "Photo Washington, DC",
-     "ok": true,
-     "detail": "2025-07-31"
-    },
-    {
-     "source": "Photo Miami and Miami Beach, FL",
-     "ok": true,
-     "detail": "2025-04-18"
-    },
-    {
-     "source": "Photo Jupiter, FL",
-     "ok": true,
-     "detail": "2026-10-30"
-    },
-    {
-     "source": "Photo Taos, NM",
      "ok": false,
      "detail": "HTTP 429"
     },
     {
-     "source": "Photo Huntsville, AL",
+     "source": "Photo Miami and Miami Beach, FL",
+     "ok": false,
+     "detail": "HTTP 429"
+    },
+    {
+     "source": "Photo Jupiter, FL",
      "ok": true,
-     "detail": "2025-09-14"
+     "detail": "no current photo; colored panel shown"
+    },
+    {
+     "source": "Photo Taos, NM",
+     "ok": true,
+     "detail": "no current photo; colored panel shown"
+    },
+    {
+     "source": "Photo Huntsville, AL",
+     "ok": false,
+     "detail": "HTTP 429"
     },
     {
      "source": "Photo Los Cabos, Mexico",
@@ -546,18 +546,18 @@
     },
     {
      "source": "Photo Puerto Escondido, Mexico",
+     "ok": true,
+     "detail": "no current photo; colored panel shown"
+    },
+    {
+     "source": "Photo Scottsdale, AZ",
      "ok": false,
      "detail": "HTTP 429"
     },
     {
-     "source": "Photo Scottsdale, AZ",
-     "ok": true,
-     "detail": "2025-05-08"
-    },
-    {
      "source": "Photo Nashville, TN",
-     "ok": true,
-     "detail": "2026-02-24"
+     "ok": false,
+     "detail": "HTTP 429"
     },
     {
      "source": "Photo Charleston, SC",

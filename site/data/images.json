@@ -1,1 +1,23 @@
-{"cutoff": "2024-12-14", "markets": {}}
+{
+ "cutoff": "2024-12-14",
+ "markets": {
+  "austin": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Austin_Texas_Skyline.jpg/1280px-Austin_Texas_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_Texas_Skyline.jpg",
+   "taken": "2025-03-23",
+   "credit": "Comrade Goose",
+   "license": "CC BY 4.0",
+   "title": "Austin Texas Skyline.jpg",
+   "checked": "2026-12-14"
+  },
+  "san_antonio": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/San_Antonio_Skyline_2026.jpg/1280px-San_Antonio_Skyline_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Antonio_Skyline_2026.jpg",
+   "taken": "2026-01-10",
+   "credit": "Medialecent",
+   "license": "CC BY 4.0",
+   "title": "San Antonio Skyline 2026.jpg",
+   "checked": "2026-12-14"
+  }
+ }
+}
