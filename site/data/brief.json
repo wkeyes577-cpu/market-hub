@@ -101,47 +101,9 @@
     "source": "HousingWire"
    }
   ],
-  "hotels": [
-   {
-    "text": "U.S. RevPAR rose 3.8% to $95.32 in the week ending Dec. 5, led by a 2.8% gain in ADR."
-   },
-   {
-    "text": "The luxury pipeline hit a record 108 projects in Q3, up 14% year over year."
-   },
-   {
-    "text": "Air travel averaged 2.22 million TSA screenings a day, down 2.8% from the prior week."
-   }
-  ],
-  "markets": [
-   {
-    "text": "Austin: 1 Hotel Austin opens as the city's newest luxury hotel.",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
-    "source": "The Points Guy"
-   },
-   {
-    "text": "San Antonio: El Tropicano hotel has reopened with a new look.",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzZIVlZXc21sLWdXbWkwS0lKYU5wTnlEWUdfSzBTX2tiRmQzTnZlaWRYdnBNR2V2MHg2eHhXeE41eUEwZTR2aDBSdzZoZ05vZ19TdGdrWEt2VExVRk5wRGEzdW5ib203TFN4cUdFRHU1bi1teDhTN3B5RUVpQVJ0MFRFeWZKMVlHZ3RVam5QeXhVSWF0U3I1RjBsOGRZX2pNVDV0QmFfSHY1dTA?oc=5",
-    "source": "San Antonio Express-News"
-   },
-   {
-    "text": "Most live events in the next 90 days: New York 6,609, Washington 1,467, Austin 660."
-   }
-  ],
   "emerging": [
    {
     "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "news": [
-   {
-    "text": "Los Cabos hotel occupancy is rising as the peso weakens.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
-    "source": "Cabo Sun"
-   },
-   {
-    "text": "1 Hotel Austin opens as the city's newest luxury hotel.",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
-    "source": "The Points Guy"
    }
   ],
   "experiences": [
@@ -167,6 +129,21 @@
     "text": "The Supreme Court left in place state laws requiring the Ten Commandments in public schools.",
     "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
     "source": "NPR"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. RevPAR rose 3.8% to $95.32 in the week ending Dec. 5, led by a 2.8% gain in ADR."
+   },
+   {
+    "text": "Los Cabos hotel occupancy is rising as the peso weakens.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
+    "source": "Cabo Sun"
+   },
+   {
+    "text": "Austin: 1 Hotel Austin opens as the city's newest luxury hotel.",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+    "source": "The Points Guy"
    }
   ]
  }

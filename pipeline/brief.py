@@ -152,6 +152,11 @@ def tab_facts(hosp):
         ex_f.append({"text": "Signature events in the next 3 months: " + "; ".join(f"{e if isinstance(e, str) else e.get('name')} ({n})" for n, e in up[:4]) + "."})
     f["experiences"] = ex_f
 
+    # Hospitality real estate tab combines hotel performance, core markets and hotel news.
+    f["hosp"] = hot_f[:1] + f["news"][:1] + mk_f[:1] + hot_f[1:] + mk_f[1:] + f["news"][1:]
+    for k in ("hotels", "markets", "news"):
+        f.pop(k, None)
+
     wl = []
     for sec in ("us_top", "world", "markets"):
         items = sorted(world.get(sec, {}).get("items", []), key=lambda it: (it.get("impact", 0), it.get("published") or ""), reverse=True)

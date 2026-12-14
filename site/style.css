@@ -125,7 +125,7 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 40px; font-size: 12p
 body[data-tab="today"] { --accent: var(--c-today); }
 body[data-tab="world"] { --accent: var(--c-world); }
 body[data-tab="economy"] { --accent: var(--c-economy); }
-body[data-tab="hotels"] { --accent: var(--c-hotels); }
+body[data-tab="hosp"] { --accent: var(--c-hotels); }
 body[data-tab="markets"] { --accent: var(--c-markets); }
 body[data-tab="emerging"] { --accent: var(--c-emerging); }
 body[data-tab="news"] { --accent: var(--c-news); }
@@ -188,3 +188,8 @@ details.chartbox > summary span { color: var(--text-primary); }
 .bulletin a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 2px; }
 .card.fed { border-top-color: var(--accent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 8%, transparent), transparent 60%); }
 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+
+/* Hospitality real estate tab: section jump bar */
+.sticky-jump { margin-top: 12px; }
+#tab-hosp > div[id] { scroll-margin-top: 12px; }
+#watch-list { scroll-margin-top: 12px; }

@@ -348,7 +348,7 @@ function marketCard(c) {
     ${le ? `<p class="small"><b>${ni(le.total_90d)}</b> events (${ni(le.split_90d.concert)} concerts, ${ni(le.split_90d.sports)} sports, ${ni(le.split_90d.theater)} theater)${le.vs_4w_pct != null ? ` · ${delta(le.vs_4w_pct)} vs 4 weeks ago` : ""}</p>
       ${(le.top_30d || []).length ? `<ul class="small" style="padding-left:18px;margin:4px 0">${le.top_30d.slice(0, 5).map((e) => `<li>${fdate(e.date)}: <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></li>`).join("")}</ul>` : ""}
       <p class="muted small">SeatGeek</p>` : `<p class="empty small">Not available.</p>`}
-    <h3 style="margin-top:12px">Hotel performance</h3>${perf || `<p class="empty small">${["new_york", "miami", "washington_dc"].includes(c.id) ? "See CoStar weekly top-25 notes on the Hotels tab." : "No monthly figure entered yet."}</p>`}
+    <h3 style="margin-top:12px">Hotel performance</h3>${perf || `<p class="empty small">${["new_york", "miami", "washington_dc"].includes(c.id) ? "See the CoStar weekly top-25 notes in U.S. hotel performance above." : "No monthly figure entered yet."}</p>`}
     <h3 style="margin-top:12px">Local jobs</h3>${jobsHtml}
     <h3 style="margin-top:12px">News</h3>${newsList(c.news, 4)}
     ${(c.deals || []).length ? `<h3 style="margin-top:12px">Deal news</h3>${newsList(c.deals, 3)}` : ""}
@@ -361,7 +361,7 @@ function renderMarkets() {
     <h2>Core markets</h2>
     <div class="toolbar">${core.map((c) => `<button data-jump="m-${esc(c.id)}">${esc(c.name.split(",")[0])}</button>`).join("")}</div>
     <div class="grid g-cards">${core.map(marketCard).join("") || `<p class="empty">No market data yet.</p>`}</div>
-    <h2>Watch list</h2>
+    <h2 id="watch-list">Watch list</h2>
     <div class="grid g-cards">${(m.watch || []).map((w) => `<div class="card"><h3>${esc(w.name)}</h3>
       ${w.live_events ? `<p class="small">${ni(w.live_events.total_90d)} live events in the next 90 days</p>` : ""}${newsList(w.news, 3)}${(w.deals || []).length ? `<h3>Deal news</h3>${newsList(w.deals, 2)}` : ""}</div>`).join("")}</div>`;
   $("#tab-markets").querySelectorAll("[data-jump]").forEach((b) => b.addEventListener("click", () => document.getElementById(b.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" })));
@@ -462,6 +462,9 @@ function showTab(name) {
   for (const fn of [renderStatus, renderToday, renderWorld, renderEconomy, renderCre, renderHotels, renderMarkets, renderEmerging, renderNews, renderExperiences]) {
     try { fn(); } catch (err) { console.error(fn.name, err); }
   }
-  const h = location.hash.slice(1);
+  document.querySelectorAll("[data-jumpto]").forEach((b) => b.addEventListener("click", () =>
+    document.getElementById(b.dataset.jumpto)?.scrollIntoView({ behavior: "smooth", block: "start" })));
+  const OLD = { hotels: "hosp", markets: "hosp", news: "hosp" };
+  const h = OLD[location.hash.slice(1)] || location.hash.slice(1);
   showTab(h && document.getElementById("tab-" + h) ? h : "today");
 })();
