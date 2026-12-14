@@ -8,6 +8,7 @@ import traceback
 import brands
 import brief
 import economy
+import cre
 import emerging
 import hotels
 import images
@@ -16,7 +17,7 @@ import news
 import worldnews
 from common import CONFIG, DATA, now_iso, write_json
 
-MODULES = [("news", news), ("worldnews", worldnews), ("economy", economy), ("hotels", hotels),
+MODULES = [("news", news), ("worldnews", worldnews), ("economy", economy), ("cre", cre), ("hotels", hotels),
            ("brands", brands), ("markets", markets), ("images", images), ("emerging", emerging),
            ("brief", brief)]
 

@@ -1,4 +1,4 @@
-"""U.S. and world news tab, plus commercial real estate headlines used by the daily brief."""
+"""U.S. and world news tab."""
 from __future__ import annotations
 
 import re
@@ -28,10 +28,6 @@ SECTIONS = [
     ]),
     ("mexico", "Mexico", [
         ("Google News: Mexico", "gn:Mexico (economy OR peso OR tourism OR Banxico OR Sheinbaum) when:3d", None),
-    ]),
-    ("cre", "Commercial real estate", [
-        ("Google News: commercial real estate", "gn:\"commercial real estate\" when:2d", None),
-        ("Google News: CRE finance", "gn:(CMBS OR \"cap rates\" OR \"office loans\" OR \"real estate lending\") when:3d", None),
     ]),
 ]
 

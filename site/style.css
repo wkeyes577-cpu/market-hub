@@ -110,14 +110,14 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 40px; font-size: 12p
 /* ---------- V1.1: color system ---------- */
 :root {
   --c-today: #257de0; --c-world: #ec4647; --c-economy: #00b894; --c-hotels: #f47230;
-  --c-markets: #6a4ce2; --c-emerging: #008a17; --c-news: #ee7fac;
+  --c-markets: #6a4ce2; --c-emerging: #008a17; --c-news: #ee7fac; --c-cre: #a0622d; --c-experiences: #c99a06;
   --cat-hospitality: #257de0; --cat-cre: #f47230; --cat-us: #00b894; --cat-global: #6a4ce2;
   --header-bg: #0f1b2d; --header-ink: #f4f6fa; --header-muted: #9fb0c8;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --c-today: #338ced; --c-world: #eb6263; --c-economy: #00a888; --c-hotels: #e76624;
-    --c-markets: #9887ef; --c-emerging: #0aac23; --c-news: #e24d8b;
+    --c-markets: #9887ef; --c-emerging: #0aac23; --c-news: #e24d8b; --c-cre: #c58149; --c-experiences: #e0b021;
     --cat-hospitality: #338ced; --cat-cre: #e76624; --cat-us: #00a888; --cat-global: #9887ef;
     --header-bg: #0b1320; --header-ink: #efefef; --header-muted: #8b9ab0;
   }
@@ -129,6 +129,8 @@ body[data-tab="hotels"] { --accent: var(--c-hotels); }
 body[data-tab="markets"] { --accent: var(--c-markets); }
 body[data-tab="emerging"] { --accent: var(--c-emerging); }
 body[data-tab="news"] { --accent: var(--c-news); }
+body[data-tab="cre"] { --accent: var(--c-cre); }
+body[data-tab="experiences"] { --accent: var(--c-experiences); }
 header.top { background: var(--header-bg); border-bottom: 3px solid var(--accent); }
 .brand h1 { color: var(--header-ink); }
 header.top .muted { color: var(--header-muted); }
@@ -175,3 +177,14 @@ details.chartbox > summary span { color: var(--text-primary); }
 .hero .credit a { color: #fff; }
 .lead-story img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 8px; background: var(--chip); }
 .lead-story .hl { font-weight: 600; font-size: 15px; }
+
+/* V1.2: tab bulletin, Fed card, calendar dots */
+#bulletin:empty { display: none; }
+.bulletin { background: var(--surface-1); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  border-radius: 10px; padding: 10px 16px; margin: 16px 0 4px; }
+.bulletin-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.bulletin ul { margin: 6px 0 2px; padding-left: 18px; }
+.bulletin li { margin: 3px 0; line-height: 1.45; }
+.bulletin a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 2px; }
+.card.fed { border-top-color: var(--accent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 8%, transparent), transparent 60%); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }

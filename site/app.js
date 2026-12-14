@@ -144,7 +144,7 @@ function renderToday() {
     <div class="card"><h3>More hotel headlines</h3>${newsList(coreNews, 5)}</div>
     <div class="card"><h3>Experiences score, core markets</h3>
       ${scored.length ? `<table><tr><th>Market</th><th class="num">Score</th><th style="width:40%"></th></tr>${scored.map((c) => `<tr><td>${esc(c.name)}</td><td class="num">${c.experiences.score}</td><td><div class="bar"><span style="width:${c.experiences.score}%"></span></div></td></tr>`).join("")}</table>
-      <p class="muted small">0 to 100, relative to the other core markets. Based on ${scored[0].experiences.coverage_pct}% of the planned inputs; see the Markets tab.</p>` : `<p class="empty">Not calculated yet.</p>`}
+      <p class="muted small">0 to 100, relative to the other core markets. Based on ${scored[0].experiences.coverage_pct}% of the planned inputs; see the Experiences tab.</p>` : `<p class="empty">Not calculated yet.</p>`}
     </div>
   </div>
   <div class="card" style="margin-top:12px"><h3>Biggest events in core markets, next 30 days</h3>
@@ -181,10 +181,8 @@ function briefHtml() {
 }
 
 /* ---------- U.S. and world ---------- */
-function renderWorld() {
-  const secs = D.worldnews?.sections || {};
-  const order = ["us_top", "us_economy", "world", "markets", "mexico", "cre"];
-  $("#tab-world").innerHTML = order.filter((k) => secs[k]).map((k) => {
+function newsSections(secs, order) {
+  return order.filter((k) => secs[k]).map((k) => {
     const items = secs[k].items || [];
     const lead = items.find((i) => i.image) || items[0];
     const rest = items.filter((i) => i !== lead);
@@ -196,24 +194,98 @@ function renderWorld() {
           ${lead.summary ? `<p class="small">${esc(lead.summary)}</p>` : ""}` : `<p class="empty">No stories.</p>`}</div>
         <div class="card">${newsList(rest, 7)}</div>
       </div>`;
-  }).join("") || `<p class="empty">News not loaded yet.</p>`;
+  }).join("");
+}
+function renderWorld() {
+  $("#tab-world").innerHTML = newsSections(D.worldnews?.sections || {}, ["us_top", "us_economy", "world", "markets", "mexico"])
+    || `<p class="empty">News not loaded yet.</p>`;
+}
+
+/* ---------- Tab bulletins ---------- */
+function bulletinHtml(tab) {
+  const b = D.brief?.bulletins?.[tab];
+  if (tab === "today" || !b || !b.length) return "";
+  const ai = D.brief.generator === "claude";
+  return `<div class="bulletin"><div class="bulletin-head"><b>Bulletin</b>
+      <span class="muted small">${ai ? "Written by Claude" : "Auto summary"} · ${fdate(D.brief.date)}</span></div>
+    <ul>${b.slice(0, 3).map((x) => `<li>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.text)}</a>${x.source ? ` <span class="muted small">· ${esc(x.source)}</span>` : ""}` : esc(x.text)}</li>`).join("")}</ul></div>`;
 }
 
 /* ---------- Economy ---------- */
-function renderEconomy() {
-  const inds = D.economy?.indicators || [];
-  const goodUp = { DGS10: false, SOFR: false, DFF: false, BAMLH0A0HYM2: false, CPIAUCSL: false, CPILFESL: false, CUSR0000SEHB: true, UNRATE: false };
-  $("#tab-economy").innerHTML = `<h2>Economy</h2><div class="grid g-cards">${inds.map((i) => i.error ? `<div class="card"><h3>${esc(i.name)}</h3><p class="empty">Not available today.</p></div>` : `
-    <div class="card tile">
+const GOOD_UP = { DGS2: false, DGS5: false, DGS10: false, DGS30: false, SOFR: false, DFF: false, DPRIME: false, MORTGAGE30US: false,
+  BAMLH0A0HYM2: false, CPIAUCSL: false, CPILFESL: false, CUSR0000SEHB: true, UNRATE: false, DRCRELEXFACBS: false, SUBLPDRCSN: false };
+function indicatorCard(i) {
+  if (i.error || !i.latest) return `<div class="card"><h3>${esc(i.name)}</h3><p class="empty">Not available today.</p></div>`;
+  const digits = (i.unit === "index" && i.latest.value > 1000) || /^(k|\$ mn)/.test(i.unit || "") ? 0 : 2;
+  const unitTxt = i.unit === "$" ? "" : i.unit;
+  return `<div class="card tile">
       <div class="label">${esc(i.name)} · <span title="${esc(i.why)}">${esc(i.freq)}</span></div>
-      <div class="value">${nf(i.latest.value, i.unit === "index" && i.latest.value > 1000 ? 0 : i.unit.startsWith("k") ? 0 : 2)}<span class="small muted"> ${esc(i.unit)}</span></div>
-      <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, goodUp[i.id] ?? true)} ${esc(i.change.label)}` : ""}</div>
-      <div class="recap">${esc(recap(i.name, i.latest.value, i.unit, i.change, (i.unit === "index" && i.latest.value > 1000) || /k/.test(i.unit || "") ? 0 : 2))}</div>
+      <div class="value">${i.unit === "$" ? "$" : ""}${nf(i.latest.value, digits)}<span class="small muted"> ${esc(unitTxt)}</span></div>
+      <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, GOOD_UP[i.id] ?? true)} ${esc(i.change.label)}` : ""}</div>
+      <div class="recap">${esc(recap(i.name, i.latest.value, unitTxt, i.change, digits))}</div>
       <div class="sub">${esc(i.why)}</div>
-      ${chartBox(spark(i.history, { unit: i.unit === "%" ? "%" : " " + i.unit, h: 110, cls: "chart" }), `${fdate(i.history?.[0]?.[0])} to ${fdate(i.latest.date)}`)}
+      ${chartBox(spark(i.history, { unit: i.unit === "%" ? "%" : " " + unitTxt, h: 110, cls: "chart" }), `${fdate(i.history?.[0]?.[0])} to ${fdate(i.latest.date)}`)}
       <div class="sub">${fdate(i.latest.date)} · <a href="${esc(i.source_url)}" target="_blank" rel="noopener">${esc(i.source)}</a> ${flag(i.check)}
       ${i.check?.status === "independent" ? `<br>${esc(i.check.source)}: ${nf(i.check.value)}%` : ""}</div>
-    </div>`).join("")}</div>`;
+    </div>`;
+}
+const RATE_ORDER = ["DGS2", "DGS5", "DGS10", "DGS30", "T10Y2Y", "SOFR", "DFF", "DPRIME", "MORTGAGE30US"];
+function renderEconomy() {
+  const inds = D.economy?.indicators || [];
+  const fed = inds.find((i) => i.id === "FEDTARGET");
+  const rates = RATE_ORDER.map((id) => inds.find((i) => i.id === id)).filter(Boolean);
+  const other = inds.filter((i) => i.group !== "rates");
+  const fedCard = fed?.range ? `<div class="card tile fed">
+      <div class="label">Fed funds target range · set by the Fed</div>
+      <div class="value">${nf(fed.range[0])}–${nf(fed.range[1])}<span class="small muted"> %</span></div>
+      ${fed.next_meeting ? `<div class="recap">Next Fed meeting: <b>${esc(fed.next_meeting.label)}</b></div>` : ""}
+      ${fed.last_move ? `<div class="sub">Last change: ${fdate(fed.last_move)}</div>` : ""}
+      <div class="sub">${esc(fed.why)} · <a href="${esc(fed.source_url)}" target="_blank" rel="noopener">FRED</a>${fed.next_meeting ? ` · <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Fed calendar</a>` : ""}</div>
+    </div>` : "";
+  $("#tab-economy").innerHTML = `<h2>Interest rates</h2>
+    <div class="grid g-cards">${fedCard}${rates.map(indicatorCard).join("")}</div>
+    <h2>Economy</h2><div class="grid g-cards">${other.map(indicatorCard).join("")}</div>`;
+}
+
+/* ---------- Commercial real estate ---------- */
+function renderCre() {
+  const c = D.cre || {};
+  $("#tab-cre").innerHTML = `<h2>Industry indicators</h2>
+    <div class="grid g-cards">${(c.indicators || []).map(indicatorCard).join("") || `<p class="empty">Not loaded yet.</p>`}</div>
+    ${newsSections(c.sections || {}, ["top", "deals", "lending", "sectors"])}`;
+}
+
+/* ---------- Experiences ---------- */
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function renderExperiences() {
+  const m = D.markets || {};
+  const core = m.core || [];
+  const parts = ["signature", "live_events", "luxury", "new_experiences", "search"];
+  const w = m.weights || {};
+  const ranked = [...core].sort((a, b) => (b.experiences?.score ?? -1) - (a.experiences?.score ?? -1));
+  const cell = (p) => p?.score == null ? `<td class="num muted">–</td>` : `<td class="num">${p.score}</td>`;
+  const now = new Date().getMonth();
+  const next3 = [now, (now + 1) % 12, (now + 2) % 12];
+  const cal = core.flatMap((c) => (c.signature_events || []).map((e) => ({ market: c.name.split(",")[0], ...e })));
+  const soon = cal.filter((e) => e.months.some((mo) => next3.includes(mo - 1)));
+  const allLive = [...core, ...(m.watch || [])].filter((c) => c.live_events).sort((a, b) => b.live_events.total_90d - a.live_events.total_90d);
+  $("#tab-experiences").innerHTML = `<h2>Experiences score</h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Market</th><th class="num">Score</th><th style="width:22%"></th>${parts.map((p) => `<th class="num">${PART_NAMES[p]} <span class="muted">(${w[p] ?? ""}%)</span></th>`).join("")}</tr>
+      ${ranked.map((c, i) => { const ex = c.experiences || {}; const byPart = Object.fromEntries((ex.parts || []).map((p) => [p.part, p]));
+        return `<tr><td>${i + 1}</td><td>${esc(c.name)}</td><td class="num"><b>${ex.score ?? "–"}</b></td><td><div class="bar"><span style="width:${ex.score || 0}%"></span></div></td>${parts.map((p) => cell(byPart[p])).join("")}</tr>`; }).join("")}
+    </table>
+    <p class="muted small">Each part is scaled 0 to 100 against the other core markets, then weighted. Parts shown as – are not available yet, so the rest are re-weighted (coverage ${ranked[0]?.experiences?.coverage_pct ?? "–"}%). Signature events: major recurring draws in season. Live event volume: SeatGeek events in the next 90 days per resident. New experiences: openings named in recent local news.</p></div>
+    <h2>Signature events, next 3 months</h2>
+    <div class="card">${soon.length ? `<table><tr><th>Market</th><th>Event</th><th>Months</th></tr>${soon.map((e) => `<tr><td>${esc(e.market)}</td><td>${esc(e.name)}</td><td>${e.months.map((mo) => MONTHS[mo - 1]).join(", ")}</td></tr>`).join("")}</table>` : `<p class="empty">None in the next 3 months.</p>`}</div>
+    <h2>Signature events calendar</h2>
+    <div class="card"><table class="small"><tr><th>Market</th><th>Event</th>${MONTHS.map((mo) => `<th class="num">${mo}</th>`).join("")}</tr>
+      ${cal.map((e) => `<tr><td>${esc(e.market)}</td><td>${esc(e.name)}</td>${MONTHS.map((_, k) => `<td class="num">${e.months.includes(k + 1) ? `<span class="dot" title="${MONTHS[k]}"></span>` : ""}</td>`).join("")}</tr>`).join("")}</table></div>
+    <h2>Live events, next 90 days</h2>
+    <div class="card"><table><tr><th>Market</th><th class="num">Events</th><th class="num">Concerts</th><th class="num">Sports</th><th class="num">Theater</th><th>Top event, next 30 days</th></tr>
+      ${allLive.map((c) => { const le = c.live_events, t = (le.top_30d || [])[0];
+        return `<tr><td>${esc(c.name)}${m.watch?.includes(c) ? ` <span class="muted small">watch list</span>` : ""}</td><td class="num"><b>${ni(le.total_90d)}</b></td><td class="num">${ni(le.split_90d?.concert)}</td><td class="num">${ni(le.split_90d?.sports)}</td><td class="num">${ni(le.split_90d?.theater)}</td><td class="small">${t ? `${fdate(t.date)}: <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>` : ""}</td></tr>`; }).join("")}
+    </table><p class="muted small">SeatGeek</p></div>`;
 }
 
 /* ---------- Hotels and travel ---------- */
@@ -270,7 +342,7 @@ function marketCard(c) {
       <div><h3>${esc(c.name)}</h3><div class="muted small">${esc(c.hesperus)}</div><div class="muted small">Airports: ${esc(c.airports.join(", "))}</div></div>
       <div style="text-align:right"><div class="score">${ex.score ?? "–"}</div><div class="muted small">Experiences score</div></div>
     </div>
-    <table class="parts" style="margin-top:8px">${(ex.parts || []).map((p) => `<tr><td>${PART_NAMES[p.part]} <span class="muted">(${p.weight}%)</span></td><td style="width:45%">${p.score == null ? `<span class="muted">not yet available</span>` : `<div class="bar"><span style="width:${p.score}%"></span></div>`}</td><td class="num">${p.score ?? ""}</td></tr>`).join("")}</table>
+    <p class="small" style="margin:6px 0 0"><a href="#experiences" data-goto="experiences">See the score breakdown on the Experiences tab</a></p>
     ${(ex.upcoming_signature || []).length ? `<p class="small"><b>Signature events, next 3 months:</b> ${ex.upcoming_signature.map(esc).join("; ")}</p>` : ""}
     <h3 style="margin-top:12px">Live events, next 90 days</h3>
     ${le ? `<p class="small"><b>${ni(le.total_90d)}</b> events (${ni(le.split_90d.concert)} concerts, ${ni(le.split_90d.sports)} sports, ${ni(le.split_90d.theater)} theater)${le.vs_4w_pct != null ? ` · ${delta(le.vs_4w_pct)} vs 4 weeks ago` : ""}</p>
@@ -289,7 +361,6 @@ function renderMarkets() {
     <h2>Core markets</h2>
     <div class="toolbar">${core.map((c) => `<button data-jump="m-${esc(c.id)}">${esc(c.name.split(",")[0])}</button>`).join("")}</div>
     <div class="grid g-cards">${core.map(marketCard).join("") || `<p class="empty">No market data yet.</p>`}</div>
-    <p class="muted small">Experiences score: each part is scaled 0 to 100 against the other core markets, then weighted. Parts marked "not yet available" are left out and the rest are re-weighted.</p>
     <h2>Watch list</h2>
     <div class="grid g-cards">${(m.watch || []).map((w) => `<div class="card"><h3>${esc(w.name)}</h3>
       ${w.live_events ? `<p class="small">${ni(w.live_events.total_90d)} live events in the next 90 days</p>` : ""}${newsList(w.news, 3)}${(w.deals || []).length ? `<h3>Deal news</h3>${newsList(w.deals, 2)}` : ""}</div>`).join("")}</div>`;
@@ -372,20 +443,25 @@ function showTab(name) {
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
   document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.id === "tab-" + name));
   document.body.dataset.tab = name;
+  $("#bulletin").innerHTML = bulletinHtml(name);
   history.replaceState(null, "", "#" + name);
 }
 
 (async function main() {
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
-  const [economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images] = await Promise.all([
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-goto]");
+    if (a) { e.preventDefault(); showTab(a.dataset.goto); window.scrollTo({ top: 0 }); }
+  });
+  const [economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images, cre] = await Promise.all([
     load("economy.json"), load("hotels.json"), load("markets.json"), load("emerging.json"),
     load("news.json"), load("brands.json"), load("status.json"), load("listings.csv", true),
-    load("brief.json"), load("worldnews.json"), load("images.json"),
+    load("brief.json"), load("worldnews.json"), load("images.json"), load("cre.json"),
   ]);
-  Object.assign(D, { economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images });
-  for (const fn of [renderStatus, renderToday, renderWorld, renderEconomy, renderHotels, renderMarkets, renderEmerging, renderNews]) {
+  Object.assign(D, { economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images, cre });
+  for (const fn of [renderStatus, renderToday, renderWorld, renderEconomy, renderCre, renderHotels, renderMarkets, renderEmerging, renderNews, renderExperiences]) {
     try { fn(); } catch (err) { console.error(fn.name, err); }
   }
   const h = location.hash.slice(1);
-  if (h && document.getElementById("tab-" + h)) showTab(h);
+  showTab(h && document.getElementById("tab-" + h) ? h : "today");
 })();

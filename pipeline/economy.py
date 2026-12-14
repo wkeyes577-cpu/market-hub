@@ -44,20 +44,49 @@ def fred_series(series_id: str, start: str) -> list[tuple[str, float]]:
 
 # ---------- cross-check sources ----------
 
-def treasury_10y() -> dict[str, float]:
-    yr = today().year
-    out: dict[str, float] = {}
-    for y in (yr, yr - 1) if today().month == 1 else (yr,):
-        url = (
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-            f"daily-treasury-rates.csv/{y}/all"
-        )
-        r = get(url, params={"type": "daily_treasury_yield_curve", "field_tdr_date_value": y, "page": "", "_format": "csv"}, browser=True)
-        for row in read_csv_text(r.text):
-            d = datetime.strptime(row["Date"], "%m/%d/%Y").date().isoformat()
-            if row.get("10 Yr"):
-                out[d] = float(row["10 Yr"])
-    return out
+_curve: dict[str, dict[str, float]] = {}
+
+
+def treasury_curve(col: str) -> dict[str, float]:
+    """Daily par yields from the U.S. Treasury for one tenor column ('2 Yr', '10 Yr', ...)."""
+    if not _curve:
+        yr = today().year
+        for y in (yr, yr - 1) if today().month == 1 else (yr,):
+            url = (
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+                f"daily-treasury-rates.csv/{y}/all"
+            )
+            r = get(url, params={"type": "daily_treasury_yield_curve", "field_tdr_date_value": y, "page": "", "_format": "csv"}, browser=True)
+            for row in read_csv_text(r.text):
+                d = datetime.strptime(row["Date"], "%m/%d/%Y").date().isoformat()
+                _curve[d] = {k: float(v) for k, v in row.items() if k != "Date" and v not in ("", None, "N/A")}
+    return {d: v[col] for d, v in _curve.items() if col in v}
+
+
+def next_fomc() -> dict | None:
+    """Next scheduled FOMC meeting from the Federal Reserve calendar page."""
+    import re
+    r = get("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", browser=True)
+    html = r.text
+    months = "January|February|March|April|May|June|July|August|September|October|November|December"
+    out = []
+    for ym in re.finditer(r"(20\d\d) FOMC Meetings", html):
+        year = int(ym.group(1))
+        nxt = re.search(r"20\d\d FOMC Meetings", html[ym.end():])
+        block = html[ym.end(): ym.end() + (nxt.start() if nxt else len(html))]
+        for m in re.finditer(rf"fomc-meeting__month[^>]*>\s*<strong>\s*({months})(?:/({months}))?\s*</strong>.*?"
+                             r"fomc-meeting__date[^>]*>\s*(\d{1,2})(?:-(\d{1,2}))?", block, re.S):
+            m1, m2, d1, d2 = m.groups()
+            end_month = m2 or m1
+            mi = datetime.strptime(end_month, "%B").month
+            try:
+                end = datetime(year, mi, int(d2 or d1)).date()
+            except ValueError:
+                continue
+            out.append({"label": f"{m1[:3]} {d1}" + (f"-{d2}" if d2 and not m2 else (f" - {m2[:3]} {d2}" if m2 else "")) + f", {year}",
+                        "end": end.isoformat()})
+    upcoming = sorted((x for x in out if x["end"] >= today().isoformat()), key=lambda x: x["end"])
+    return upcoming[0] if upcoming else None
 
 
 def nyfed(kind: str) -> dict[str, float]:
@@ -107,11 +136,23 @@ def frankfurter_mxn() -> dict[str, float]:
 # ---------- indicator definitions ----------
 
 INDICATORS = [
-    {"id": "DGS10", "name": "10-year Treasury yield", "why": "Base for cap rates and loan pricing", "unit": "%", "freq": "Daily",
-     "change": "bp_1w", "check": "treasury"},
-    {"id": "SOFR", "name": "SOFR", "why": "Floating-rate hotel debt cost", "unit": "%", "freq": "Daily",
+    {"id": "DGS2", "group": "rates", "name": "2-year Treasury yield", "why": "Market's read on the Fed path", "unit": "%", "freq": "Daily",
+     "change": "bp_1w", "check": "treasury:2 Yr"},
+    {"id": "DGS5", "group": "rates", "name": "5-year Treasury yield", "why": "Benchmark for 5-year fixed hotel loans", "unit": "%", "freq": "Daily",
+     "change": "bp_1w", "check": "treasury:5 Yr"},
+    {"id": "DGS10", "group": "rates", "name": "10-year Treasury yield", "why": "Base for cap rates and loan pricing", "unit": "%", "freq": "Daily",
+     "change": "bp_1w", "check": "treasury:10 Yr"},
+    {"id": "DGS30", "group": "rates", "name": "30-year Treasury yield", "why": "Long-term cost of capital", "unit": "%", "freq": "Daily",
+     "change": "bp_1w", "check": "treasury:30 Yr"},
+    {"id": "T10Y2Y", "group": "rates", "name": "Yield curve (10-year minus 2-year)", "why": "Below zero has often come before recessions", "unit": "pp", "freq": "Daily",
+     "change": "bp_1w", "check": None},
+    {"id": "DPRIME", "group": "rates", "name": "Bank prime loan rate", "why": "Base for many bank and bridge loans", "unit": "%", "freq": "Daily",
+     "change": "bp_1m", "check": "prime_rule"},
+    {"id": "MORTGAGE30US", "group": "rates", "name": "30-year mortgage rate (Freddie Mac)", "why": "Housing demand and consumer wealth", "unit": "%", "freq": "Weekly",
+     "change": "bp_1w", "check": None},
+    {"id": "SOFR", "group": "rates", "name": "SOFR", "why": "Floating-rate hotel debt cost", "unit": "%", "freq": "Daily",
      "change": "bp_1w", "check": "nyfed_sofr"},
-    {"id": "DFF", "name": "Effective fed funds rate", "why": "Policy rate", "unit": "%", "freq": "Daily",
+    {"id": "DFF", "group": "rates", "name": "Effective fed funds rate", "why": "Policy rate", "unit": "%", "freq": "Daily",
      "change": "bp_1m", "check": "nyfed_effr"},
     {"id": "BAMLH0A0HYM2", "name": "High-yield credit spread", "why": "Lender risk appetite", "unit": "%", "freq": "Daily",
      "change": "bp_1w", "check": None},
@@ -187,8 +228,8 @@ def _check(ind, raw_obs, status: Status):
         return {"status": "none", "source": None}
     last_d, last_v = raw_obs[-1]
     try:
-        if kind == "treasury":
-            other = treasury_10y()
+        if kind.startswith("treasury"):
+            other = treasury_curve(kind.split(":", 1)[1] if ":" in kind else "10 Yr")
             v = other.get(last_d)
             return {"source": "U.S. Treasury daily par yield curve", "date": last_d, "value": v,
                     "status": agree(last_v, v, tol_abs=0.02)}
@@ -207,6 +248,11 @@ def _check(ind, raw_obs, status: Status):
             v = other.get(last_d)
             return {"source": "BLS (original publisher)", "date": last_d, "value": v,
                     "status": agree(last_v, v, tol_pct=0.05)}
+        if kind == "prime_rule":
+            up = fred_series("DFEDTARU", (today() - timedelta(days=60)).isoformat())
+            v = round(up[-1][1] + 3, 2)
+            return {"source": "Fed funds target upper bound + 3 (standard prime rule)", "date": up[-1][0], "value": v,
+                    "status": agree(last_v, v, tol_abs=0.01)}
         if kind == "gdpnow":
             now = fred_series("GDPNOW", (today() - timedelta(days=200)).isoformat())
             return {"source": "Atlanta Fed GDPNow (current-quarter estimate)", "date": now[-1][0], "value": round(now[-1][1], 2),
@@ -224,6 +270,34 @@ def _check(ind, raw_obs, status: Status):
     return {"status": "none"}
 
 
+def build_indicator(ind, start, status):
+    """Fetch one FRED series, transform it, and cross-check it. Returns the page record."""
+    base = {k: ind.get(k) for k in ("id", "group", "name", "why", "unit", "freq")}
+    try:
+        raw = fred_series(ind["id"], start)
+    except Exception as e:  # noqa: BLE001
+        status.fail(f"FRED {ind['id']}", e)
+        return {**base, "error": str(e)[:160]}
+    obs = _transform(raw, ind.get("transform"))
+    change = _change(obs, ind.get("change"))
+    if ind.get("transform") in ("yoy",) and len(obs) >= 2:
+        change = {"label": "vs prior month", "value": round(obs[-1][1] - obs[-2][1], 2), "unit": "pp"}
+    if ind.get("transform") == "diff":
+        change = {"label": "3-month average", "value": round(sum(v for _, v in obs[-3:]) / 3), "unit": "k"}
+    check = _check(ind, raw, status)
+    hist = obs[-520:]
+    if ind["freq"] == "Daily":  # thin long daily series to weekly points
+        hist = hist[::5] + ([hist[-1]] if hist and hist[-1] != hist[::5][-1] else [])
+    status.ok(f"FRED {ind['id']}")
+    return {**base,
+            "latest": {"date": obs[-1][0], "value": round(obs[-1][1], 3)},
+            "change": change,
+            "history": [[d, round(v, 3)] for d, v in hist[-104:]],
+            "check": check,
+            "source": ind.get("source_name", "FRED"),
+            "source_url": f"https://fred.stlouisfed.org/series/{ind['id']}"}
+
+
 def run():
     status = Status("economy")
     start = (today() - timedelta(days=3 * 365)).isoformat()
@@ -234,35 +308,23 @@ def run():
     except Exception as e:  # noqa: BLE001
         status.fail("BLS API", e)
 
-    out = []
-    for ind in INDICATORS:
-        try:
-            raw = fred_series(ind["id"], start)
-        except Exception as e:  # noqa: BLE001
-            status.fail(f"FRED {ind['id']}", e)
-            out.append({**{k: ind[k] for k in ("id", "name", "why", "unit", "freq")}, "error": str(e)[:160]})
-            continue
-        obs = _transform(raw, ind.get("transform"))
-        change = _change(obs, ind.get("change"))
-        if ind.get("transform") in ("yoy",) and len(obs) >= 2:
-            change = {"label": "vs prior month", "value": round(obs[-1][1] - obs[-2][1], 2), "unit": "pp"}
-        if ind.get("transform") == "diff":
-            change = {"label": "3-month average", "value": round(sum(v for _, v in obs[-3:]) / 3), "unit": "k"}
-        check = _check(ind, raw, status)
-        # Thin long daily series for the sparkline: keep the last 2 years, weekly.
-        hist = obs[-520:]
-        if ind["freq"] == "Daily":
-            hist = hist[::5] + ([hist[-1]] if hist and hist[-1] != hist[::5][-1] else [])
-        out.append({
-            "id": ind["id"], "name": ind["name"], "why": ind["why"], "unit": ind["unit"], "freq": ind["freq"],
-            "latest": {"date": obs[-1][0], "value": round(obs[-1][1], 3)},
-            "change": change,
-            "history": [[d, round(v, 3)] for d, v in hist[-104:]],
-            "check": check,
-            "source": "FRED",
-            "source_url": f"https://fred.stlouisfed.org/series/{ind['id']}",
-        })
-        status.ok(f"FRED {ind['id']}")
+    out = [build_indicator(ind, start, status) for ind in INDICATORS]
+    fed = {"id": "FEDTARGET", "group": "rates", "name": "Fed funds target range", "why": "The Fed's policy rate", "freq": "On change"}
+    try:
+        lo = fred_series("DFEDTARL", start)
+        hi = fred_series("DFEDTARU", start)
+        fed.update({"range": [lo[-1][1], hi[-1][1]], "latest": {"date": hi[-1][0], "value": hi[-1][1]},
+                    "last_move": next((d for (d, v), (_, p) in zip(reversed(hi), reversed(hi[:-1])) if v != p), None),
+                    "source": "FRED", "source_url": "https://fred.stlouisfed.org/series/DFEDTARU"})
+        status.ok("FRED target range")
+    except Exception as e:  # noqa: BLE001
+        status.fail("FRED target range", e)
+    try:
+        fed["next_meeting"] = next_fomc()
+        status.ok("Fed meeting calendar", (fed["next_meeting"] or {}).get("label", "none listed"))
+    except Exception as e:  # noqa: BLE001
+        status.fail("Fed meeting calendar", e)
+    out.insert(0, fed)
     write_json("economy.json", {"indicators": out})
     return status
 
