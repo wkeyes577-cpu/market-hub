@@ -100,15 +100,23 @@ def hospitality_net_check(week_ending: str | None, status: Status):
     """Check: the same release on Hospitality Net, found through its news feed."""
     try:
         r = get("https://www.hospitalitynet.org/news/global.xml", browser=True)
-        links = re.findall(r"<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>", r.text, re.S)
-        for title, link in links:
-            title = _text(title)
+        items = re.findall(r"<item>(.*?)</item>", r.text, re.S)
+        for it in items:
+            title = _text((re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1])
             if "hotel results for week ending" in title.lower() and title.lower().startswith("u.s."):
                 if week_ending and _week_ending_from_title(title) != week_ending:
                     continue
-                page = get(link.strip(), browser=True)
+                desc = re.search(r"<description>(.*?)</description>", it, re.S)
+                body = _text(html.unescape(desc.group(1))) if desc else ""
+                parsed = parse_release(body)
+                if not parsed.get("revpar"):
+                    link = (re.search(r"<link>(.*?)</link>", it, re.S) or [None, ""])[1].strip()
+                    try:
+                        parsed = parse_release(_text(get(link, browser=True, retries=0).text))
+                    except Exception:  # noqa: BLE001
+                        pass
                 status.ok("Hospitality Net check", title)
-                return parse_release(_text(page.text))
+                return parsed
         status.fail("Hospitality Net check", "release not in the current feed")
     except Exception as e:  # noqa: BLE001
         status.fail("Hospitality Net check", e)

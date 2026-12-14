@@ -127,7 +127,7 @@ INDICATORS = [
      "transform": "diff", "check": "bls:CES0000000001"},
     {"id": "UNRATE", "name": "Unemployment rate", "why": "Labor market slack", "unit": "%", "freq": "Monthly",
      "change": "pp_1", "check": "bls:LNS14000000"},
-    {"id": "CES7000000001", "name": "Leisure and hospitality jobs", "why": "Hotel labor supply and cost", "unit": "k jobs", "freq": "Monthly",
+    {"id": "USLAH", "name": "Leisure and hospitality jobs", "why": "Hotel labor supply and cost", "unit": "k jobs", "freq": "Monthly",
      "change": "yoy_pct", "check": "bls:CES7000000001"},
     {"id": "UMCSENT", "name": "Consumer sentiment (University of Michigan)", "why": "Travel spending intent", "unit": "index", "freq": "Monthly",
      "change": "diff_1", "check": None},
