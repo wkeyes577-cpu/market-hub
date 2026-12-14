@@ -22,7 +22,7 @@
    "score": 98,
    "coverage_pct": 80,
    "rank": 1,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "22220",
@@ -38,7 +38,7 @@
    "score": 97,
    "coverage_pct": 80,
    "rank": 2,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "24860",
@@ -54,7 +54,7 @@
    "score": 91,
    "coverage_pct": 80,
    "rank": 3,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "16740",
@@ -70,7 +70,7 @@
    "score": 88,
    "coverage_pct": 80,
    "rank": 4,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12420",
@@ -86,7 +86,7 @@
    "score": 87,
    "coverage_pct": 80,
    "rank": 5,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "20500",
@@ -102,7 +102,7 @@
    "score": 86,
    "coverage_pct": 80,
    "rank": 6,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "15980",
@@ -118,7 +118,7 @@
    "score": 85,
    "coverage_pct": 80,
    "rank": 7,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "29460",
@@ -134,7 +134,7 @@
    "score": 84,
    "coverage_pct": 80,
    "rank": 8,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "36740",
@@ -150,7 +150,7 @@
    "score": 82,
    "coverage_pct": 80,
    "rank": 9,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "39340",
@@ -166,7 +166,7 @@
    "score": 80,
    "coverage_pct": 80,
    "rank": 10,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "14260",
@@ -182,7 +182,7 @@
    "score": 79,
    "coverage_pct": 80,
    "rank": 11,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19100",
@@ -198,7 +198,7 @@
    "score": 78,
    "coverage_pct": 80,
    "rank": 12,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "34980",
@@ -214,7 +214,7 @@
    "score": 78,
    "coverage_pct": 80,
    "rank": 13,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "49180",
@@ -230,7 +230,7 @@
    "score": 78,
    "coverage_pct": 80,
    "rank": 14,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "29820",
@@ -246,7 +246,7 @@
    "score": 76,
    "coverage_pct": 80,
    "rank": 15,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "36540",
@@ -262,7 +262,7 @@
    "score": 76,
    "coverage_pct": 80,
    "rank": 16,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "17900",
@@ -278,7 +278,7 @@
    "score": 75,
    "coverage_pct": 80,
    "rank": 17,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "48620",
@@ -294,7 +294,7 @@
    "score": 75,
    "coverage_pct": 80,
    "rank": 18,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "33460",
@@ -310,7 +310,7 @@
    "score": 72,
    "coverage_pct": 80,
    "rank": 19,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "16700",
@@ -326,7 +326,7 @@
    "score": 72,
    "coverage_pct": 80,
    "rank": 20,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "26420",
@@ -342,7 +342,7 @@
    "score": 70,
    "coverage_pct": 80,
    "rank": 21,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "42660",
@@ -358,7 +358,7 @@
    "score": 70,
    "coverage_pct": 80,
    "rank": 22,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "24660",
@@ -374,7 +374,7 @@
    "score": 70,
    "coverage_pct": 80,
    "rank": 23,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "35840",
@@ -390,7 +390,7 @@
    "score": 68,
    "coverage_pct": 80,
    "rank": 24,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "37340",
@@ -406,7 +406,7 @@
    "score": 68,
    "coverage_pct": 80,
    "rank": 25,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41700",
@@ -422,7 +422,7 @@
    "score": 67,
    "coverage_pct": 80,
    "rank": 26,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19430",
@@ -438,7 +438,7 @@
    "score": 67,
    "coverage_pct": 80,
    "rank": 27,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "36420",
@@ -454,7 +454,7 @@
    "score": 66,
    "coverage_pct": 80,
    "rank": 28,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19660",
@@ -470,7 +470,7 @@
    "score": 66,
    "coverage_pct": 80,
    "rank": 29,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "36260",
@@ -486,7 +486,7 @@
    "score": 66,
    "coverage_pct": 80,
    "rank": 30,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41620",
@@ -502,7 +502,7 @@
    "score": 65,
    "coverage_pct": 80,
    "rank": 31,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41940",
@@ -518,7 +518,7 @@
    "score": 64,
    "coverage_pct": 80,
    "rank": 32,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "27260",
@@ -534,7 +534,7 @@
    "score": 64,
    "coverage_pct": 80,
    "rank": 33,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19780",
@@ -550,7 +550,7 @@
    "score": 62,
    "coverage_pct": 80,
    "rank": 34,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "38060",
@@ -566,7 +566,7 @@
    "score": 60,
    "coverage_pct": 80,
    "rank": 35,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "23420",
@@ -582,7 +582,7 @@
    "score": 60,
    "coverage_pct": 80,
    "rank": 36,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "32580",
@@ -598,7 +598,7 @@
    "score": 60,
    "coverage_pct": 80,
    "rank": 37,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "28140",
@@ -614,7 +614,7 @@
    "score": 59,
    "coverage_pct": 80,
    "rank": 38,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12940",
@@ -630,7 +630,7 @@
    "score": 58,
    "coverage_pct": 80,
    "rank": 39,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "13820",
@@ -646,7 +646,7 @@
    "score": 57,
    "coverage_pct": 80,
    "rank": 40,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "30780",
@@ -662,7 +662,7 @@
    "score": 57,
    "coverage_pct": 80,
    "rank": 41,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "40900",
@@ -678,7 +678,7 @@
    "score": 56,
    "coverage_pct": 80,
    "rank": 42,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "17820",
@@ -694,7 +694,7 @@
    "score": 55,
    "coverage_pct": 80,
    "rank": 43,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12260",
@@ -710,7 +710,7 @@
    "score": 55,
    "coverage_pct": 80,
    "rank": 44,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "24340",
@@ -726,7 +726,7 @@
    "score": 52,
    "coverage_pct": 80,
    "rank": 45,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "35380",
@@ -742,7 +742,7 @@
    "score": 52,
    "coverage_pct": 80,
    "rank": 46,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "25420",
@@ -758,7 +758,7 @@
    "score": 52,
    "coverage_pct": 80,
    "rank": 47,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "46140",
@@ -774,7 +774,7 @@
    "score": 51,
    "coverage_pct": 80,
    "rank": 48,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "16860",
@@ -790,7 +790,7 @@
    "score": 51,
    "coverage_pct": 80,
    "rank": 49,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "45300",
@@ -806,7 +806,7 @@
    "score": 49,
    "coverage_pct": 80,
    "rank": 50,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "26900",
@@ -822,7 +822,7 @@
    "score": 49,
    "coverage_pct": 80,
    "rank": 51,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "44700",
@@ -838,7 +838,7 @@
    "score": 49,
    "coverage_pct": 80,
    "rank": 52,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "40060",
@@ -854,7 +854,7 @@
    "score": 48,
    "coverage_pct": 80,
    "rank": 53,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "28940",
@@ -870,7 +870,7 @@
    "score": 48,
    "coverage_pct": 80,
    "rank": 54,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "18140",
@@ -886,7 +886,7 @@
    "score": 47,
    "coverage_pct": 80,
    "rank": 55,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41740",
@@ -902,7 +902,7 @@
    "score": 46,
    "coverage_pct": 80,
    "rank": 56,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "27140",
@@ -918,7 +918,7 @@
    "score": 46,
    "coverage_pct": 80,
    "rank": 57,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "10900",
@@ -934,7 +934,7 @@
    "score": 45,
    "coverage_pct": 80,
    "rank": 58,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "21340",
@@ -950,7 +950,7 @@
    "score": 45,
    "coverage_pct": 80,
    "rank": 59,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12060",
@@ -966,7 +966,7 @@
    "score": 44,
    "coverage_pct": 80,
    "rank": 60,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41180",
@@ -982,7 +982,7 @@
    "score": 43,
    "coverage_pct": 80,
    "rank": 61,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "41860",
@@ -998,7 +998,7 @@
    "score": 42,
    "coverage_pct": 80,
    "rank": 62,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "17140",
@@ -1014,7 +1014,7 @@
    "score": 42,
    "coverage_pct": 80,
    "rank": 63,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "31140",
@@ -1030,7 +1030,7 @@
    "score": 42,
    "coverage_pct": 80,
    "rank": 64,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "31540",
@@ -1046,7 +1046,7 @@
    "score": 42,
    "coverage_pct": 80,
    "rank": 65,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "49340",
@@ -1062,7 +1062,7 @@
    "score": 41,
    "coverage_pct": 80,
    "rank": 66,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "40140",
@@ -1078,7 +1078,7 @@
    "score": 40,
    "coverage_pct": 80,
    "rank": 67,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "14860",
@@ -1094,7 +1094,7 @@
    "score": 40,
    "coverage_pct": 80,
    "rank": 68,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "25540",
@@ -1110,7 +1110,7 @@
    "score": 38,
    "coverage_pct": 80,
    "rank": 69,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "10580",
@@ -1126,7 +1126,7 @@
    "score": 38,
    "coverage_pct": 80,
    "rank": 70,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "47260",
@@ -1142,7 +1142,7 @@
    "score": 37,
    "coverage_pct": 80,
    "rank": 71,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "33340",
@@ -1158,7 +1158,7 @@
    "score": 37,
    "coverage_pct": 80,
    "rank": 72,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "16980",
@@ -1174,7 +1174,7 @@
    "score": 36,
    "coverage_pct": 80,
    "rank": 73,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12580",
@@ -1190,7 +1190,7 @@
    "score": 36,
    "coverage_pct": 80,
    "rank": 74,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "38900",
@@ -1206,7 +1206,7 @@
    "score": 34,
    "coverage_pct": 80,
    "rank": 75,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19820",
@@ -1222,7 +1222,7 @@
    "score": 33,
    "coverage_pct": 80,
    "rank": 76,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "44060",
@@ -1238,7 +1238,7 @@
    "score": 33,
    "coverage_pct": 80,
    "rank": 77,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "31080",
@@ -1254,7 +1254,7 @@
    "score": 32,
    "coverage_pct": 80,
    "rank": 78,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "17410",
@@ -1270,7 +1270,7 @@
    "score": 32,
    "coverage_pct": 80,
    "rank": 79,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "46060",
@@ -1286,7 +1286,7 @@
    "score": 32,
    "coverage_pct": 80,
    "rank": 80,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "37980",
@@ -1302,7 +1302,7 @@
    "score": 31,
    "coverage_pct": 80,
    "rank": 81,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "12540",
@@ -1318,7 +1318,7 @@
    "score": 30,
    "coverage_pct": 80,
    "rank": 82,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "47900",
@@ -1334,7 +1334,7 @@
    "score": 29,
    "coverage_pct": 80,
    "rank": 83,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "33100",
@@ -1350,7 +1350,7 @@
    "score": 26,
    "coverage_pct": 80,
    "rank": 84,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "10420",
@@ -1366,7 +1366,7 @@
    "score": 24,
    "coverage_pct": 80,
    "rank": 85,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "14460",
@@ -1382,7 +1382,7 @@
    "score": 23,
    "coverage_pct": 80,
    "rank": 86,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "19740",
@@ -1398,7 +1398,7 @@
    "score": 23,
    "coverage_pct": 80,
    "rank": 87,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "39300",
@@ -1414,7 +1414,7 @@
    "score": 23,
    "coverage_pct": 80,
    "rank": 88,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "28880",
@@ -1430,7 +1430,7 @@
    "score": 21,
    "coverage_pct": 80,
    "rank": 89,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "35620",
@@ -1446,7 +1446,7 @@
    "score": 20,
    "coverage_pct": 80,
    "rank": 90,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "40380",
@@ -1462,7 +1462,7 @@
    "score": 18,
    "coverage_pct": 80,
    "rank": 91,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "35300",
@@ -1478,7 +1478,7 @@
    "score": 18,
    "coverage_pct": 80,
    "rank": 92,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "37100",
@@ -1494,7 +1494,7 @@
    "score": 16,
    "coverage_pct": 80,
    "rank": 93,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "10740",
@@ -1510,7 +1510,7 @@
    "score": 15,
    "coverage_pct": 80,
    "rank": 94,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "46520",
@@ -1526,7 +1526,7 @@
    "score": 12,
    "coverage_pct": 80,
    "rank": 95,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "45060",
@@ -1542,7 +1542,7 @@
    "score": 12,
    "coverage_pct": 80,
    "rank": 96,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "38300",
@@ -1558,7 +1558,7 @@
    "score": 11,
    "coverage_pct": 80,
    "rank": 97,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "15380",
@@ -1574,7 +1574,7 @@
    "score": 11,
    "coverage_pct": 80,
    "rank": 98,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "32820",
@@ -1590,7 +1590,7 @@
    "score": 9,
    "coverage_pct": 80,
    "rank": 99,
-   "rank_change": null
+   "rank_change": 0
   },
   {
    "cbsa": "45780",
@@ -1606,7 +1606,7 @@
    "score": 8,
    "coverage_pct": 80,
    "rank": 100,
-   "rank_change": null
+   "rank_change": 0
   }
  ]
 }

@@ -6,9 +6,9 @@
    "ticker": "MAR",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 412.83,
-   "chg_1d_pct": -1.19,
-   "chg_ytd_pct": 33.1,
+   "close": 412.36,
+   "chg_1d_pct": -1.31,
+   "chg_ytd_pct": 32.9,
    "history": [
     [
      "2026-06-10",
@@ -528,7 +528,7 @@
     ],
     [
      "2026-12-14",
-     412.83
+     412.36
     ]
    ],
    "filings": [
@@ -560,9 +560,9 @@
    "ticker": "HLT",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 363.95,
-   "chg_1d_pct": -0.34,
-   "chg_ytd_pct": 26.7,
+   "close": 363.47,
+   "chg_1d_pct": -0.47,
+   "chg_ytd_pct": 26.5,
    "history": [
     [
      "2026-06-10",
@@ -1082,7 +1082,7 @@
     ],
     [
      "2026-12-14",
-     363.95
+     363.47
     ]
    ],
    "filings": [
@@ -1114,9 +1114,9 @@
    "ticker": "H",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 192.37,
-   "chg_1d_pct": 0.31,
-   "chg_ytd_pct": 20.0,
+   "close": 192.15,
+   "chg_1d_pct": 0.2,
+   "chg_ytd_pct": 19.9,
    "history": [
     [
      "2026-06-10",
@@ -1636,7 +1636,7 @@
     ],
     [
      "2026-12-14",
-     192.37
+     192.15
     ]
    ],
    "filings": [
@@ -1668,9 +1668,9 @@
    "ticker": "IHG",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 178.25,
-   "chg_1d_pct": -1.05,
-   "chg_ytd_pct": 26.6,
+   "close": 178.55,
+   "chg_1d_pct": -0.88,
+   "chg_ytd_pct": 26.8,
    "history": [
     [
      "2026-06-10",
@@ -2190,7 +2190,7 @@
     ],
     [
      "2026-12-14",
-     178.25
+     178.55
     ]
    ]
   },
@@ -2200,9 +2200,9 @@
    "ticker": "WH",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 77.95,
-   "chg_1d_pct": -1.35,
-   "chg_ytd_pct": 3.2,
+   "close": 77.65,
+   "chg_1d_pct": -1.73,
+   "chg_ytd_pct": 2.8,
    "history": [
     [
      "2026-06-10",
@@ -2722,7 +2722,7 @@
     ],
     [
      "2026-12-14",
-     77.95
+     77.65
     ]
    ],
    "filings": [
@@ -2754,9 +2754,9 @@
    "ticker": "CHH",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 120.54,
-   "chg_1d_pct": -3.65,
-   "chg_ytd_pct": 26.5,
+   "close": 120.09,
+   "chg_1d_pct": -4.01,
+   "chg_ytd_pct": 26.1,
    "history": [
     [
      "2026-06-10",
@@ -3276,7 +3276,7 @@
     ],
     [
      "2026-12-14",
-     120.54
+     120.09
     ]
    ],
    "filings": [
