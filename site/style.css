@@ -59,7 +59,7 @@ main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 40px; }
 h2 { font-size: 16px; margin: 28px 0 10px; }
 h2:first-child { margin-top: 0; }
 h3 { font-size: 14px; margin: 0 0 6px; }
-.grid { display: grid; gap: 12px; }
+.grid { display: grid; gap: 12px; align-items: start; }
 .g-tiles { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
 .g-cards { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
 .g-2 { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
