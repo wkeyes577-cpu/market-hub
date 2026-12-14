@@ -25,8 +25,11 @@ def _taken(meta) -> date | None:
         return None
 
 
-SKIP = re.compile(r"hotel|resort|room|lobby|interior|suite|restaurant|menu|food|fish|bird|insect|"
-                  r"flower|plant|lizard|animal|portrait|selfie|logo|sign|map|car|truck|bus|train", re.I)
+SKIP = re.compile(r"\b(hotel|resort|room|lobby|interior|suite|restaurant|menu|food|fish|bird|insect|flower|plant|"
+                  r"lizard|animal|portrait|selfie|logo|sign|map|car|truck|bus|train|nissan|gt-r|hq)\b|\(", re.I)
+SCENE = re.compile(r"skyline|downtown|beach|bay|river|riverwalk|street|avenue|bridge|capitol|monument|plaza|"
+                   r"harbor|harbour|marina|panorama|aerial|night|sunset|sunrise|arch|mountain|pueblo|"
+                   r"lighthouse|historic|cathedral|square|waterfront|city|view|coast|ocean|ski", re.I)
 
 
 def find_photo(query: str, cutoff: date, must: str):
@@ -39,7 +42,7 @@ def find_photo(query: str, cutoff: date, must: str):
     pages = sorted((r.json().get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 999))
     for p in pages:
         title = p.get("title", "")
-        if must.lower() not in title.lower() or SKIP.search(title):
+        if must.lower() not in title.lower() or SKIP.search(title) or not SCENE.search(title):
             continue  # file name must name the place, and be a city view, not a hotel, animal or object
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})

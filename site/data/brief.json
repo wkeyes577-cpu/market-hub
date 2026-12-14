@@ -1,79 +1,79 @@
 {
  "date": "2026-12-14",
- "generated": "2026-12-14T20:29:16+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2026-12-14T20:33:44+00:00",
+ "generator": "claude",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Travelers Are Returning To Los Cabos In Big Numbers As Hotel Occupancy Jumps & The Peso Drops",
-   "why": "",
+   "headline": "U.S. hotel RevPAR up 3.8% in week ending Dec. 5",
+   "why": "Occupancy of 57.8% (+1.0%) and ADR of $165.02 (+2.8%) show growth led by rate heading into the holidays.",
+   "source": "Hospitality Net",
+   "link": "https://www.hospitalitynet.org/news/4136046/us-hotel-results-for-week-ending-5-december",
+   "image": null,
+   "candidate_id": 12
+  },
+  {
+   "category": "Hospitality real estate",
+   "headline": "Los Cabos hotel occupancy climbs as the peso weakens",
+   "why": "A cheaper peso (19.74 per dollar) makes Los Cabos better value for U.S. travelers, which supports demand in a Hesperus market.",
    "source": "Cabo Sun",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
    "image": null,
    "candidate_id": 1
   },
   {
-   "category": "Hospitality real estate",
-   "headline": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
-   "why": "",
-   "source": "The Points Guy",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+   "category": "Commercial real estate",
+   "headline": "Lender seizes a River North hotel in Chicago",
+   "why": "Another hotel foreclosure points to continuing distress, which can open buying chances for well-capitalized investors.",
+   "source": "Crain's Chicago Business",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3NWdzVzMnJRN0llQWxNbkh1aHYwYTNpSVhCcGZVV2xxVzAtQ3d0VFRVOF9BTm05VUpfelNCYlVsYjlFX1ZUTXg0X1M3ZmZvUDRaMmZaUU5lUGQ5b1BJSjJaa1NWd3F6TFFIS1o4b2x0Z2xfT1U1T1ItZDIzTVZKcTdfRUI1Y19Zel9PR1pDLWNwMnBxUm5MSXdlSTh0em5raElLQnJieWZwQVU?oc=5",
    "image": null,
-   "candidate_id": 2
+   "candidate_id": 21
   },
   {
    "category": "Commercial real estate",
-   "headline": "Destiny USA CMBS Investors Wiped Out in Syracuse Mall Deal",
-   "why": "",
+   "headline": "CMBS investors wiped out in Destiny USA mall sale",
+   "why": "A total loss on a large securitized loan shows CRE lenders are still taking hits, which keeps credit for hotel deals tight.",
    "source": "Hoodline",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9MUGo2VW1LLUdsemdDSmhDQXd6MVhpdi1LX05SVU91cUFlTVNPV3pTNlp3VlpURFVJYVhrSmpmQkRlVVZUNXdBTDlLVm9GX1Z3OWtwZ2dNUkVMbHNlYmliX3gyNlh6RUVsRjFmOWdyRDNRR3NZQzJCekRPVVJFQ0lIaFg5bTVJaENzeGtIRHdSUnFyZE90YjFXOS1fdEVva0E?oc=5",
    "image": null,
    "candidate_id": 16
   },
   {
-   "category": "Commercial real estate",
-   "headline": "St. John Properties Breaks Ground on 90,000 SF of New Space at Wake Forest Exchange",
-   "why": "",
-   "source": "citybiz",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTBzaVBFcHl0Yjd2NUFzSUlfT1pSZlB4YzczQlhkaWgzbUpDM3gyR1RnTVJ3R3NzTjctX20xS3NxWW9qX0lDVFpWbkxUakpNb2tBMjlUM01nQUZscVpnN0hiLVpwUTdoeTZSd0p2cjVoTFZkeVhxR29rNllDZm9jS2tsdnZrMnlpQ1NyYjJzalFLRndYbWpTZE1mNEticEZTc1hOMVZrZV9HbDNwZF92Zi0xU1g1aFR0V3JvWA?oc=5",
+   "category": "U.S. news",
+   "headline": "December storm to soak much of the East on Monday",
+   "why": "Severe weather across 25 states, with possible tornadoes in Florida, can disrupt flights and hotel stays this week.",
+   "source": "The Weather Channel",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbU1yWHRmM05iWVhKamVGMWN5MEJYY0twVkdURC1LN1J5M3lFb1NRbWZaV2cyS3Mxcl92VXV3Y0FxWW1zUW1WVnJYbkVuWHlpSzdBNHBXSjVSMUM4VWNMWHRzZkdCY3lUMTU2ckZZMER4RXB3S2czZDZWdVIzUEx4dTdXN3NhZXRYMzJXVm9Pb0xSSTlCR3hSRUFOcndNVFE?oc=5",
    "image": null,
-   "candidate_id": 17
+   "candidate_id": 34
   },
   {
    "category": "U.S. news",
-   "headline": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
-   "why": "",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFd5Zzdhalp1WTNnaUtJQWlyc2s5dlkwOVhlUUl1UnM5UXdfbnVGM3B6YW92dV8xVHJ1aFgzWlVEd1VNeENNLWowYmJCSzVpZHBEWFpKLWoyUDQzajVPb2FuT1lYT2NucmEyX0Z0Y0FBVWlXTHEwYnFlc0pUN29IY2luVXBDay1IUlBSVnRIYUhXMEpKY3ZmXzJ3ekFkd0ZjZmtpRFJucFoxbTVOZ1hlZ3BTMzVSdXhseHc?oc=5",
+   "headline": "Dow and S&P 500 slip as tech and bank stocks fall",
+   "why": "The S&P 500 is down 3.16% over the past week, a sign of shakier investor sentiment going into year-end.",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0xtaWtZRkNwQ2MweXlIOGtNa2xtcTFqZVpZalgxQnR1Vnd5TTMzWFNIaVctUTRhWDBmRUNPbUdVVzJKOEM2cUY3X3hnWjZmUU5OLXItQ1MzT24xb1FXNElON3NhejFyd1JvUU9FcEpuXy1Na3BCS25CLXBONUd2TXpsSnJsZU0?oc=5",
    "image": null,
-   "candidate_id": 28
-  },
-  {
-   "category": "U.S. news",
-   "headline": "Putin calls into G20 to defend his war and criticize everyone else — except Trump",
-   "why": "",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUtmSEN6azdZOUdrVUtsU05MZnZ6WDdrR2ctRElGcDJMdHdNNFBiaWllR1o0aUdLZEZEYzk4Z2VXbzdfSnhCZFE0Snp6TGxaa05JVzlNTXV2SUJ0a1dfQk9jOS03bzNXVHRqdGczMm9RVU9uUlAwVFFaR1ZrN3V5QlN2N2lWQ19CbEZIWndDbmRVamtUcnV4WE1SdzB6S2J6YkdUSi0zZ0djd21BXzZpN2plUFphTUhVWE1yN1cySHA0SHRYTGc3eg?oc=5",
-   "image": null,
-   "candidate_id": 29
+   "candidate_id": 40
   },
   {
    "category": "Global news",
-   "headline": "Trump Wants China to Refine American Oil",
-   "why": "",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW96WW4xVnZia01ISW5SdUcxSzE1NDVjTUd3cGhVcDNsenFMajktc1A2bjd4czFBcUZDcUh0WUl1UWthVjFjVlYzbWVZcjZGQld3S3JuRnNWcVRqd25ZVVFROWdJeHRDRjJMMnVEWDN6a1N5VlY0aGlpMUt6RzYwbERZU0lzZ3hGcmxRM1VrQzZaTlRiOHM2RXEweXHSAaIBQVVfeXFMTXM5VExpcHVWOE5Id1R3SmtmN1l4cHVTWXdEMzBfdzdHYnpPN2I1UnluVGk3eGV5a2RQTEFOOWt3RDk5LU12bW9NWE5aZXYzRUVDM2FIMUtKOWRfek5vZDNPUmFFNXZoa3kyNm9FbGJkWWR1N3FXY2ZFbi10dEJBUW9ReElUNjZpc2o2blJjSUNaZThnanFiNnB4NUVRbnA1WGpB?oc=5",
-   "image": null,
-   "candidate_id": 43
-  },
-  {
-   "category": "Global news",
-   "headline": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
-   "why": "",
+   "headline": "U.S. and Mexico fail to reach a trade deal at the G20",
+   "why": "Ongoing trade uncertainty can move the peso and cross-border travel, which matters for Los Cabos and Puerto Escondido.",
    "source": "Bozeman Daily Chronicle",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS1ZRQmtJYUt6Q2xVdlBPWkE0QUZ5RFJsRVU4YUJIOHRPQWVwT0R4YUp6TEhFQTVoaFhreVM4N3JZYXNCNnJvak56THh6UUlCUUZVOGsyVUo0T2s4NFBhTG83cFVjNHBRYTFacXZ3SU1nLXdDT2ZWM3Z5R0UwbjRzbF9IUVRvalZFRjZONVJIZENNRXBNelE5ZExUUDBacUlSWW1ZYWtpejZLRDZYa2dteHkxakU3LXBkXzB3dE9qM1F3S2lDcnZGeEp0RGpMaGdncWt4WVRVQVExTzgwZEUyYzRtOUhVWDBfU3BRbFJCcmZ0TXU1QlRoY3ZfdzNmVWwx?oc=5",
    "image": null,
    "candidate_id": 44
+  },
+  {
+   "category": "Global news",
+   "headline": "Gold falls as energy prices raise bets on a hawkish Fed",
+   "why": "Expectations of higher rates for longer keep borrowing costs up, with the 10-year Treasury at 4.93%.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "image": null,
+   "candidate_id": 52
   }
  ]
 }
