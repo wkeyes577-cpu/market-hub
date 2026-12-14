@@ -75,5 +75,106 @@
    "image": null,
    "candidate_id": 52
   }
- ]
+ ],
+ "bulletins": {
+  "economy": [
+   {
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+   },
+   {
+    "text": "10-year Treasury yield: 4.88%, down 13 bp this week."
+   },
+   {
+    "text": "30-year mortgage rate (Freddie Mac): 7.23%, up 2 bp this week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rN29Pa3p4SFRJbjFuYndodUFZSzVvWWM0M2d2RmkxVnZpdDdieTVicDZISWQ3blcxWE55dWdzUW5iMTFQWjRzWHFyTVl5MjlmZUowVU40R2ZJOUZfQ3BGME9R?oc=5",
+    "source": "Yield PRO"
+   },
+   {
+    "text": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pa1Y5emV6Q0xfMkI1aUZSaHgxaTA3bzk4YzNaY1Z1U3NuSWpKZkRKb0FpNm9icWZGTUpwbGNwWi1NTzhZb1hub0w5Vlc3R0dCNEJ1SGJzMjdzVHpDMnRtMXdZdzRDRDlXdGc?oc=5",
+    "source": "HousingWire"
+   },
+   {
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
+   }
+  ],
+  "hotels": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "TSA screenings, 7-day average: 2.22 million (-2.8% vs prior week)."
+   },
+   {
+    "text": "Luxury hotel pipeline (Q3 2026): 108 projects. Up 14% by projects and 19% by rooms year over year; record high."
+   }
+  ],
+  "markets": [
+   {
+    "text": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+    "source": "The Points Guy"
+   },
+   {
+    "text": "El Tropicano hotel is back, but not quite as you remember it",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzZIVlZXc21sLWdXbWkwS0lKYU5wTnlEWUdfSzBTX2tiRmQzTnZlaWRYdnBNR2V2MHg2eHhXeE41eUEwZTR2aDBSdzZoZ05vZ19TdGdrWEt2VExVRk5wRGEzdW5ib203TFN4cUdFRHU1bi1teDhTN3B5RUVpQVJ0MFRFeWZKMVlHZ3RVam5QeXhVSWF0U3I1RjBsOGRZX2pNVDV0QmFfSHY1dTA?oc=5",
+    "source": "San Antonio Express-News"
+   },
+   {
+    "text": "Most live events in the next 90 days: New York 6,609, Washington 1,467, Austin 660."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "news": [
+   {
+    "text": "Travelers Are Returning To Los Cabos In Big Numbers As Hotel Occupancy Jumps & The Peso Drops",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
+    "source": "Cabo Sun"
+   },
+   {
+    "text": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+    "source": "The Points Guy"
+   },
+   {
+    "text": "Four Seasons Cabo Del Sol Review: A Stellar, Family Friendly Los Cabos Resort",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YMkZYNlpzSGN5WWxXTUdyNTgxSWk2b1hPbmJ3bG5ZYjdlSkZOSUQ1NlpSWlBYamJyU1VqcFhvazJJaVVRNTl3aWJ0RnBmMXlCdEx2MFl2b3pJYTl4M2lYblY3aWZuUVFIOG15d293?oc=5",
+    "source": "One Mile at a Time"
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Highest experiences scores: New York 98, Jupiter 72, Miami and Miami Beach 60."
+   },
+   {
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "world": [
+   {
+    "text": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+    "source": "NPR"
+   },
+   {
+    "text": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+    "source": "AP News"
+   },
+   {
+    "text": "The Iran war a threat to Middle East oil dominance",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTNLUlVXS0RlY21KSUl6ODBpa3RsMnJBeXIweGJKcEZkU1BhQjZKdlhIYk9ld0dOTlhyWUszaHFVV3RTb0RqNU1QQmlkUG9fUjFRdF9xLTViQ3ZJYjJGakVOeVhfNW5KX01pYVBwM0J4OTN2Q2tEX0dySm5fb0twTC1od0Nxd0ZubUE?oc=5",
+    "source": "Troy Media"
+   }
+  ]
+ }
 }
