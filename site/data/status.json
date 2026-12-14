@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:29:16+00:00",
+ "updated": "2026-12-14T20:33:24+00:00",
  "sections": [
   {
    "section": "economy",
@@ -487,17 +487,27 @@
    ]
   },
   {
+   "section": "brief",
+   "items": [
+    {
+     "source": "Daily brief",
+     "ok": true,
+     "detail": "57 candidates, fallback written"
+    }
+   ]
+  },
+  {
    "section": "images",
    "items": [
     {
      "source": "Photo Austin, TX",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2025-03-23"
     },
     {
      "source": "Photo San Antonio, TX",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2026-03-21"
     },
     {
      "source": "Photo New York, NY",
@@ -507,7 +517,7 @@
     {
      "source": "Photo Washington, DC",
      "ok": true,
-     "detail": "2025-07-31"
+     "detail": "2025-06-11"
     },
     {
      "source": "Photo Miami and Miami Beach, FL",
@@ -516,8 +526,8 @@
     },
     {
      "source": "Photo Jupiter, FL",
-     "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "ok": false,
+     "detail": "HTTP 429"
     },
     {
      "source": "Photo Taos, NM",
@@ -541,13 +551,13 @@
     },
     {
      "source": "Photo Scottsdale, AZ",
-     "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "ok": false,
+     "detail": "HTTP 429"
     },
     {
      "source": "Photo Nashville, TN",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2026-02-24"
     },
     {
      "source": "Photo Charleston, SC",
@@ -558,16 +568,6 @@
      "source": "Photo Aspen, CO",
      "ok": true,
      "detail": "no current photo; colored panel shown"
-    }
-   ]
-  },
-  {
-   "section": "brief",
-   "items": [
-    {
-     "source": "Daily brief",
-     "ok": true,
-     "detail": "57 candidates, fallback written"
     }
    ]
   }
