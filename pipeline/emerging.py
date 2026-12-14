@@ -27,7 +27,7 @@ def census_population(status: Status):
     for vint, span in ((2025, "2020-2025"), (2024, "2020-2024")):
         url = f"https://www2.census.gov/programs-surveys/popest/datasets/{span}/metro/totals/cbsa-est{vint}-alldata.csv"
         try:
-            r = get(url, retries=0, timeout=60)
+            r = get(url, retries=0, timeout=40)
         except Exception:  # noqa: BLE001
             continue
         rows = read_csv_text(r.content.decode("latin-1"))
@@ -48,7 +48,7 @@ def gazetteer(status: Status):
     for y in (today().year, today().year - 1, today().year - 2):
         url = f"https://www2.census.gov/geo/docs/maps-data/data/gazetteer/{y}_Gazetteer/{y}_Gaz_cbsa_national.zip"
         try:
-            r = get(url, retries=0, timeout=60)
+            r = get(url, retries=0, timeout=40)
         except Exception:  # noqa: BLE001
             continue
         z = zipfile.ZipFile(io.BytesIO(r.content))

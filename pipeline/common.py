@@ -33,8 +33,16 @@ def today() -> date:
     return datetime.now(timezone.utc).date()
 
 
-def get(url: str, *, params=None, headers=None, timeout=30, retries=2, browser=False):
-    """GET with retries. Raises on final failure."""
+_dead_hosts: dict[str, str] = {}
+
+
+def get(url: str, *, params=None, headers=None, timeout=15, retries=1, browser=False):
+    """GET with a short retry. A host that times out or refuses the connection is skipped for the rest of the run."""
+    from urllib.parse import urlparse
+
+    host = urlparse(url).netloc
+    if host in _dead_hosts:
+        raise RuntimeError(f"skipped: {host} unreachable earlier this run ({_dead_hosts[host]})")
     h = dict(headers or {})
     if browser:
         h.setdefault(
@@ -44,19 +52,27 @@ def get(url: str, *, params=None, headers=None, timeout=30, retries=2, browser=F
         )
     last = None
     for attempt in range(retries + 1):
+        t0 = time.time()
         try:
             r = _session.get(url, params=params, headers=h, timeout=timeout)
             if r.status_code == 429 or r.status_code >= 500:
                 raise requests.HTTPError(f"HTTP {r.status_code}", response=r)
             r.raise_for_status()
+            print(f"  GET {host} {r.status_code} {time.time() - t0:.1f}s")
             return r
+        except (requests.ConnectionError, requests.Timeout) as e:
+            _dead_hosts[host] = type(e).__name__
+            print(f"  GET {host} FAILED {type(e).__name__} {time.time() - t0:.1f}s")
+            raise
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(2 * (attempt + 1))
+            print(f"  GET {host} FAILED {e} {time.time() - t0:.1f}s")
+            if attempt < retries:
+                time.sleep(2)
     raise last  # type: ignore[misc]
 
 
-def post_json(url: str, payload: dict, timeout=30):
+def post_json(url: str, payload: dict, timeout=20):
     r = _session.post(url, json=payload, timeout=timeout)
     r.raise_for_status()
     return r.json()
