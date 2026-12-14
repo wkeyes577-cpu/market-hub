@@ -8,7 +8,7 @@ from urllib.parse import quote_plus
 
 import feedparser
 
-from common import Status, get, load_config, write_json
+from common import Status, current_image, get, load_config, write_json
 
 MARKET_WORDS = {
     "austin": ["Austin"],
@@ -51,6 +51,19 @@ def _clean(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 
 
+def _entry_image(e):
+    for key in ("media_content", "media_thumbnail"):
+        for m in e.get(key) or []:
+            u = m.get("url")
+            if u and not u.endswith(".mp4"):
+                return u
+    for enc in e.get("enclosures") or []:
+        if (enc.get("type") or "").startswith("image/"):
+            return enc.get("href")
+    m = re.search(r'<img[^>]+src="([^"]+)"', e.get("summary", "") or "")
+    return m.group(1) if m else None
+
+
 def _fetch(url: str, source_name: str | None, status: Status, label: str):
     if "news.google.com" in url:
         time.sleep(2.5)  # stay under Google News rate limits
@@ -76,12 +89,14 @@ def _fetch(url: str, source_name: str | None, status: Status, label: str):
             src = (e.get("source") or {}).get("title") or "Google News"
             if " - " in title:
                 title = title.rsplit(" - ", 1)[0]
+        pub_iso = pub.isoformat() if pub else None
         items.append({
             "title": title,
             "link": e.get("link"),
             "source": src,
-            "published": pub.isoformat() if pub else None,
+            "published": pub_iso,
             "summary": _clean(e.get("summary", ""))[:280],
+            "image": current_image(_entry_image(e), title, pub_iso),
         })
     status.ok(label, f"{len(items)} items")
     return items

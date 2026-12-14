@@ -106,3 +106,72 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 40px; font-size: 12p
 }
 .empty { color: var(--text-secondary); font-style: italic; }
 @media (max-width: 600px) { main, header.top { padding-left: 12px; padding-right: 12px; } .g-2 { grid-template-columns: 1fr; } }
+
+/* ---------- V1.1: color system ---------- */
+:root {
+  --c-today: #257de0; --c-world: #ec4647; --c-economy: #00b894; --c-hotels: #f47230;
+  --c-markets: #6a4ce2; --c-emerging: #008a17; --c-news: #ee7fac;
+  --cat-hospitality: #257de0; --cat-cre: #f47230; --cat-us: #00b894; --cat-global: #6a4ce2;
+  --header-bg: #0f1b2d; --header-ink: #f4f6fa; --header-muted: #9fb0c8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-today: #338ced; --c-world: #eb6263; --c-economy: #00a888; --c-hotels: #e76624;
+    --c-markets: #9887ef; --c-emerging: #0aac23; --c-news: #e24d8b;
+    --cat-hospitality: #338ced; --cat-cre: #e76624; --cat-us: #00a888; --cat-global: #9887ef;
+    --header-bg: #0b1320; --header-ink: #efefef; --header-muted: #8b9ab0;
+  }
+}
+body[data-tab="today"] { --accent: var(--c-today); }
+body[data-tab="world"] { --accent: var(--c-world); }
+body[data-tab="economy"] { --accent: var(--c-economy); }
+body[data-tab="hotels"] { --accent: var(--c-hotels); }
+body[data-tab="markets"] { --accent: var(--c-markets); }
+body[data-tab="emerging"] { --accent: var(--c-emerging); }
+body[data-tab="news"] { --accent: var(--c-news); }
+header.top { background: var(--header-bg); border-bottom: 3px solid var(--accent); }
+.brand h1 { color: var(--header-ink); }
+header.top .muted { color: var(--header-muted); }
+.tabs button { color: var(--header-muted); }
+.tabs button:hover { color: var(--header-ink); }
+.tabs button[aria-selected="true"] { color: var(--header-ink); border-bottom-color: var(--accent); }
+h2 { display: flex; align-items: center; gap: 10px; }
+h2::before { content: ""; width: 4px; height: 18px; border-radius: 2px; background: var(--accent); }
+.card { border-top: 3px solid var(--accent); }
+.card.plain { border-top: 1px solid var(--border); }
+
+/* ---------- daily brief ---------- */
+.brief { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; }
+.brief-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.brief-head h2 { margin: 0; }
+.brief-group { margin-top: 12px; }
+.brief-label { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); }
+.brief-label::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--cat); }
+.brief-item { display: flex; gap: 12px; padding: 10px 0 10px 12px; border-left: 3px solid var(--cat); margin: 6px 0; }
+.brief-item img { width: 96px; height: 64px; object-fit: cover; border-radius: 6px; flex: none; background: var(--chip); }
+.brief-item .hl { font-weight: 600; }
+.brief-item .why { color: var(--text-secondary); margin-top: 2px; }
+.brief-item .src { font-size: 12px; margin-top: 2px; }
+
+/* ---------- collapsible charts ---------- */
+.recap { font-size: 13px; margin: 4px 0 2px; }
+details.chartbox { margin-top: 8px; }
+details.chartbox > summary {
+  list-style: none; cursor: pointer; user-select: none; font-size: 12px; font-weight: 600;
+  color: var(--text-secondary); background: var(--chip); border-radius: 6px; padding: 6px 10px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+details.chartbox > summary::-webkit-details-marker { display: none; }
+details.chartbox > summary::after { content: "Show chart ▾"; }
+details.chartbox[open] > summary::after { content: "Hide chart ▴"; }
+details.chartbox > summary span { color: var(--text-primary); }
+
+/* ---------- images ---------- */
+.thumb-row { display: flex; gap: 10px; }
+.thumb-row img { width: 84px; height: 56px; object-fit: cover; border-radius: 6px; flex: none; background: var(--chip); }
+.hero { height: 130px; margin: -14px -16px 12px; border-radius: 6px 6px 0 0; background-size: cover; background-position: center; position: relative; }
+.hero.panel { background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #000)); }
+.hero .credit { position: absolute; right: 6px; bottom: 4px; font-size: 10px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.7); }
+.hero .credit a { color: #fff; }
+.lead-story img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 8px; background: var(--chip); }
+.lead-story .hl { font-weight: 600; font-size: 15px; }

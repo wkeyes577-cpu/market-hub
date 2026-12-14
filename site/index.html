@@ -7,7 +7,7 @@
 <title>Hospitality Market Hub</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-tab="today">
 <header class="top">
   <div class="brand">
     <h1>Hospitality Market Hub</h1>
@@ -15,15 +15,17 @@
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="today" aria-selected="true">Today</button>
+    <button role="tab" data-tab="world">U.S. and world</button>
     <button role="tab" data-tab="economy">Economy</button>
     <button role="tab" data-tab="hotels">Hotels and travel</button>
     <button role="tab" data-tab="markets">Markets</button>
     <button role="tab" data-tab="emerging">Emerging markets</button>
-    <button role="tab" data-tab="news">News and brands</button>
+    <button role="tab" data-tab="news">Hotel news and brands</button>
   </nav>
 </header>
 <main>
   <section id="tab-today" class="tab active"></section>
+  <section id="tab-world" class="tab"></section>
   <section id="tab-economy" class="tab"></section>
   <section id="tab-hotels" class="tab"></section>
   <section id="tab-markets" class="tab"></section>

@@ -86,10 +86,25 @@ function spark(history, { unit = "", h = 44, cls = "spark", digits = 2 } = {}) {
 
 function newsList(items, n = 10) {
   if (!items || !items.length) return `<p class="empty">No stories in the last few days.</p>`;
-  return `<ul class="news-list">${items.slice(0, n).map((it) => `<li>
-    <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+  return `<ul class="news-list">${items.slice(0, n).map((it) => `<li class="thumb-row">
+    ${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+    <div><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a>
     <div class="meta">${esc(it.source || "")}${it.published ? " · " + ago(it.published) : ""}
-    ${(it.topics || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></li>`).join("")}</ul>`;
+    ${(it.topics || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></div></li>`).join("")}</ul>`;
+}
+
+const VERB_LABEL = { "1-week change": "this week", "1-month change": "this month", "vs prior month": "from last month", "year over year": "year over year", "vs prior week": "from last week" };
+function recap(name, value, unit, change, digits = 2) {
+  const v = `${nf(value, digits)}${unit === "%" || unit.startsWith("%") ? "%" : unit ? " " + unit : ""}`;
+  if (!change || change.value == null) return `${name} is ${v}.`;
+  if (change.label === "3-month average") return `${name}: ${v} last month; 3-month average ${nf(change.value, 0)}k.`;
+  const amt = Math.abs(change.value), u = change.unit === "%" ? "%" : " " + change.unit;
+  const when = VERB_LABEL[change.label] || change.label;
+  if (amt === 0) return `${name} was unchanged ${when} at ${v}.`;
+  return `${name} ${change.value > 0 ? "rose" : "fell"} ${nf(amt, change.unit === "bp" || change.unit === "k" ? 0 : (change.unit === "%" ? 1 : 2))}${u} ${when} to ${v}.`;
+}
+function chartBox(inner, label = "") {
+  return inner ? `<details class="chartbox"><summary><span>${esc(label)}</span></summary>${inner}</details>` : "";
 }
 
 const indicator = (id) => (D.economy?.indicators || []).find((i) => i.id === id);
@@ -120,13 +135,13 @@ function renderToday() {
   const coreNews = (D.news?.items || []).filter((i) => isHotel(i) && ((i.markets || []).length || (i.brands || []).length || TRADE.includes(i.source))).slice(0, 6);
   const hur = D.markets?.hurricanes;
 
-  el.innerHTML = `
+  el.innerHTML = `${briefHtml()}
   <h2>Key numbers</h2>
   <div class="grid g-tiles">${tiles.join("") || `<p class="empty">No data yet.</p>`}</div>
   ${mism.length ? `<div class="note">⚠ Sources disagree today: ${mism.map((i) => esc(i.name)).join(", ")}. Check before relying on these figures.</div>` : ""}
   ${hur && hur.active && hur.active.length ? `<div class="note">⚠ Active Atlantic storms: ${hur.active.map(esc).join("; ")} (National Hurricane Center).</div>` : ""}
   <div class="grid g-2" style="margin-top:16px">
-    <div class="card"><h3>Top headlines</h3>${newsList(coreNews, 5)}</div>
+    <div class="card"><h3>More hotel headlines</h3>${newsList(coreNews, 5)}</div>
     <div class="card"><h3>Experiences score, core markets</h3>
       ${scored.length ? `<table><tr><th>Market</th><th class="num">Score</th><th style="width:40%"></th></tr>${scored.map((c) => `<tr><td>${esc(c.name)}</td><td class="num">${c.experiences.score}</td><td><div class="bar"><span style="width:${c.experiences.score}%"></span></div></td></tr>`).join("")}</table>
       <p class="muted small">0 to 100, relative to the other core markets. Based on ${scored[0].experiences.coverage_pct}% of the planned inputs; see the Markets tab.</p>` : `<p class="empty">Not calculated yet.</p>`}
@@ -138,6 +153,52 @@ function renderToday() {
   ${failed.length ? `<p class="muted small" style="margin-top:12px">${failed.length} of ${(D.status?.sections || []).reduce((n, s) => n + s.items.length, 0)} source pulls failed today. See "Data sources status" at the bottom.</p>` : ""}`;
 }
 
+/* ---------- Daily brief ---------- */
+const CAT_VAR = { "Hospitality real estate": "--cat-hospitality", "Commercial real estate": "--cat-cre", "U.S. news": "--cat-us", "Global news": "--cat-global" };
+function briefHtml() {
+  const b = D.brief;
+  if (!b || !(b.bullets || []).length) return "";
+  const groups = [];
+  for (const x of b.bullets) {
+    let g = groups.find((g) => g.cat === x.category);
+    if (!g) groups.push((g = { cat: x.category, items: [] }));
+    g.items.push(x);
+  }
+  const ai = b.generator === "claude";
+  return `<section class="brief">
+    <div class="brief-head"><h2>Daily brief</h2>
+      <span class="muted small">${ai ? `Written by Claude · ${new Date(b.generated).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}` : "Ranked headlines · AI brief pending"}</span></div>
+    ${groups.map((g) => `<div class="brief-group" style="--cat:var(${CAT_VAR[g.cat] || "--accent"})">
+      <div class="brief-label">${esc(g.cat)}</div>
+      ${g.items.map((x) => `<div class="brief-item">
+        ${x.image ? `<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+        <div><div class="hl">${esc(x.headline)}</div>
+        ${x.why ? `<div class="why">${esc(x.why)}</div>` : ""}
+        <div class="src"><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.source || "Source")}</a></div></div>
+      </div>`).join("")}
+    </div>`).join("")}
+  </section>`;
+}
+
+/* ---------- U.S. and world ---------- */
+function renderWorld() {
+  const secs = D.worldnews?.sections || {};
+  const order = ["us_top", "us_economy", "world", "markets", "mexico", "cre"];
+  $("#tab-world").innerHTML = order.filter((k) => secs[k]).map((k) => {
+    const items = secs[k].items || [];
+    const lead = items.find((i) => i.image) || items[0];
+    const rest = items.filter((i) => i !== lead);
+    return `<h2>${esc(secs[k].label)}</h2>
+      <div class="grid g-2">
+        <div class="card lead-story">${lead ? `${lead.image ? `<img src="${esc(lead.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+          <a class="hl" href="${esc(lead.link)}" target="_blank" rel="noopener">${esc(lead.title)}</a>
+          <div class="meta muted small">${esc(lead.source || "")} · ${ago(lead.published)}</div>
+          ${lead.summary ? `<p class="small">${esc(lead.summary)}</p>` : ""}` : `<p class="empty">No stories.</p>`}</div>
+        <div class="card">${newsList(rest, 7)}</div>
+      </div>`;
+  }).join("") || `<p class="empty">News not loaded yet.</p>`;
+}
+
 /* ---------- Economy ---------- */
 function renderEconomy() {
   const inds = D.economy?.indicators || [];
@@ -147,8 +208,9 @@ function renderEconomy() {
       <div class="label">${esc(i.name)} · <span title="${esc(i.why)}">${esc(i.freq)}</span></div>
       <div class="value">${nf(i.latest.value, i.unit === "index" && i.latest.value > 1000 ? 0 : i.unit.startsWith("k") ? 0 : 2)}<span class="small muted"> ${esc(i.unit)}</span></div>
       <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, goodUp[i.id] ?? true)} ${esc(i.change.label)}` : ""}</div>
-      ${spark(i.history, { unit: i.unit === "%" ? "%" : " " + i.unit })}
+      <div class="recap">${esc(recap(i.name, i.latest.value, i.unit, i.change, i.unit === "index" && i.latest.value > 1000 ? 0 : 2))}</div>
       <div class="sub">${esc(i.why)}</div>
+      ${chartBox(spark(i.history, { unit: i.unit === "%" ? "%" : " " + i.unit, h: 110, cls: "chart" }), `${fdate(i.history?.[0]?.[0])} to ${fdate(i.latest.date)}`)}
       <div class="sub">${fdate(i.latest.date)} · <a href="${esc(i.source_url)}" target="_blank" rel="noopener">${esc(i.source)}</a> ${flag(i.check)}
       ${i.check?.status === "independent" ? `<br>${esc(i.check.source)}: ${nf(i.check.value)}%` : ""}</div>
     </div>`).join("")}</div>`;
@@ -172,7 +234,9 @@ function renderHotels() {
   ${t ? `<div class="card"><div class="grid g-tiles">
       <div class="tile"><div class="label">Travelers screened, ${fdate(t.latest.date)}</div><div class="value">${ni(t.latest.value)}</div></div>
       <div class="tile"><div class="label">7-day average</div><div class="value">${ni(t.avg7)}</div><div class="sub">${delta(t.avg7_vs_prior_week_pct)} vs prior week${t.avg7_vs_last_year_pct != null ? " · " + delta(t.avg7_vs_last_year_pct) + " vs last year" : ""}</div></div>
-    </div>${spark(t.history, { h: 120, cls: "chart", digits: 0 })}
+    </div>
+    <p class="recap">${esc(`Air travel averaged ${ni(t.avg7)} travelers a day over the past week, ${t.avg7_vs_prior_week_pct >= 0 ? "up" : "down"} ${nf(Math.abs(t.avg7_vs_prior_week_pct), 1)}% from the week before.`)}</p>
+    ${chartBox(spark(t.history, { h: 120, cls: "chart", digits: 0 }), "Daily travelers, last 4 months")}
     <p class="muted small"><a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(t.source)}</a> · single source daily</p></div>`
     : `<p class="empty">TSA data not available today.</p>`}
   <h2>Construction pipeline</h2>
@@ -198,7 +262,10 @@ function marketCard(c) {
        ${j.leisure ? `<tr><td>Leisure and hospitality</td><td class="num">${nf(j.leisure.value_k, 1)}</td><td class="num">${delta(j.leisure.yoy_pct)}</td></tr>` : ""}
        </table><p class="muted small">BLS, ${fdate((j.total || j.leisure || {}).period)}</p>`;
   const perf = (c.performance || []).map((p) => `<p class="small">${esc(p.period)}: ${p.occupancy_pct != null ? `occupancy <b>${nf(p.occupancy_pct, 1)}%</b>` : ""}${p.adr != null ? ` · ADR $${nf(p.adr)}` : ""}${p.visitors != null ? ` · ${ni(p.visitors)} visitors` : ""} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.source)}</a></p>`).join("");
-  return `<div class="card" id="m-${esc(c.id)}">
+  const ph = (D.images?.markets || {})[c.id];
+  const hero = ph ? `<div class="hero" style="background-image:url('${esc(ph.url)}')"><span class="credit"><a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.credit || "Wikimedia Commons")}</a>, ${esc(ph.license)}, ${esc(ph.taken.slice(0, 7))}</span></div>`
+    : `<div class="hero panel"></div>`;
+  return `<div class="card" id="m-${esc(c.id)}">${hero}
     <div style="display:flex;justify-content:space-between;gap:12px;align-items:start">
       <div><h3>${esc(c.name)}</h3><div class="muted small">${esc(c.hesperus)}</div><div class="muted small">Airports: ${esc(c.airports.join(", "))}</div></div>
       <div style="text-align:right"><div class="score">${ex.score ?? "–"}</div><div class="muted small">Experiences score</div></div>
@@ -269,13 +336,14 @@ function renderNews() {
   <div class="card">${newsList(items, 30)}</div>
   <h2>Major brands</h2>
   <div class="card"><table>
-    <tr><th>Brand</th><th class="num">Price</th><th class="num">1 day</th><th class="num">Year to date</th><th style="width:22%">6 months</th><th>Latest filings</th><th>Check</th></tr>
+    <tr><th>Brand</th><th class="num">Price</th><th class="num">1 day</th><th class="num">Year to date</th><th>Latest filings</th><th>Check</th></tr>
     ${(b.major || []).map((r) => `<tr><td><b>${esc(r.name)}</b> <span class="muted">${esc(r.ticker)}</span></td>
       <td class="num">${r.close != null ? nf(r.close) : "–"}</td><td class="num">${delta(r.chg_1d_pct, "%", true, 2)}</td><td class="num">${delta(r.chg_ytd_pct)}</td>
-      <td>${spark(r.history, { h: 28 })}</td>
       <td class="small">${(r.filings || []).slice(0, 2).map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.form)} ${fdate(f.date)}</a>`).join("<br>")}</td>
       <td>${flag(r.check)}</td></tr>`).join("")}
-  </table><p class="muted small">Prices: ${esc((b.major || [])[0]?.primary_source || "Yahoo Finance")} (single source; no free second source). Filings: SEC EDGAR.</p></div>
+  </table>
+  ${chartBox(`<div class="grid g-2">${(b.major || []).map((r) => `<div><div class="small"><b>${esc(r.name)}</b> ${r.chg_ytd_pct != null ? `· ${r.chg_ytd_pct >= 0 ? "up" : "down"} ${nf(Math.abs(r.chg_ytd_pct), 1)}% this year` : ""}</div>${spark(r.history, { h: 70, cls: "chart" })}</div>`).join("")}</div>`, "Share prices, last 6 months")}
+  <p class="muted small">Prices: ${esc((b.major || [])[0]?.primary_source || "Yahoo Finance")} (single source; no free second source). Filings: SEC EDGAR.</p></div>
   <div class="grid g-2" style="margin-top:12px">
     ${(b.major || []).map((r) => `<div class="card"><h3>${esc(r.name)}</h3>${newsList((n.by_brand || {})[r.id], 4)}</div>`).join("")}
   </div>
@@ -303,17 +371,19 @@ function renderStatus() {
 function showTab(name) {
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
   document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.id === "tab-" + name));
+  document.body.dataset.tab = name;
   history.replaceState(null, "", "#" + name);
 }
 
 (async function main() {
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
-  const [economy, hotels, markets, emerging, news, brands, status, listings] = await Promise.all([
+  const [economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images] = await Promise.all([
     load("economy.json"), load("hotels.json"), load("markets.json"), load("emerging.json"),
     load("news.json"), load("brands.json"), load("status.json"), load("listings.csv", true),
+    load("brief.json"), load("worldnews.json"), load("images.json"),
   ]);
-  Object.assign(D, { economy, hotels, markets, emerging, news, brands, status, listings });
-  for (const fn of [renderStatus, renderToday, renderEconomy, renderHotels, renderMarkets, renderEmerging, renderNews]) {
+  Object.assign(D, { economy, hotels, markets, emerging, news, brands, status, listings, brief, worldnews, images });
+  for (const fn of [renderStatus, renderToday, renderWorld, renderEconomy, renderHotels, renderMarkets, renderEmerging, renderNews]) {
     try { fn(); } catch (err) { console.error(fn.name, err); }
   }
   const h = location.hash.slice(1);

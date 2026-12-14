@@ -6,15 +6,19 @@ import sys
 import traceback
 
 import brands
+import brief
 import economy
 import emerging
 import hotels
+import images
 import markets
 import news
+import worldnews
 from common import CONFIG, DATA, now_iso, write_json
 
-MODULES = [("news", news), ("economy", economy), ("hotels", hotels), ("brands", brands),
-           ("markets", markets), ("emerging", emerging)]
+MODULES = [("news", news), ("worldnews", worldnews), ("economy", economy), ("hotels", hotels),
+           ("brands", brands), ("markets", markets), ("images", images), ("emerging", emerging),
+           ("brief", brief)]
 
 
 def main(only: list[str]):
@@ -31,6 +35,11 @@ def main(only: list[str]):
     # Hand-entered files the page also shows
     DATA.mkdir(parents=True, exist_ok=True)
     shutil.copy(CONFIG / "manual" / "listings.csv", DATA / "listings.csv")
+    # Keep the last status of modules not run this time (partial runs)
+    from common import read_json
+    prev = (read_json(DATA / "status.json", {}) or {}).get("sections", [])
+    ran = {s["section"] for s in sections}
+    sections = [s for s in prev if s["section"] not in ran and s["section"] in dict(MODULES)] + sections
     write_json("status.json", {"updated": now_iso(), "sections": sections})
     bad = sum(1 for s in sections for i in s["items"] if not i["ok"])
     good = sum(1 for s in sections for i in s["items"] if i["ok"])

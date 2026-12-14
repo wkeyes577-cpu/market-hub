@@ -165,3 +165,38 @@ def agree(a, b, tol_abs=None, tol_pct=None):
     if tol_pct is not None and b != 0 and abs(a / b - 1) * 100 <= tol_pct:
         return "match"
     return "mismatch"
+
+
+# ---------- image currency rules ----------
+import re as _re
+from datetime import timedelta as _td
+
+HOTEL_WORDS = _re.compile(r"\b(hotel|hotels|resort|resorts|inn|lodge|suites)\b", _re.I)
+
+
+def image_url_date(url: str):
+    """A date embedded in an image URL (e.g. /wp-content/uploads/2026/11/), or None."""
+    m = _re.search(r"/(20\d{2})/(0[1-9]|1[0-2])/", url or "")
+    if m:
+        return date(int(m.group(1)), int(m.group(2)), 1)
+    m = _re.search(r"(20\d{2})[-_]?(0[1-9]|1[0-2])[-_]?([0-3]\d)", url or "")
+    if m:
+        try:
+            return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            return None
+    return None
+
+
+def current_image(url: str | None, title: str, published_iso: str | None):
+    """Apply Will's rule: city/hotel photos must be within 2 years of this refresh.
+    Hotel stories need a verifiable image date; others need a recent article."""
+    if not url:
+        return None
+    cutoff = today() - _td(days=730)
+    if HOTEL_WORDS.search(title or ""):
+        d = image_url_date(url)
+        return url if d and d >= cutoff else None
+    if published_iso and published_iso[:10] >= cutoff.isoformat():
+        return url
+    return None
