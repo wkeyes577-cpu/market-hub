@@ -55,10 +55,15 @@ def gazetteer(status: Status):
         text = z.read(z.namelist()[0]).decode("latin-1")
         out = {}
         lines = text.splitlines()
-        head = [h.strip() for h in lines[0].split("\t")]
+        head = [h.strip().lstrip("\ufeff") for h in lines[0].split("\t")]
         for line in lines[1:]:
             parts = dict(zip(head, [p.strip() for p in line.split("\t")]))
-            out[parts["GEOID"]] = (float(parts["INTPTLAT"]), float(parts["INTPTLONG"]))
+            lat_k = next(k for k in parts if "LAT" in k.upper())
+            lon_k = next(k for k in parts if "LONG" in k.upper() or k.upper().endswith("LON"))
+            try:
+                out[parts["GEOID"]] = (float(parts[lat_k]), float(parts[lon_k]))
+            except ValueError:
+                continue
         status.ok("Census gazetteer", str(y))
         return out
     status.fail("Census gazetteer", "not found")

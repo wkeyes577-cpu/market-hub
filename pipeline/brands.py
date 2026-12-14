@@ -49,11 +49,6 @@ def run():
             status.ok(f"Yahoo {b['ticker']}")
         except Exception as e:  # noqa: BLE001
             status.fail(f"Yahoo {b['ticker']}", e)
-        try:
-            scl = dict(stooq(b["stooq"]))
-            status.ok(f"Stooq {b['ticker']}")
-        except Exception as e:  # noqa: BLE001
-            status.fail(f"Stooq {b['ticker']}", e)
         row["primary_source"] = "Yahoo Finance"
         if not closes and scl:
             closes = sorted(scl.items())

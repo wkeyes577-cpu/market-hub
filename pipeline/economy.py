@@ -116,7 +116,7 @@ INDICATORS = [
     {"id": "BAMLH0A0HYM2", "name": "High-yield credit spread", "why": "Lender risk appetite", "unit": "%", "freq": "Daily",
      "change": "bp_1w", "check": None},
     {"id": "SP500", "name": "S&P 500", "why": "Wealth effect for upper-income travelers", "unit": "index", "freq": "Daily",
-     "change": "pct_1w", "check": "stooq_spx"},
+     "change": "pct_1w", "check": "yahoo_spx"},
     {"id": "CPIAUCSL", "name": "CPI, headline", "why": "Inflation and rate path", "unit": "% y/y", "freq": "Monthly",
      "transform": "yoy", "check": "bls:CUSR0000SA0"},
     {"id": "CPILFESL", "name": "CPI, core", "why": "Underlying inflation", "unit": "% y/y", "freq": "Monthly",
@@ -196,10 +196,11 @@ def _check(ind, raw_obs, status: Status):
             other = nyfed(kind.split("_")[1])
             v = other.get(last_d)
             return {"source": "New York Fed", "date": last_d, "value": v, "status": agree(last_v, v, tol_abs=0.01)}
-        if kind == "stooq_spx":
-            other = stooq_close("^spx")
+        if kind == "yahoo_spx":
+            from brands import yahoo
+            other = yahoo("^GSPC")
             v = other.get(last_d)
-            return {"source": "Stooq", "date": last_d, "value": v, "status": agree(last_v, v, tol_pct=0.2)}
+            return {"source": "Yahoo Finance", "date": last_d, "value": v, "status": agree(last_v, v, tol_pct=0.2)}
         if kind.startswith("bls:"):
             sid = kind.split(":", 1)[1]
             other = bls_series([sid])[sid]

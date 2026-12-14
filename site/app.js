@@ -273,7 +273,7 @@ function renderNews() {
       <td>${spark(r.history, { h: 28 })}</td>
       <td class="small">${(r.filings || []).slice(0, 2).map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.form)} ${fdate(f.date)}</a>`).join("<br>")}</td>
       <td>${flag(r.check)}</td></tr>`).join("")}
-  </table><p class="muted small">Prices: ${esc((b.major || [])[0]?.primary_source || "Yahoo Finance")}, checked against Stooq where available. Filings: SEC EDGAR.</p></div>
+  </table><p class="muted small">Prices: ${esc((b.major || [])[0]?.primary_source || "Yahoo Finance")} (single source; no free second source). Filings: SEC EDGAR.</p></div>
   <div class="grid g-2" style="margin-top:12px">
     ${(b.major || []).map((r) => `<div class="card"><h3>${esc(r.name)}</h3>${newsList((n.by_brand || {})[r.id], 4)}</div>`).join("")}
   </div>
