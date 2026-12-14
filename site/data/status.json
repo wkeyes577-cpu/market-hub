@@ -1,86 +1,6 @@
 {
- "updated": "2026-12-14T20:50:24+00:00",
+ "updated": "2026-12-14T22:06:21+00:00",
  "sections": [
-  {
-   "section": "economy",
-   "items": [
-    {
-     "source": "BLS API",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED DGS10",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED SOFR",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED DFF",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED BAMLH0A0HYM2",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED SP500",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED CPIAUCSL",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED CPILFESL",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED CUSR0000SEHB",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED PAYEMS",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED UNRATE",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED USLAH",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED UMCSENT",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED A191RL1Q225SBEA",
-     "ok": true,
-     "detail": ""
-    },
-    {
-     "source": "FRED DEXMXUS",
-     "ok": true,
-     "detail": ""
-    }
-   ]
-  },
   {
    "section": "hotels",
    "items": [
@@ -188,16 +108,6 @@
      "source": "National Hurricane Center",
      "ok": true,
      "detail": ""
-    }
-   ]
-  },
-  {
-   "section": "brief",
-   "items": [
-    {
-     "source": "Daily brief",
-     "ok": true,
-     "detail": "57 candidates, fallback written"
     }
    ]
   },
@@ -437,66 +347,6 @@
    ]
   },
   {
-   "section": "worldnews",
-   "items": [
-    {
-     "source": "Google News: U.S.",
-     "ok": true,
-     "detail": "60 items"
-    },
-    {
-     "source": "NPR News",
-     "ok": true,
-     "detail": "10 items"
-    },
-    {
-     "source": "Google News: Business",
-     "ok": true,
-     "detail": "60 items"
-    },
-    {
-     "source": "NPR Economy",
-     "ok": true,
-     "detail": "10 items"
-    },
-    {
-     "source": "Google News: World",
-     "ok": true,
-     "detail": "60 items"
-    },
-    {
-     "source": "BBC World",
-     "ok": true,
-     "detail": "26 items"
-    },
-    {
-     "source": "Google News: global markets",
-     "ok": true,
-     "detail": "60 items"
-    },
-    {
-     "source": "BBC Business",
-     "ok": true,
-     "detail": "39 items"
-    },
-    {
-     "source": "Google News: Mexico",
-     "ok": true,
-     "detail": "60 items"
-    },
-    {
-     "source": "Google News: commercial real estate",
-     "ok": true,
-     "detail": "58 items"
-    },
-    {
-     "source": "Google News: CRE finance",
-     "ok": true,
-     "detail": "21 items"
-    }
-   ]
-  },
-  {
    "section": "images",
    "items": [
     {
@@ -558,6 +408,246 @@
      "source": "Photo Aspen, CO",
      "ok": true,
      "detail": "no current photo; colored panel shown"
+    }
+   ]
+  },
+  {
+   "section": "worldnews",
+   "items": [
+    {
+     "source": "Google News: U.S.",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "NPR News",
+     "ok": true,
+     "detail": "10 items"
+    },
+    {
+     "source": "Google News: Business",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "NPR Economy",
+     "ok": true,
+     "detail": "10 items"
+    },
+    {
+     "source": "Google News: World",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "BBC World",
+     "ok": true,
+     "detail": "26 items"
+    },
+    {
+     "source": "Google News: global markets",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "BBC Business",
+     "ok": true,
+     "detail": "39 items"
+    },
+    {
+     "source": "Google News: Mexico",
+     "ok": true,
+     "detail": "60 items"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "items": [
+    {
+     "source": "BLS API",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DGS2",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DGS5",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DGS10",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DGS30",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED T10Y2Y",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DPRIME",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED MORTGAGE30US",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED SOFR",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DFF",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED BAMLH0A0HYM2",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED SP500",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED CPIAUCSL",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED CPILFESL",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED CUSR0000SEHB",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED PAYEMS",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED UNRATE",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED USLAH",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED UMCSENT",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED A191RL1Q225SBEA",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DEXMXUS",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED target range",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Fed meeting calendar",
+     "ok": true,
+     "detail": "Jan 26-27, 2027"
+    }
+   ]
+  },
+  {
+   "section": "cre",
+   "items": [
+    {
+     "source": "FRED DRCRELEXFACBS",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED CREACBW027SBOG",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED SUBLPDRCSN",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED COMREPUSQ159N",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED TLCOMCONS",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo VNQ",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Google News: commercial real estate",
+     "ok": true,
+     "detail": "56 items"
+    },
+    {
+     "source": "Commercial Observer",
+     "ok": true,
+     "detail": "17 items"
+    },
+    {
+     "source": "Google News: CRE deals",
+     "ok": true,
+     "detail": "50 items"
+    },
+    {
+     "source": "Google News: CRE lending",
+     "ok": true,
+     "detail": "5 items"
+    },
+    {
+     "source": "Google News: CRE sectors",
+     "ok": true,
+     "detail": "53 items"
+    }
+   ]
+  },
+  {
+   "section": "brief",
+   "items": [
+    {
+     "source": "Daily brief",
+     "ok": true,
+     "detail": "kept today's AI brief"
     }
    ]
   }

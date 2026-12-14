@@ -1,0 +1,1706 @@
+{
+ "indicators": [
+  {
+   "id": "DRCRELEXFACBS",
+   "group": null,
+   "name": "CRE loan delinquency rate (banks)",
+   "why": "Stress in commercial property loans",
+   "unit": "%",
+   "freq": "Quarterly",
+   "latest": {
+    "date": "2026-07-01",
+    "value": 1.48
+   },
+   "change": {
+    "label": "vs prior quarter",
+    "value": -0.04,
+    "unit": "pp"
+   },
+   "history": [
+    [
+     "2021-10-01",
+     0.78
+    ],
+    [
+     "2022-01-01",
+     0.75
+    ],
+    [
+     "2022-04-01",
+     0.72
+    ],
+    [
+     "2022-07-01",
+     0.63
+    ],
+    [
+     "2022-10-01",
+     0.69
+    ],
+    [
+     "2023-01-01",
+     0.78
+    ],
+    [
+     "2023-04-01",
+     0.85
+    ],
+    [
+     "2023-07-01",
+     1.06
+    ],
+    [
+     "2023-10-01",
+     1.16
+    ],
+    [
+     "2024-01-01",
+     1.21
+    ],
+    [
+     "2024-04-01",
+     1.42
+    ],
+    [
+     "2024-07-01",
+     1.52
+    ],
+    [
+     "2024-10-01",
+     1.56
+    ],
+    [
+     "2025-01-01",
+     1.57
+    ],
+    [
+     "2025-04-01",
+     1.57
+    ],
+    [
+     "2025-07-01",
+     1.57
+    ],
+    [
+     "2025-10-01",
+     1.58
+    ],
+    [
+     "2026-01-01",
+     1.56
+    ],
+    [
+     "2026-04-01",
+     1.52
+    ],
+    [
+     "2026-07-01",
+     1.48
+    ]
+   ],
+   "check": {
+    "status": "none",
+    "source": null
+   },
+   "source": "FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DRCRELEXFACBS"
+  },
+  {
+   "id": "CREACBW027SBOG",
+   "group": null,
+   "name": "CRE loans held by U.S. banks",
+   "why": "Bank appetite for property lending",
+   "unit": "$ bn",
+   "freq": "Weekly",
+   "latest": {
+    "date": "2026-12-02",
+    "value": 3175.124
+   },
+   "change": {
+    "label": "year over year",
+    "value": 3.97,
+    "unit": "%"
+   },
+   "history": [
+    [
+     "2024-12-11",
+     3002.236
+    ],
+    [
+     "2024-12-18",
+     3003.447
+    ],
+    [
+     "2024-12-25",
+     2999.933
+    ],
+    [
+     "2025-01-01",
+     2998.273
+    ],
+    [
+     "2025-01-08",
+     3000.481
+    ],
+    [
+     "2025-01-15",
+     3003.003
+    ],
+    [
+     "2025-01-22",
+     3004.187
+    ],
+    [
+     "2025-01-29",
+     3002.392
+    ],
+    [
+     "2025-02-05",
+     3004.358
+    ],
+    [
+     "2025-02-12",
+     3009.505
+    ],
+    [
+     "2025-02-19",
+     3008.345
+    ],
+    [
+     "2025-02-26",
+     3014.101
+    ],
+    [
+     "2025-03-05",
+     3010.544
+    ],
+    [
+     "2025-03-12",
+     3010.127
+    ],
+    [
+     "2025-03-19",
+     3008.068
+    ],
+    [
+     "2025-03-26",
+     3006.615
+    ],
+    [
+     "2025-04-02",
+     3004.68
+    ],
+    [
+     "2025-04-09",
+     3006.539
+    ],
+    [
+     "2025-04-16",
+     3006.35
+    ],
+    [
+     "2025-04-23",
+     3009.046
+    ],
+    [
+     "2025-04-30",
+     3011.536
+    ],
+    [
+     "2025-05-07",
+     3011.01
+    ],
+    [
+     "2025-05-14",
+     3009.97
+    ],
+    [
+     "2025-05-21",
+     3009.775
+    ],
+    [
+     "2025-05-28",
+     3010.086
+    ],
+    [
+     "2025-06-04",
+     3013.724
+    ],
+    [
+     "2025-06-11",
+     3014.711
+    ],
+    [
+     "2025-06-18",
+     3013.168
+    ],
+    [
+     "2025-06-25",
+     3014.023
+    ],
+    [
+     "2025-07-02",
+     3014.998
+    ],
+    [
+     "2025-07-09",
+     3018.909
+    ],
+    [
+     "2025-07-16",
+     3020.248
+    ],
+    [
+     "2025-07-23",
+     3019.838
+    ],
+    [
+     "2025-07-30",
+     3021.862
+    ],
+    [
+     "2025-08-06",
+     3021.988
+    ],
+    [
+     "2025-08-13",
+     3026.392
+    ],
+    [
+     "2025-08-20",
+     3023.952
+    ],
+    [
+     "2025-08-27",
+     3026.13
+    ],
+    [
+     "2025-09-03",
+     3025.625
+    ],
+    [
+     "2025-09-10",
+     3027.923
+    ],
+    [
+     "2025-09-17",
+     3029.47
+    ],
+    [
+     "2025-09-24",
+     3032.021
+    ],
+    [
+     "2025-10-01",
+     3030.18
+    ],
+    [
+     "2025-10-08",
+     3032.962
+    ],
+    [
+     "2025-10-15",
+     3039.955
+    ],
+    [
+     "2025-10-22",
+     3040.049
+    ],
+    [
+     "2025-10-29",
+     3040.611
+    ],
+    [
+     "2025-11-05",
+     3041.72
+    ],
+    [
+     "2025-11-12",
+     3044.483
+    ],
+    [
+     "2025-11-19",
+     3050.485
+    ],
+    [
+     "2025-11-26",
+     3054.032
+    ],
+    [
+     "2025-12-03",
+     3055.263
+    ],
+    [
+     "2025-12-10",
+     3062.916
+    ],
+    [
+     "2025-12-17",
+     3060.551
+    ],
+    [
+     "2025-12-24",
+     3062.236
+    ],
+    [
+     "2025-12-31",
+     3060.342
+    ],
+    [
+     "2026-01-07",
+     3063.567
+    ],
+    [
+     "2026-01-14",
+     3064.886
+    ],
+    [
+     "2026-01-21",
+     3067.709
+    ],
+    [
+     "2026-01-28",
+     3070.317
+    ],
+    [
+     "2026-02-04",
+     3071.131
+    ],
+    [
+     "2026-02-11",
+     3074.786
+    ],
+    [
+     "2026-02-18",
+     3076.211
+    ],
+    [
+     "2026-02-25",
+     3074.436
+    ],
+    [
+     "2026-03-04",
+     3075.717
+    ],
+    [
+     "2026-03-11",
+     3075.611
+    ],
+    [
+     "2026-03-18",
+     3079.478
+    ],
+    [
+     "2026-03-25",
+     3082.596
+    ],
+    [
+     "2026-04-01",
+     3086.538
+    ],
+    [
+     "2026-04-08",
+     3087.702
+    ],
+    [
+     "2026-04-15",
+     3091.127
+    ],
+    [
+     "2026-04-22",
+     3091.009
+    ],
+    [
+     "2026-04-29",
+     3091.545
+    ],
+    [
+     "2026-05-06",
+     3093.851
+    ],
+    [
+     "2026-05-13",
+     3098.081
+    ],
+    [
+     "2026-05-20",
+     3099.857
+    ],
+    [
+     "2026-05-27",
+     3100.729
+    ],
+    [
+     "2026-06-03",
+     3100.401
+    ],
+    [
+     "2026-06-10",
+     3107.338
+    ],
+    [
+     "2026-06-17",
+     3107.985
+    ],
+    [
+     "2026-06-24",
+     3107.614
+    ],
+    [
+     "2026-07-01",
+     3103.162
+    ],
+    [
+     "2026-07-08",
+     3106.811
+    ],
+    [
+     "2026-07-15",
+     3111.151
+    ],
+    [
+     "2026-07-22",
+     3114.249
+    ],
+    [
+     "2026-07-29",
+     3117.114
+    ],
+    [
+     "2026-08-05",
+     3119.231
+    ],
+    [
+     "2026-08-12",
+     3124.079
+    ],
+    [
+     "2026-08-19",
+     3131.614
+    ],
+    [
+     "2026-08-26",
+     3129.478
+    ],
+    [
+     "2026-09-02",
+     3130.71
+    ],
+    [
+     "2026-09-09",
+     3136.36
+    ],
+    [
+     "2026-09-16",
+     3140.026
+    ],
+    [
+     "2026-09-23",
+     3143.698
+    ],
+    [
+     "2026-09-30",
+     3149.415
+    ],
+    [
+     "2026-10-07",
+     3154.525
+    ],
+    [
+     "2026-10-14",
+     3158.092
+    ],
+    [
+     "2026-10-21",
+     3151.394
+    ],
+    [
+     "2026-10-28",
+     3156.186
+    ],
+    [
+     "2026-11-04",
+     3159.231
+    ],
+    [
+     "2026-11-11",
+     3163.007
+    ],
+    [
+     "2026-11-18",
+     3169.282
+    ],
+    [
+     "2026-11-25",
+     3171.458
+    ],
+    [
+     "2026-12-02",
+     3175.124
+    ]
+   ],
+   "check": {
+    "status": "none",
+    "source": null
+   },
+   "source": "FRED",
+   "source_url": "https://fred.stlouisfed.org/series/CREACBW027SBOG"
+  },
+  {
+   "id": "SUBLPDRCSN",
+   "group": null,
+   "name": "Banks tightening CRE lending standards",
+   "why": "Net share of banks making loans harder to get (Fed survey)",
+   "unit": "net %",
+   "freq": "Quarterly",
+   "latest": {
+    "date": "2026-10-01",
+    "value": 8.8
+   },
+   "change": {
+    "label": "vs prior quarter",
+    "value": 20.1,
+    "unit": "pts"
+   },
+   "history": [
+    [
+     "2021-10-01",
+     -9.1
+    ],
+    [
+     "2022-01-01",
+     -14.5
+    ],
+    [
+     "2022-04-01",
+     0.0
+    ],
+    [
+     "2022-07-01",
+     41.5
+    ],
+    [
+     "2022-10-01",
+     52.9
+    ],
+    [
+     "2023-01-01",
+     57.6
+    ],
+    [
+     "2023-04-01",
+     66.7
+    ],
+    [
+     "2023-07-01",
+     68.3
+    ],
+    [
+     "2023-10-01",
+     67.2
+    ],
+    [
+     "2024-01-01",
+     42.4
+    ],
+    [
+     "2024-04-01",
+     30.6
+    ],
+    [
+     "2024-07-01",
+     20.6
+    ],
+    [
+     "2024-10-01",
+     16.4
+    ],
+    [
+     "2025-01-01",
+     8.1
+    ],
+    [
+     "2025-04-01",
+     10.9
+    ],
+    [
+     "2025-07-01",
+     11.5
+    ],
+    [
+     "2025-10-01",
+     3.3
+    ],
+    [
+     "2026-01-01",
+     -3.6
+    ],
+    [
+     "2026-04-01",
+     -3.3
+    ],
+    [
+     "2026-07-01",
+     -11.3
+    ],
+    [
+     "2026-10-01",
+     8.8
+    ]
+   ],
+   "check": {
+    "status": "none",
+    "source": null
+   },
+   "source": "FRED",
+   "source_url": "https://fred.stlouisfed.org/series/SUBLPDRCSN"
+  },
+  {
+   "id": "COMREPUSQ159N",
+   "group": null,
+   "name": "Commercial property prices",
+   "why": "Direction of CRE values (BIS index)",
+   "unit": "% y/y",
+   "freq": "Quarterly",
+   "latest": {
+    "date": "2026-04-01",
+    "value": 8.807
+   },
+   "change": {
+    "label": "vs prior quarter",
+    "value": 1.26,
+    "unit": "pp"
+   },
+   "history": [
+    [
+     "2021-10-01",
+     13.842
+    ],
+    [
+     "2022-01-01",
+     11.847
+    ],
+    [
+     "2022-04-01",
+     8.894
+    ],
+    [
+     "2022-07-01",
+     2.31
+    ],
+    [
+     "2022-10-01",
+     -1.604
+    ],
+    [
+     "2023-01-01",
+     -0.46
+    ],
+    [
+     "2023-04-01",
+     1.589
+    ],
+    [
+     "2023-07-01",
+     -1.061
+    ],
+    [
+     "2023-10-01",
+     -6.094
+    ],
+    [
+     "2024-01-01",
+     -7.298
+    ],
+    [
+     "2024-04-01",
+     -8.728
+    ],
+    [
+     "2024-07-01",
+     -11.751
+    ],
+    [
+     "2024-10-01",
+     -2.841
+    ],
+    [
+     "2025-01-01",
+     -3.046
+    ],
+    [
+     "2025-04-01",
+     -5.132
+    ],
+    [
+     "2025-07-01",
+     5.134
+    ],
+    [
+     "2025-10-01",
+     1.59
+    ],
+    [
+     "2026-01-01",
+     7.549
+    ],
+    [
+     "2026-04-01",
+     8.807
+    ]
+   ],
+   "check": {
+    "status": "none",
+    "source": null
+   },
+   "source": "FRED",
+   "source_url": "https://fred.stlouisfed.org/series/COMREPUSQ159N"
+  },
+  {
+   "id": "TLCOMCONS",
+   "group": null,
+   "name": "Commercial construction spending",
+   "why": "New supply coming",
+   "unit": "$ mn ann.",
+   "freq": "Monthly",
+   "latest": {
+    "date": "2026-10-01",
+    "value": 122210.0
+   },
+   "change": {
+    "label": "year over year",
+    "value": -3.56,
+    "unit": "%"
+   },
+   "history": [
+    [
+     "2021-12-01",
+     109367.0
+    ],
+    [
+     "2022-01-01",
+     114247.0
+    ],
+    [
+     "2022-02-01",
+     117550.0
+    ],
+    [
+     "2022-03-01",
+     118580.0
+    ],
+    [
+     "2022-04-01",
+     123388.0
+    ],
+    [
+     "2022-05-01",
+     126226.0
+    ],
+    [
+     "2022-06-01",
+     130679.0
+    ],
+    [
+     "2022-07-01",
+     135657.0
+    ],
+    [
+     "2022-08-01",
+     136626.0
+    ],
+    [
+     "2022-09-01",
+     138721.0
+    ],
+    [
+     "2022-10-01",
+     143318.0
+    ],
+    [
+     "2022-11-01",
+     143462.0
+    ],
+    [
+     "2022-12-01",
+     146348.0
+    ],
+    [
+     "2023-01-01",
+     147069.0
+    ],
+    [
+     "2023-02-01",
+     146646.0
+    ],
+    [
+     "2023-03-01",
+     148856.0
+    ],
+    [
+     "2023-04-01",
+     152839.0
+    ],
+    [
+     "2023-05-01",
+     155003.0
+    ],
+    [
+     "2023-06-01",
+     153773.0
+    ],
+    [
+     "2023-07-01",
+     153848.0
+    ],
+    [
+     "2023-08-01",
+     153969.0
+    ],
+    [
+     "2023-09-01",
+     155765.0
+    ],
+    [
+     "2023-10-01",
+     151023.0
+    ],
+    [
+     "2023-11-01",
+     150539.0
+    ],
+    [
+     "2023-12-01",
+     148719.0
+    ],
+    [
+     "2024-01-01",
+     142852.0
+    ],
+    [
+     "2024-02-01",
+     145636.0
+    ],
+    [
+     "2024-03-01",
+     144274.0
+    ],
+    [
+     "2024-04-01",
+     138122.0
+    ],
+    [
+     "2024-05-01",
+     135726.0
+    ],
+    [
+     "2024-06-01",
+     135444.0
+    ],
+    [
+     "2024-07-01",
+     133720.0
+    ],
+    [
+     "2024-08-01",
+     134612.0
+    ],
+    [
+     "2024-09-01",
+     133437.0
+    ],
+    [
+     "2024-10-01",
+     131748.0
+    ],
+    [
+     "2024-11-01",
+     131406.0
+    ],
+    [
+     "2024-12-01",
+     132017.0
+    ],
+    [
+     "2025-01-01",
+     130975.0
+    ],
+    [
+     "2025-02-01",
+     133782.0
+    ],
+    [
+     "2025-03-01",
+     132444.0
+    ],
+    [
+     "2025-04-01",
+     132822.0
+    ],
+    [
+     "2025-05-01",
+     130731.0
+    ],
+    [
+     "2025-06-01",
+     128841.0
+    ],
+    [
+     "2025-07-01",
+     128817.0
+    ],
+    [
+     "2025-08-01",
+     129870.0
+    ],
+    [
+     "2025-09-01",
+     128091.0
+    ],
+    [
+     "2025-10-01",
+     126725.0
+    ],
+    [
+     "2025-11-01",
+     125371.0
+    ],
+    [
+     "2025-12-01",
+     123238.0
+    ],
+    [
+     "2026-01-01",
+     124308.0
+    ],
+    [
+     "2026-02-01",
+     124246.0
+    ],
+    [
+     "2026-03-01",
+     123872.0
+    ],
+    [
+     "2026-04-01",
+     123156.0
+    ],
+    [
+     "2026-05-01",
+     123787.0
+    ],
+    [
+     "2026-06-01",
+     123315.0
+    ],
+    [
+     "2026-07-01",
+     123691.0
+    ],
+    [
+     "2026-08-01",
+     123177.0
+    ],
+    [
+     "2026-09-01",
+     122856.0
+    ],
+    [
+     "2026-10-01",
+     122210.0
+    ]
+   ],
+   "check": {
+    "status": "none",
+    "source": null
+   },
+   "source": "FRED",
+   "source_url": "https://fred.stlouisfed.org/series/TLCOMCONS"
+  },
+  {
+   "id": "VNQ",
+   "name": "Listed real estate (Vanguard REIT ETF, VNQ)",
+   "why": "Daily market read on property values",
+   "unit": "$",
+   "freq": "Daily",
+   "latest": {
+    "date": "2026-12-14",
+    "value": 94.82
+   },
+   "change": {
+    "label": "1-week change",
+    "value": -1.49,
+    "unit": "%"
+   },
+   "history": [
+    [
+     "2025-12-15",
+     89.73
+    ],
+    [
+     "2025-12-22",
+     88.24
+    ],
+    [
+     "2025-12-30",
+     89.22
+    ],
+    [
+     "2026-01-07",
+     88.5
+    ],
+    [
+     "2026-01-14",
+     90.87
+    ],
+    [
+     "2026-01-22",
+     90.36
+    ],
+    [
+     "2026-01-29",
+     90.71
+    ],
+    [
+     "2026-02-05",
+     90.82
+    ],
+    [
+     "2026-02-12",
+     93.25
+    ],
+    [
+     "2026-02-20",
+     94.88
+    ],
+    [
+     "2026-02-27",
+     95.69
+    ],
+    [
+     "2026-03-06",
+     93.55
+    ],
+    [
+     "2026-03-13",
+     92.16
+    ],
+    [
+     "2026-03-20",
+     88.75
+    ],
+    [
+     "2026-03-27",
+     87.0
+    ],
+    [
+     "2026-04-06",
+     90.36
+    ],
+    [
+     "2026-04-13",
+     93.33
+    ],
+    [
+     "2026-04-20",
+     97.03
+    ],
+    [
+     "2026-04-27",
+     94.78
+    ],
+    [
+     "2026-05-04",
+     95.46
+    ],
+    [
+     "2026-05-11",
+     96.69
+    ],
+    [
+     "2026-05-18",
+     95.01
+    ],
+    [
+     "2026-05-26",
+     97.22
+    ],
+    [
+     "2026-06-02",
+     94.52
+    ],
+    [
+     "2026-06-09",
+     97.67
+    ],
+    [
+     "2026-06-16",
+     98.06
+    ],
+    [
+     "2026-06-24",
+     97.01
+    ],
+    [
+     "2026-07-01",
+     96.82
+    ],
+    [
+     "2026-07-09",
+     97.09
+    ],
+    [
+     "2026-07-16",
+     100.07
+    ],
+    [
+     "2026-07-23",
+     98.69
+    ],
+    [
+     "2026-07-30",
+     99.49
+    ],
+    [
+     "2026-08-06",
+     98.04
+    ],
+    [
+     "2026-08-13",
+     98.58
+    ],
+    [
+     "2026-08-20",
+     98.6
+    ],
+    [
+     "2026-08-27",
+     97.65
+    ],
+    [
+     "2026-09-03",
+     96.66
+    ],
+    [
+     "2026-09-11",
+     94.8
+    ],
+    [
+     "2026-09-18",
+     92.91
+    ],
+    [
+     "2026-09-25",
+     90.99
+    ],
+    [
+     "2026-10-02",
+     89.5
+    ],
+    [
+     "2026-10-09",
+     90.65
+    ],
+    [
+     "2026-10-16",
+     91.76
+    ],
+    [
+     "2026-10-23",
+     92.69
+    ],
+    [
+     "2026-10-30",
+     93.94
+    ],
+    [
+     "2026-11-06",
+     95.73
+    ],
+    [
+     "2026-11-13",
+     96.47
+    ],
+    [
+     "2026-11-20",
+     92.56
+    ],
+    [
+     "2026-11-30",
+     95.15
+    ],
+    [
+     "2026-12-07",
+     96.25
+    ],
+    [
+     "2026-12-14",
+     94.82
+    ],
+    [
+     "2026-12-14",
+     94.82
+    ]
+   ],
+   "check": {
+    "status": "none"
+   },
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/VNQ"
+  }
+ ],
+ "sections": {
+  "top": {
+   "label": "Top CRE stories",
+   "items": [
+    {
+     "title": "Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rN29Pa3p4SFRJbjFuYndodUFZSzVvWWM0M2d2RmkxVnZpdDdieTVicDZISWQ3blcxWE55dWdzUW5iMTFQWjRzWHFyTVl5MjlmZUowVU40R2ZJOUZfQ3BGME9R?oc=5",
+     "source": "Yield PRO",
+     "published": "2026-12-14T21:40:39+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Marcus & Millichap Brokers $6.75M Sale of Multifamily Property on Florida’s Space Coast",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55ZzNLRnB1VHJ6dXRPTG5USk91XzVrWU1OT2RIMDJiUEVEUU1qVnZURlNoZXlfMmJyank0enpyb2NqZTFGVnc2TGlibTRSUGw4RmpBb0hSQkNWM1pCWkxUeEpQT2g?oc=5",
+     "source": "Yield PRO",
+     "published": "2026-12-14T21:26:40+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Power uncertainty reshapes Bay Area development after PG&E warns of delays",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3NXMVdWcFNnei1oQzR0ZWhOcExVM29LUlY3U3pHeE5BRXdna0szS3JpTFZmd2F4UFFrNlRkckJfQ0ZYcHpZUDcwYTdwcmlxak1ucGMtbGx2b3hIWEZXTGFPc09UN2lrdkEyblB1QVVCUzFuYmkxSWtjbmVqNnhjcXFyNkUzUGtyQmtJWDh6LVU4OTlFMk1qaFVoRDlXcGNDTUFF?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T21:24:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Pasley Commercial Interiors Partners with Commercial Brokers in Colorado Springs and Denver to Fix the Most Expensive Mistake in Choosing Commercial Space",
+     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQTEdaekt6U3RWUThXZ3lBLVBmWFRaS3ByUm9GallQc0xWR2JFTlN6Nkxzc0c5ZkdNUnpBYkxKUEFBdkFCN3JmZmZ3blJ1cFBDRkhDWjVnazhMY0RYcmRFcjh2a2h4Ui03SGZlSFlnVGJVUDFHQnhHcFZPWmlHLU0teGlZWE9fSmQ5U1M5bVVRTWRMTndISmhSM3ZmMG4yMzMySE81MUp6YXp1a0tUdm5qa2l4TDBRS2d5S1JpUThDc3dseElVZElaNGtWc2FHZVdESko1RUVjRXBUZG5KdnkwNHhxNU84R1pFMEpWZkxhZ3JRRkl0QmhZVHB4RFBuVi1XZ1d2a0J6R1RYVE95WGtRVzBuWUJlMTZudGNyNDItS0Q0bjdMdl9kUjA0SlAxdE9JNEZCVlBfVXdReTg3QWZtWXJOcW0wSkFXakp0RNIB0gJBVV95cUxNZGw1OFczQjRhVDdxcnk1bWNpa19XU0wwX3FMX2pScDlGMkh5WmNyMTJaZmFtRlA4ZWRtNjFLYXQxUlhPcXBIaHo4eXdsdzJyUDRHYnZyQU5xVnRPRDZRanBWMTBBZFBzS19vcmsyOFBsdndIc2RlMGxaVEdFT3oxUmJ3Z1pUNXpRek1RZTVRdWZpV0NlUFozZGp2bGVMdS14bk1CRzAzMktHdTVuQlZqTnp2RWp6UUJhMkVKLUVCM3FJaWNXdV9pckY2dFA1QnRRZVFielVVOWV4TnluUkxWeUhhdmI0eWIwZnF3STVRdHpzdHhDTndiM2pLSlFDdTVMU0dvb3NaTVVFdllsUzZReWtjOEdBWEhBS3lNTno4Q3pVOEFwaW5BMmV0b1F3RmJycG0tWjFsREpqbTJabFBlZzl6TVBsbXhQX09GX2hZMmJOUQ?oc=5",
+     "source": "The Manila Times",
+     "published": "2026-12-14T21:15:49+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Construction Firm Urban Atelier Group Grows to 38K SF at Rudin’s 41 Madison Avenue",
+     "link": "https://commercialobserver.com/2026/12/urban-atelier-lease-rudin-41-madison-avenue/",
+     "source": "Commercial Observer",
+     "published": "2026-12-14T21:13:48+00:00",
+     "summary": "Urban Atelier Group (UAG), a construction firm that specializes in purpose-driven developments, has expanded its footprint at Rudin’s 41 Madison Avenue, Commercial Observer has learned. Urban Atelier added the entire 12,451-square-foot 14th floor to its presence in the building, ",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "This sector now leads Baton Rouge’s commercial real estate market",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzd0dnpDWnRmZktMQWxPU19IZnU0SWgycW5TanpJOXBkWmRxUXV2VVhxd3dSRHhWaVNSb1U4R3NBVU9rLW9WZHYxSi01b2xlNlhJTGwtZkJZRWxjRzBJbGR1QnlJZmFISkduaUJOVExvZGxPVE1VWUExelpnTkZRc3FsU1pKcU96bGplYnE5aHpHcHVjUTJrbE9vMEo?oc=5",
+     "source": "Baton Rouge Business Report",
+     "published": "2026-12-14T21:11:04+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Tom Bow to Leave Durst Organization After 35-Year Run",
+     "link": "https://commercialobserver.com/2026/12/tom-bow-departure-durst-organization/",
+     "source": "Commercial Observer",
+     "published": "2026-12-14T21:10:05+00:00",
+     "summary": "Durst Organization leasing executive Tom Bow will depart the family-run firm after 35 years, the company announced Monday. Bow plans to exit Durst Organization as executive vice president of commercial leasing at the end of 2026. He’s credited with landing major anchor tenant dea",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Parma Heights senior center fetches $32 million",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclRPWjhwdjZJTjNWS2NsQWJhb2xYVURpV3d0Rk9pYVpCVTNDS1RJT2pfQXBMenBvMjdWQmpPNDh4c05pbTJBOGozcThZTDRJSVl2eHVManhNaU5IVlRQREtDVUlJeXNBdWN6ZkVRVEhBZzZKTXpSakliVFJ1T0tDTEJjc3V1dHFNQ1A3bFo1TXhiWTJENll0ZzYxVkl4LWJlaWRrR2hLNWVNcHc?oc=5",
+     "source": "Crain's Cleveland Business",
+     "published": "2026-12-14T21:09:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Northmarq Expands with 12,284 SF Downtown Office Lease",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWFFN2o2NDZuTWRqZmRHVmc1Y3hfQTF3ZXVibUF4N3hMSUJibVd4c3NhYW9hNGdfdV9RelhXbXBPVlRQUmlRaHA1bU9oQVItNTg0Ujk0X3g2QTFvb2oyQUU1SzVyZVU4cEFTXzltclV4RDZEN19TTFNTWkVOV2hVbUo0U2w?oc=5",
+     "source": "Mile High CRE",
+     "published": "2026-12-14T20:59:05+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Marcus & Millichap Arranges $4.4M Sale of Multifamily Property in Minneapolis Suburb",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MR2VZVVAzX2tjUy15bk40UzdzZ3J1Vkx3MkNFTnBJRVpFOVd4bl91Wmx5UFVCSlZOaVlaX0ZaMnQwbWVaYkdyQzBoWGhDLUNnU3hTWlE1V1BLQQ?oc=5",
+     "source": "Yield PRO",
+     "published": "2026-12-14T20:56:28+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "McGuireWoods’ Scott Adams Named Member of the Year at CREDA Northern Virginia Awards",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGxUWVhVQzlQNTA2bTZ6Q2lRU2Y0WTZPcjBKOEJwb0ZGbUVTajh1WWdSVHBFb2tkUmpsdjIyNnB4S3p0dE9WTzVOeFZJTFktY1ZoSkFrS3VzWHBlWGJDWGpGMFV6Y29lakpHd281OUpwQldHSVRWZDdkYXpLYWM1aVFpVVNaRDNhejFFdGdGWURwX05MNFVqZ2JRWmx5V01kNGd4c2MxdEhFZDhSb0duMk5KcElJZEIzZjdvVTNvTmt1bnBNSDJtM0lvdmhDcTVWdHp4M3NmaDY?oc=5",
+     "source": "McGuireWoods",
+     "published": "2026-12-14T20:34:54+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Marcus & Millichap Closes Multifamily Asset Sale in North Hollywood",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13SGFscUtsdUZLSVRwVFVMMVRjX1BZUHlpalFzQ1hHX2Ribi0yQlM0MHprdUZtb01hVjEwdElfN0JrX2FtSTA1T0tkNXdnemhEYWowdlRMRGE2eFBNQWc?oc=5",
+     "source": "Yield PRO",
+     "published": "2026-12-14T20:33:21+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Groceries in California Costs Nearly 11% More than the U.S. Average – and We Grow Our Own Produce",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzlGS3Y5U2hrRnRMQmoxLW9ZWUhmYTlYc1piaE9reFo0YmF1RzZOcnBIVTM1Wm5lU0tQb3FfT2JGZHQyai1mWnRCNWRUOWJzbWNjRGJKNGdPODE4Ykw3MF9ra3ljMnl5VGFJN1RxbzlUamtuS0xHTGtkR3RGbmpBcV9LRVREdVBPUVNzOGdwSnB2d2tfUFFoMlg1X2ZSMFhFSEEwYjRpZjVMeHpjdVVZbzZ1eU5kUVU4ZUx4ZHB5TUs4cjQ?oc=5",
+     "source": "California Globe",
+     "published": "2026-12-14T20:30:05+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
+     "link": "https://commercialobserver.com/2026/12/spear-physical-therapy-lease-49-18-vernon-boulevard/",
+     "source": "Commercial Observer",
+     "published": "2026-12-14T20:18:15+00:00",
+     "summary": "Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leas",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "St. John Properties Breaks Ground on 90,000 SF of New Space at Wake Forest Exchange",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTBzaVBFcHl0Yjd2NUFzSUlfT1pSZlB4YzczQlhkaWgzbUpDM3gyR1RnTVJ3R3NzTjctX20xS3NxWW9qX0lDVFpWbkxUakpNb2tBMjlUM01nQUZscVpnN0hiLVpwUTdoeTZSd0p2cjVoTFZkeVhxR29rNllDZm9jS2tsdnZrMnlpQ1NyYjJzalFLRndYbWpTZE1mNEticEZTc1hOMVZrZV9HbDNwZF92Zi0xU1g1aFR0V3JvWA?oc=5",
+     "source": "citybiz",
+     "published": "2026-12-14T19:52:36+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  },
+  "deals": {
+   "label": "Deals and sales",
+   "items": [
+    {
+     "title": "Massive Piscataway corporate center sells after multimillion-dollar renovations",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1RlRHBIWVEwc2M1YWVpWEY3M1FwU1V6VkhtU3BGbUdrclZnRTZrZFpXcE1PeTdVWG9QOWt1U0RMUExHcXRTZExFWWdJNy0xbGdRcWgyV1V4ZFZkcno4aXpCOUtxTGJVRVNSWVJTUXRBTjdDNTlvalZTTi1vNzRLb3hBeGxrWUhjS3VrV19CcDRaYVFFci1NUE9NS1dWWkVENl9VcENkT2luRnpSSlRIZ3NtNA?oc=5",
+     "source": "NJ.com",
+     "published": "2026-12-14T20:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Amherst commercial property sells for $2.4M - Buffalo Business First",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUQ1a2c4R2RLSzk1OUZ0d2pNTmpLWEdTRTNpWl96anU4T2NqUVVGS0xJaUZFMDVERTNLSzF1ZEpoSlhsYnhqMHVfcHdacGhwSUpJSXVSRE5WNEhDdUREXzB2Uk13TkFGWWlsZ2VqdEJLbFhFa2JreC1ZbEhBVG5YSElFemhJdXctckhiT0pZR3otYlhVQ21YQ3VPLWkxdmJu?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T19:43:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Wholesaler buys Latham warehouse for $4M - Albany Business Review",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeW9KMWxpNTViLU5RSlZzekdmdHNIc0UzRWp0bW9sN2VyRmwwdS1rMnM3M2pHbWZvQzQyRk9jTjVmRXN4aXNwSDc1TVl4bFRnckN6a2xyNnpSTTNwbU9tdk1yQ2lselZmdnM2Nm5zYTBEMEpLY0s2MnVMbTg4ZWR4Nkl0YkthdkZTZGF5cll3?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T19:38:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Winston-Salem apartment complex sold for $4.8 million to Virginia group",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTRkZmhfT3MzNzRtYmtWdTl0VzFqYWxwaVppUEk3Sk9LcWplWFFXelJmT3pKbXdfNTFmeUZfUTBxTDQ5Vnlkb25mekhaZDZoVFJuVTR0WTd2Q0ZGMTBfVEhkbnBZMksxSGVPX0k3dVR4TzZNOURTRlJJRUJ5VlBzNFhlT0JhT2lva2h3dVhoakg1UUhxZnZKcHlxQlI4U0Zrcks5dllxOA?oc=5",
+     "source": "Winston-Salem Journal",
+     "published": "2026-12-14T19:15:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Insurance firm buys Boca Raton office building for $18M",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbk4yTHFpWVM0RW1PNEpTV2tCaXhJdFR0MVF2TGYyeDlaVUhfNW1XTnhJekR6aE9XUE9VMGFMRzFIWFVTeHBPdVkwX1FPRzFvbDYwcUY2ajZ6d3ptU3g3b2cyMkVfR1RmcUhkaXl2UW9CY0pyeXdXeXdfbkd6aHBpc0wxMkhicF9ScGY3ZlhEaHFrNUItVUE2Z3VLU1pWQlFFWW83dUh2aw?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T19:15:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Oklahoma-based convenience store OnCue buys second property in Wichita",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZF9rTUIzdklOa01fcklRNUZLVmY4RXo3V3lYTmNjMjF5RTlXSnFNQlBzRGxMX3ItVkV6blVxZGNEY3JpYjMxVHVTSnpHTUhOQUlFYV9NZ2FaMzkzamItRTJoVGRsUFR6QlVtYmEtcDA4cUtJUU1IYXA3dkZZbS1TSWVqRmtoaWZaaEo4ZWUweXJ2VDIyUndNdlV5ZTNnS0E?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T19:03:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "CenterSquare Acquires Sacramento-Area Retail Center for $8.9M",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzc3eFRkZ0hYb0JyVmt3VjY0VjdYZjFNbzgtckppZVljRzcyaXVhd3dydExiUVU4ZUx5NUZWamd0TmYtQjRTcW9acGJoVmVfX0hsbGpHZ0wtYVRVMDB5SjRpSXk4SkVNby01VF91ZTMxMHc3MUZIdlVGVDB2YjdMNTlGdWFuQms5Zmx1MkxsN0pob3lfelNreWRtSXI?oc=5",
+     "source": "Connect CRE",
+     "published": "2026-12-14T18:44:25+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "News | Fairstead buys Oklahoma City apartment complex",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXQ4TnpsUlBiZFZkakh6QUt3aFVsSGY0R0dveFVTb2llUFJVcXJFZkYtdkIza2gxWjdmM3NtcnJpRlZqRkxSRUJ2bDkzSTlMZjVmdXBpMXlBX2J4MVFVT1ZiNGJSQW5aRkhHYlA3QVNscktyN0FJczhMazNGWll2RWJheUpWd2Z6MjNqR2xheGc?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-14T18:31:32+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "News | Office building in New York's SoHo changes hands",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlJaNW9MYVc4SnctUjF6RUdNNEpCVjRySWFQWTFkd1FwMVZqMlk1YzJBSldwVnZaQ0tPMk1vOG4wN1EyOXlmcWpZTUFJanlYZzRKdV9RVWJpS3NEZGI3UUctNDI3QjdLNlBMNzltVkU1bkNKREp0dW9RRzRlMmQ3elVybFY5Y1ZoaWdUZkY3dHd1dw?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-14T17:18:58+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "JLL Arranges $11 Million Sale of 23,156-Square-Foot Retail Center in Aurora, Colorado",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1NIUkZxZWVrZy1FUnNHMkFmd0ZUZl83TmZpRDlQbHBGa0ZfamprZkJxNXBodG51ZFRJQjFaUVd1NmdjZHhteEl3NmNHd0JQNlJsUEpjc2VaTEhPM0VuZ2d5eExPYzlPVmlBQUUweEZlQ3lwSkZPNHhiZXJ1RmNEbzkxQ3JQX25pbWJSckYtLVpONkw0LUhxTi1BbDdfUVU2TnI3bVVVcHRCX1JJb29Xa2JBMGNNV0w2SkE?oc=5",
+     "source": "Shopping Center Business",
+     "published": "2026-12-14T17:05:45+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Sale of 2400 Market will answer one of office market's biggest questions",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTNlMzVPOGhzTkd4cGRqYk5aTVE2Y2VGN25jVVJ2TlZ0YzZ0aEJOQ2FQUFh3VEkycW83NEJhdnNSQWNVbmZqNWpXT0RrZGw5ajZsYWd5OTlPMkxRcldxSUNZenVMQ1MyaG1OWnlsb04zWU1DemVlc2RaMGlEZGotU1c0Um5OQTJUSDZoQk03czIyOEc0Y0JnaXNSeU5ocmZBUktHYVVfZmw2Vk1y?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T17:02:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Stirling Acquires 174,457-Square-Foot Retail Center in Harvey, Louisiana",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkU1S0JiMWl4X010c2g4MlVDSGFLSTh0a1Z4QkdPUEREX0tqak1jRGd4X2RmUEhuZnlkZVpkelVJcE9aWkMtSmh1ZFhkVlkyYkdJdnNhRlFaUF85bjIya01aQVpKR19VbGV3MTU5VEpteFJZQ3FzX3BnYzhnQUdGamJDNjBzc0lXS256cHFKbnpKZkt6RE52ZktoaENEUEMtbXp3d0ExUUIzUQ?oc=5",
+     "source": "Shopping Center Business",
+     "published": "2026-12-14T17:00:09+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "5 things: That Guy Eyewear closing Oak Park store",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcklkNkMtSWFpbTdTQ0N1azlqb0JmYUpkQlgxMUV4ajVROGo1S1pURGJOUmVEN0pYOERaVHp0OC1fQ3NZY0FWWVE2dzVYX2xkZnNYUlJhRU1GbFZaY3E4VFlLT0wzblF6dXByeDBTeUt5cVotMlNFYVVJS1JJa09Qek1NNjdFZUFVLTIxQy1vbV85Zld4RWVObHdTZ3RKTlNmc1VkNg?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T15:55:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Sagard Real Estate Acquires 398,405-Square-Foot Industrial Portfolio Near DFW Airport",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcy13S21KckRuRnIxaHhybDlwSHUtdUdjWDRUOGlOa0hOX1dXcFdHejJ1QzBsdF9ZZW56dzFLQ2VIMTNWZERxbDJVVWkwRUQ3YlRfUzZVNklBOHhyamNCNW1Mc0xPTFNCMkFnd25TT29ZSnlJZXBOd0szRlBCeTEyYmpPVk02cW52LWp4ZmNWNUN3MDUyNFF6RVlOX2l2QWVFTThEQXdCR0xuTUlnd3ZhZkp0YU9sZlJqM2x1QzRmOHc?oc=5",
+     "source": "citybiz",
+     "published": "2026-12-14T15:42:57+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "News | Empty office shell next to Ritz-Carlton changes hands in Montreal",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmZwbnlJWUpmc0RZdmxUdDZOVnd2VTBDUWNmSjhLRG9hWEc0SVZ1YS1zNUx0enRBMEFsdTJMSmdKQVE3VEpwcDJhLXdVQXlaTUwxdzBzNHFpZ3B4TVBqSERfb3FDRXRnUkVDUVNTUUdZbl9kWFBqaXV4bUNjUUtuMzhCLWZzdjhxS0IyNzVGaEFFTjVMUmh1TTItNU5YUTdIRGFSNFp0U0JDdw?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-14T15:33:33+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  },
+  "lending": {
+   "label": "Lending and distress",
+   "items": [
+    {
+     "title": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pa1Y5emV6Q0xfMkI1aUZSaHgxaTA3bzk4YzNaY1Z1U3NuSWpKZkRKb0FpNm9icWZGTUpwbGNwWi1NTzhZb1hub0w5Vlc3R0dCNEJ1SGJzMjdzVHpDMnRtMXdZdzRDRDlXdGc?oc=5",
+     "source": "HousingWire",
+     "published": "2026-12-14T20:36:47+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "C.D. Smith set to take over Edison site in downtown Milwaukee after judge's OK",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUMySWI0Mm40Wm8xU3JLUEVWM3NodGtBcWxyRXRLS0ZSWVk2RWpfWU5vZGFNZkZLc2NWQVVVOElEbENoaUtYanFWYmx0OC03dlIzaXRXV3dUaWlFQ0ZyRDFJWjBieHZCLXNtcGxlT0llSzBtNVFRc3gtTHIzN0FvVGdqNzdZdXVWaGNGVHhIRWtZb0lzcU1PalJCRDVUdHdfck16THFLM292OGM?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T17:01:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Wilmington Trust wins reversal after Ohio judge rewrites receiver deal",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWljakhRcU04R1RpMFZIOGJleU5iWkEyTGx1VVRsODhGT3lPUTlXRjlWUDQwbFZCN3JOSi1BZnhwN25EVnBDVFFTVUxiNTVodXNteWhpZ1RfYzNxdnlGVWt1TWhwMzVGY2ZxR2NPdndhb2VIWnB4VjNWWEVGaXlkWE5OeDFFYUhyNDVJLUk0aEo4V1hPNTdVUUNGOGx4VW9wMmFBVnU3R25QY3VNTmNvSmpjX3lXSkk?oc=5",
+     "source": "mpamag.com",
+     "published": "2026-12-14T15:58:28+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  },
+  "sectors": {
+   "label": "Office, multifamily, industrial and retail",
+   "items": [
+    {
+     "title": "Boston Industrial Leasing Rebounds as Cox Castle Expands",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XM3RkUFJvQkg0YmhEZG11bzZiVWtvenN5ckdMTy1SYy04c1R4TzJxS2RpRW9wSVBObXhDOTZwMzNFV0pVOVpyaXA3a2lrY2JpQXZDM2cwS1gwbVhmOUNhVTdxNTBqNUpnZGxhMFJsdV93QTh0?oc=5",
+     "source": "www.suaralandak.co.id",
+     "published": "2026-12-14T21:01:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Hong Kong residential rents forecast to rise up to 8% in 2027",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWNleHoxQkZJWVVZSjRMeGxRZlMxSlZfbXJSM3A0VG5rOF9zb09ELXV4TTJia0Zac1MzQlJYX3hzZjUwM0tVV3pTYVlZSFNXTmsxcENlaU1sMG14UHY5WkhWV1Y0ZFlVUFVJcGdpMlJPNEhRRHZNaUdsM3RxNmMwaWh0S25rdFNmSkdTczBUcnBqV3BmUFJUZlBGbw?oc=5",
+     "source": "Real Estate Asia",
+     "published": "2026-12-14T20:32:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Tokyo to see two major retail developments by 2030",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2RzWWRWdnhYcVo4OVY3TjE2MElsWmF2NnNoVjRYNGVGenhNVEJ1Z2ZVSXg5RTF6TUdpYktITncxd1EwREVvb29BUGFjQlRzdnhrNlBVQThadzZzaXJPUXJJRm81YTFNVUEtZDdUXzhGdlhjcFhfRWMyRTJiYWRCelBqVmt0OVdjbk9DVkU5NnRLYW1GT2gtMWZR?oc=5",
+     "source": "Real Estate Asia",
+     "published": "2026-12-14T20:32:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Hunt Midwest lands Owens Corning for massive Northland industrial project",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFFwRXdnSU9QM2s5WGxSbGpBVy1zSjRVMTAyQTNRVHVEeDNxS3daT0xfNzNneFdMMU1MZ05ta2QwclhHWm9OZlBSb251RlZvMktvRG1uUThRamk5UUVpcHpwLXJXR1VraUV0UXlFZGE4N2Q3eUNGckZwbEtyZFJxTXBoU1JBVVhlTHBHem1lY2RONmhyR1NtYUhtSGNGWDhndkxPOVV2cXdSdlU?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T18:50:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "As Manhattan Office Space Tightens, Brooklyn’s Flex Market Picks Up the Slack",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnA5TkhrNUNtbmJ0cEpXZFdjWEZ0UHluR1lJSjNmN2JOWGg4XzU3UGl6aUh1Ti1jaDdxdmsyQXV2M3VBemlnbjJ1VmZfcEw5R0Y3SGxCdlpaM2RXSkU5TGJ4TjFBZTBSU0M3TWphZzhoRmdoVlpnZHZpUzF5b0ZuSkRUQ0lwMFNSd2owS0Z3N3ZnbWJwT3NNYXp0T19uQ3FkekEzaEU0eVQ2RVd6V2xxbUlpMHQ?oc=5",
+     "source": "citybiz",
+     "published": "2026-12-14T18:33:45+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "RSM to Relocate Boston Office from Charlestown to 92,000-Square-Foot Space at Rowes Wharf",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeVgxdWVXa1ZKMFNCY0lvQ1A0VVNXLW8yanFJc005WnJBdTBJX0d0R3ZQUklIUnN5UWlTTk91YjRYRF91X0RockRDQ2VDUDVYMjJxeW04clJZSG0wNjdXN05NaXlscFNPcEVScmRxOWV5TVI0dHRuQnhRanEwOVd6VWhEeUVlN25ieWRiM2FxSFczTy1oTWt3MVlUS0NnZ2VaSVdudFMyYWYwejctYTlXaENGNVNHWWduSkZpUkxZN2M?oc=5",
+     "source": "Boston Real Estate Times",
+     "published": "2026-12-14T18:30:40+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Partners Real Estate Provides Updates on 572,640 SF Spec Industrial Project in Taylor, Texas",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYU8zRUUxY2JTbUU5WEw3cmVLSWllZmJjdTloVVVNby1uam1Ob0RrUW1fekkyNHZRSUpnalo0MXNSY1MyQWRNRFNDaGxGU3d2QlE0RXphRWpQdDE2aXRDRDBWVzVSNkJCRTRvNWxiNy1aNzliU2JvT0FXMjRvWlpKWUV2Qm9rTTBLdXlNZXNNWXRaRlZJclZSZFhoME9hV3NHdFdiRWxFZlhlNHJBZmY5OGpPT2pWOEdCQWhRbw?oc=5",
+     "source": "REBusinessOnline",
+     "published": "2026-12-14T17:02:21+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Ko Plans Aggressive Leasing Push for The Atrium",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlVTd1pTYWlPZzV5aU9ONllMdGwtOXltYjFpNm9wVzlfc1k2RVRGUDlFOFNhVzVOeGNwbFdUN2xnMTNzbXBnOW9nbnhocV9rbmJzc3B3QVZqNkpXWThTbzlYdGRtWHZ5eGFvSnhoUnMtN3c2NTFkMzdaLUIyVURqckNQLXRqeEUz?oc=5",
+     "source": "Orange County Business Journal",
+     "published": "2026-12-14T17:00:16+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Cyprus job vacancies fall by 12.4% year on year",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVhRWVRuUUxQY1d2MXpUdk1ONjdobWJaZHdmZENvdHItaDAtYXNJTWVaVGt6S0ZwTEprZ2VJdXNmNDNRMG5mQ3BjS1RraE5sYnFuRnZRcmtnbkQ1V1YwN0JYYS1KVGVVLXRMWkZTVHlPNGU2cWVqa1ZZS3VfQ1JILWtmaDZEQ0pJTGc1akRMbnE5d0ZiU3c?oc=5",
+     "source": "Knews, Kathimerini",
+     "published": "2026-12-14T17:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "S&P/TSX Composite Watch: RioCan Real Estate Investment Trust — Leasing and Redevelopment Shape the REIT Outlook (TSX:REI.UN)",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUU5cFpFa2RvNnZLX3YwT0VlN0tOalE3UmhUanVkNnR2Y0g0X1N5STNLcnRZNjlsaDV4U1daM0hfZy0zWE9aejVVRFM5aG0zcFQ5a2pQMlVLNjBzTWRhQmJIazBPWjFGS2NSZ2RqcHFoODc5V1B5dmFGa3NUeldoNFRSZ2QwdkNQS2pxWFpnNXQwLWNaQXdVbEhKQUJTSGR3OUtmakVNcmR4aUQzRDdxeTdZM2U0b3VyNDNTRHNYSUM3X1hjQWxPTWpwT01lQzlGZUZzSERlYUZlZlo2NzlGMldXR00tQQ?oc=5",
+     "source": "kalkine.ca",
+     "published": "2026-12-14T14:36:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Movers & Shakers: Canadian architecture firm Audax establishes US base in West Palm Beach",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnN3b2hMdldSaERUdENYZUwybThQQ2RJTXR0cy1HR1FQWUVfOUVtUWhXQy1DMzFucUNiWVBlWjF1Q2NLc0lkUGs1Rm0tNGk1UFhZbDlJTkdTdmNEekp6N1pQNmNlNUNsNmlYRmw0MGdvNnpjaWlTWEpPbmlFZlZSVFh0ZmQ0Zm50UUxjUEVzZFBRQV9BQklPczhhZw?oc=5",
+     "source": "The Real Deal",
+     "published": "2026-12-14T14:30:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "TCS picks up 4 lakh sq ft office in Pune in 15-year, Rs 586 cr rental deal",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQ05ORnlIOFhKYkJhdHFPb2d6MEFtSWRvZUl0My1xUFJOVHRvRGlLRzJ0VHZzTGtqVHJiRno1MWxRd2QtUDhOaTBweTNEWUhaRHFCNHRyOV9FaFBUcGR6WnlDNmJCa3p3QWp2NlNaNjB4aThJMXVZN0xqRjBTeHZuYTJVQTVVUlQ1SlFKV21WM2dLLWVHcklMcXVxZ3ppRG9OZzRGMGNPQ1MzZ2JQNWxUTXRmbG54cnl5YW5nLW02YzJuZ3JiWmJPQU1GdklHZExhRXkwOVpxOVB1UVpXVFFiMkx5WWhUZWRZSUV1LXpuQ1UxUVNjYWRWWHNqVdIBgAJBVV95cUxQaXFxYnNBS2U5QndtZWhCMzM0cHotNFMxeU1EQmRVQ2RTaVF2UnFqc0g2WkV5VUs2djl4NGN2V19mNU4wZURaVWNYUW5FTTNtUzVZYi1ESEVOdE42OWNuWW1ZSW9remg0bVZWX3d6MXBXcTJETHhndEJUVTVpS1FmcXFNRlBHU2JJc1BOM05yLUJqb0x5NU8wUXRTZWFpbkpKYTZlcmRHWWQ1T3lwYVRxa2pSTWVtSGM4ZmV1REFidHFMRVU3UDc5R05zOG9VRHhlcFhsQWtka3VZZFBvbmR5U2d2djdQRWRBX0NYUDdlX3A5U0MydWxNNG1xSHV6eDNO?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-14T13:39:44+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Savills Secures Leasing Commitments to 340 Oxford Street",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFVEYmd2VThYUmhpcGJjNjhMbFhHcTA2WllwY2VXNHQtd0RBbVdnVV9CdEhZWXQzWWRvdF9OZHlIN0gwakJRQ2N5NjNRN00xSzRSekxQa1ZxYVQ2OVN0N0w2ZzZWb2E2U1FfWTZoYVI0Z00xamdhdEFiaHJGT2pwNkpnSnVJdjg?oc=5",
+     "source": "Retail & Leisure International",
+     "published": "2026-12-14T12:58:30+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND)",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnpHVzRLT1R4a2dSY0N0aGlodHlvdnJueklrQXlkenFxME56U2lpOU5DSEFrZzBvSVVVWjh3LXZVem9BVG5PY2JvLUE0ZGlwZnJpR2JWTXVEUmp5eGQtZEEzd2hKODJaeEpHVXhVSkNMYXdTTmhyZ3hBQ2FMZjR4bFpNX3BpcWJVUklzX1JZZGRpdzFnWkdVTFZ0YnhFUWZ3QllhVERXdnBVQW1CRndwSlJTbzh6eFcw?oc=5",
+     "source": "kalkine.co.uk",
+     "published": "2026-12-14T12:14:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Industrial Tenants Are Adding Inland Space Without Leaving the Coasts",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3VaSmJJczJVZ0FtaVlZOFN0RWx6a2twUEplTDY4NHNaZFJSbmlVeGktalNsUC1BelhuYnNQcnAySUQ5TVVyZnhIclBWSGIwVjUybTItNG1kRHdTSmFhTnRBOUR6MkNQWWotaUZLV01SOFJsNFJVWjU5S2FpZUZ1UlRmRWdzR3pUX3RUYlJ2bnVETUpCN3lHeUV3MFdLaWI5aWFZ?oc=5",
+     "source": "Globest",
+     "published": "2026-12-14T11:06:25+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  }
+ }
+}
