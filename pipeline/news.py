@@ -29,6 +29,23 @@ MARKET_WORDS = {
 
 MAX_AGE_DAYS = 10
 
+HOSPITALITY_WORDS = ["hotel", "resort", "hospitality", "inn ", "suites", "lodging", "tourism", "tourist", "visitor",
+                     "travel", "airport", "airline", "convention", "restaurant", "michelin", "festival", "venue",
+                     "development", "developer", "rooftop", "spa", "golf", "casino", "short-term rental", "airbnb"]
+DEAL_WORDS = ["hotel", "resort", "inn", "lodging", "hospitality", "portfolio"]
+DEAL_EXCLUDE = ["print", "photograph", "poster", "slim aarons", "lego"]
+
+
+def _relevant(item, words) -> bool:
+    low = f" {item['title']} ".lower()
+    return any(w in low for w in words)
+
+
+def _mentions(item, market_id) -> bool:
+    words = MARKET_WORDS.get(market_id, [])
+    text = f"{item['title']} {item.get('summary', '')}"
+    return any(w in text for w in words)
+
 
 def _clean(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
@@ -99,10 +116,13 @@ def run():
     for m in markets["core"] + markets["watch"]:
         q = f'{m["news_query"]} when:7d'
         got = _fetch(gnews.format(q=quote_plus(q)), None, status, f"Google News: {m['name']}")
+        got = [g for g in got if _relevant(g, HOSPITALITY_WORDS)]
         per_market[m["id"]] = got
         items += got
         dq = feeds["deal_query"].format(market=m["name"].split(",")[0]) + " when:30d"
-        deals[m["id"]] = _fetch(gnews.format(q=quote_plus(dq)), None, status, f"Deal news: {m['name']}")
+        got = _fetch(gnews.format(q=quote_plus(dq)), None, status, f"Deal news: {m['name']}")
+        deals[m["id"]] = [g for g in got if _relevant(g, DEAL_WORDS) and _mentions(g, m["id"])
+                          and not _relevant(g, DEAL_EXCLUDE)]
     for b in all_brands:
         got = _fetch(gnews.format(q=quote_plus(b["news_query"] + " hotel when:7d")), None, status, f"Google News: {b['name']}")
         per_brand[b["id"]] = got

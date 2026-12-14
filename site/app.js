@@ -115,7 +115,9 @@ function renderToday() {
     .sort((a, b) => (a.date || "").localeCompare(b.date || "")).slice(0, 10);
   const mism = (D.economy?.indicators || []).filter((i) => i.check?.status === "mismatch");
   const failed = (D.status?.sections || []).flatMap((s) => s.items.filter((i) => !i.ok));
-  const coreNews = (D.news?.items || []).filter((i) => (i.markets || []).length || (i.brands || []).length).slice(0, 5);
+  const TRADE = ["Hotel Dive", "Hospitality Net", "Hotel Management", "Lodging Magazine", "Skift"];
+  const isHotel = (i) => /hotel|resort|hospitality|lodging|revpar/i.test(i.title);
+  const coreNews = (D.news?.items || []).filter((i) => isHotel(i) && ((i.markets || []).length || (i.brands || []).length || TRADE.includes(i.source))).slice(0, 6);
   const hur = D.markets?.hurricanes;
 
   el.innerHTML = `
