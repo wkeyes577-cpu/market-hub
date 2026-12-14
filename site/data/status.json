@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:46:14+00:00",
+ "updated": "2026-12-14T20:50:24+00:00",
  "sections": [
   {
    "section": "economy",
@@ -500,34 +500,24 @@
    "section": "images",
    "items": [
     {
-     "source": "Photo Austin, TX",
-     "ok": true,
-     "detail": "2025-03-23"
-    },
-    {
-     "source": "Photo San Antonio, TX",
-     "ok": true,
-     "detail": "2026-01-10"
-    },
-    {
      "source": "Photo New York, NY",
+     "ok": true,
+     "detail": "2026-04-17"
+    },
+    {
+     "source": "Photo Washington, DC",
      "ok": true,
      "detail": "no current photo; colored panel shown"
     },
     {
-     "source": "Photo Washington, DC",
-     "ok": false,
-     "detail": "HTTP 429"
-    },
-    {
      "source": "Photo Miami and Miami Beach, FL",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "2025-04-18"
     },
     {
      "source": "Photo Jupiter, FL",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2024-12-25"
     },
     {
      "source": "Photo Taos, NM",
@@ -536,8 +526,8 @@
     },
     {
      "source": "Photo Huntsville, AL",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "no current photo; colored panel shown"
     },
     {
      "source": "Photo Los Cabos, Mexico",
@@ -551,13 +541,13 @@
     },
     {
      "source": "Photo Scottsdale, AZ",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "2025-05-08"
     },
     {
      "source": "Photo Nashville, TN",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "2026-02-24"
     },
     {
      "source": "Photo Charleston, SC",
