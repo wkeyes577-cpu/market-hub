@@ -1,0 +1,675 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T20:29:16+00:00",
+ "categories": [
+  {
+   "id": "hospitality",
+   "label": "Hospitality real estate"
+  },
+  {
+   "id": "cre",
+   "label": "Commercial real estate"
+  },
+  {
+   "id": "us",
+   "label": "U.S. news"
+  },
+  {
+   "id": "global",
+   "label": "Global news"
+  }
+ ],
+ "key_numbers": {
+  "10-year Treasury yield": {
+   "value": 4.93,
+   "unit": "%",
+   "date": "2026-12-10",
+   "change": {
+    "label": "1-week change",
+    "value": -15,
+    "unit": "bp"
+   }
+  },
+  "SOFR": {
+   "value": 4.13,
+   "unit": "%",
+   "date": "2026-12-11",
+   "change": {
+    "label": "1-week change",
+    "value": 22,
+    "unit": "bp"
+   }
+  },
+  "High-yield credit spread": {
+   "value": 3.8,
+   "unit": "%",
+   "date": "2026-12-11",
+   "change": {
+    "label": "1-week change",
+    "value": 25,
+    "unit": "bp"
+   }
+  },
+  "S&P 500": {
+   "value": 7066.17,
+   "unit": "index",
+   "date": "2026-12-11",
+   "change": {
+    "label": "1-week change",
+    "value": -3.16,
+    "unit": "%"
+   }
+  },
+  "CPI, headline": {
+   "value": 3.733,
+   "unit": "% y/y",
+   "date": "2026-11-01",
+   "change": {
+    "label": "vs prior month",
+    "value": 0.02,
+    "unit": "pp"
+   }
+  },
+  "Unemployment rate": {
+   "value": 4.0,
+   "unit": "%",
+   "date": "2026-11-01",
+   "change": {
+    "label": "vs prior month",
+    "value": -0.1,
+    "unit": "pp"
+   }
+  },
+  "Mexican pesos per U.S. dollar": {
+   "value": 19.744,
+   "unit": "MXN",
+   "date": "2026-12-04",
+   "change": {
+    "label": "1-week change",
+    "value": 0.5,
+    "unit": "%"
+   }
+  },
+  "U.S. hotel week": {
+   "week_ending": "2026-12-05",
+   "occupancy": 57.8,
+   "occupancy_yoy": 1.0,
+   "adr": 165.02,
+   "adr_yoy": 2.8,
+   "revpar": 95.32,
+   "revpar_yoy": 3.8
+  }
+ },
+ "candidates": [
+  {
+   "id": 1,
+   "title": "Travelers Are Returning To Los Cabos In Big Numbers As Hotel Occupancy Jumps & The Peso Drops",
+   "source": "Cabo Sun",
+   "published": "2026-12-11T15:57:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
+   "image": null,
+   "summary": "Travelers Are Returning To Los Cabos In Big Numbers As Hotel Occupancy Jumps & The Peso Drops &nbsp;&nbsp; Cabo Sun",
+   "category": "hospitality"
+  },
+  {
+   "id": 2,
+   "title": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+   "source": "The Points Guy",
+   "published": "2026-12-14T20:03:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+   "image": null,
+   "summary": "1 Hotel Austin review: Inside Austin's newest luxury hotel &nbsp;&nbsp; The Points Guy",
+   "category": "hospitality"
+  },
+  {
+   "id": 3,
+   "title": "Four Seasons Cabo Del Sol Review: A Stellar, Family Friendly Los Cabos Resort",
+   "source": "One Mile at a Time",
+   "published": "2026-12-13T11:28:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YMkZYNlpzSGN5WWxXTUdyNTgxSWk2b1hPbmJ3bG5ZYjdlSkZOSUQ1NlpSWlBYamJyU1VqcFhvazJJaVVRNTl3aWJ0RnBmMXlCdEx2MFl2b3pJYTl4M2lYblY3aWZuUVFIOG15d293?oc=5",
+   "image": null,
+   "summary": "Four Seasons Cabo Del Sol Review: A Stellar, Family Friendly Los Cabos Resort &nbsp;&nbsp; One Mile at a Time",
+   "category": "hospitality"
+  },
+  {
+   "id": 4,
+   "title": "Marcus Hotels JV acquires Marriott Autograph Collection hotel in Palm Desert",
+   "source": "HOTELS Magazine",
+   "published": "2026-12-14T19:46:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRFBvWGk4dG8tQmVkNjB1VHROQTJkZUM0TEd0UTBqQXJqUGhNdkNqd2h6N3ktMGxVdlJFbUktcURocDhWWDBYWDNjLWNSemRqTHhMWFdCOXd3MWdhcW1WcVB2VW9ZckJCaHBWVVpnQ3ozMm9MdG5vaVZQa3NGRWQtdFhveVNiQWNPMlVaZVpWcm5uanF2a2VYWE5xMEpLQnUwMUo5N2lEdw?oc=5",
+   "image": null,
+   "summary": "Marcus Hotels JV acquires Marriott Autograph Collection hotel in Palm Desert &nbsp;&nbsp; HOTELS Magazine",
+   "category": "hospitality"
+  },
+  {
+   "id": 5,
+   "title": "El Tropicano hotel is back, but not quite as you remember it",
+   "source": "San Antonio Express-News",
+   "published": "2026-12-14T18:42:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzZIVlZXc21sLWdXbWkwS0lKYU5wTnlEWUdfSzBTX2tiRmQzTnZlaWRYdnBNR2V2MHg2eHhXeE41eUEwZTR2aDBSdzZoZ05vZ19TdGdrWEt2VExVRk5wRGEzdW5ib203TFN4cUdFRHU1bi1teDhTN3B5RUVpQVJ0MFRFeWZKMVlHZ3RVam5QeXhVSWF0U3I1RjBsOGRZX2pNVDV0QmFfSHY1dTA?oc=5",
+   "image": null,
+   "summary": "El Tropicano hotel is back, but not quite as you remember it &nbsp;&nbsp; San Antonio Express-News",
+   "category": "hospitality"
+  },
+  {
+   "id": 6,
+   "title": "\"Time Of Incredible Opportunity\": Trump Opens G20 Summit At His Swanky Miami Resort",
+   "source": "NDTV",
+   "published": "2026-12-14T17:59:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOThzNFdvdHB0MDhkaHB0WW1ldnZIalJtVmY5OXh4ZzdGVnE4ZWZMNkc0MmNIQk55YVJwcXphNkxiSmpxTmw3bG5RcjNxbnUwR0lxMnd3QWRLaV83UDlZVHk4TVViU1FraGhQdnVOZmVCdndISlM5LUlQR3J1YTJRNksyc2szbGZDelFoYU40YURBS1lmaHM4NGRrN0RVVXMxblZFbWxVTzBDeE9DVDJYcS1wbW9PX0x4a2dfV0h5MmdvNmlnOUpr0gHPAUFVX3lxTE5UQlo0S190REl4Zld4UXZ5cktGMnVpX2FjU2ZXXzhlNmVZVnlLZTZ4WWhjRnJwd05TaWxOMktWTEZvVHVIbXI2OUpTLWJFWU55S3ZDQzhmZTdZT3NaZjBacGFDckdzZmx0SlpwV0JjSVFsd3ZicEtoelMzTFZ4a0RnV3I2WF9qVlBEQVVXSE1UVXVTVVl6UndxVV9oZmF2YmpLOFpWdlFWUGZHb0FTUDF5RTNzM2xvN2pqSlloOGlRMVJ6TnJHZF8wNFRjU1ZXbw?oc=5",
+   "image": null,
+   "summary": "\"Time Of Incredible Opportunity\": Trump Opens G20 Summit At His Swanky Miami Resort &nbsp;&nbsp; NDTV",
+   "category": "hospitality"
+  },
+  {
+   "id": 7,
+   "title": "Business Beyond the Beach: Inside the Kimpton Surfcomber Hotel | South Beach Hospitality",
+   "source": "Miami’s Community News",
+   "published": "2026-12-14T17:56:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRGS1lUTjFMSGQ1VmNUc3ZSYWZoUlQwc3JxLXJ0dmctTUZjZHVTaEtBbE13SnkyZFE0YVBiRkc3aFQtc0RWWUJCTWkyN0RvcU8tc3NkUTk2aGNMNDdfM2t1b2NOMFhncm5lS0ZqclpGdnhoLVNpV1ExaVdMdElUOFlIdWpfYUE0aVBGLTVzNEJGSHVKXzJCdTdYTWlneVpsN1Y1aGhJNS0ya2toemNkbWFnLTJqSmVublhWcF81VTZuNkNh?oc=5",
+   "image": null,
+   "summary": "Business Beyond the Beach: Inside the Kimpton Surfcomber Hotel | South Beach Hospitality &nbsp;&nbsp; Miami’s Community News",
+   "category": "hospitality"
+  },
+  {
+   "id": 8,
+   "title": "Carney staying at Trump-owned hotel near Miami for G20 meeting",
+   "source": "Yahoo News Canada",
+   "published": "2026-12-14T17:14:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LVnR3VVNLTXR4alJIbGQxS3YtcDNoM1Z0THdhbU16TVlwczJoME5uUVVtRks2RlMxU0ZsM0gxUjNoQWJTU2t2R1hLVjdQREpLSmV0SmNjLUdyYnZQXzhCS1VYa01mWmM4aHlIbDE0VVpyZ1kwV3l3VjdzVFdGdw?oc=5",
+   "image": null,
+   "summary": "Carney staying at Trump-owned hotel near Miami for G20 meeting &nbsp;&nbsp; Yahoo News Canada",
+   "category": "hospitality"
+  },
+  {
+   "id": 9,
+   "title": "PM Modi Arrives At Trump's Miami Resort For G20 Summit",
+   "source": "NDTV",
+   "published": "2026-12-14T15:38:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUml2bm9Oay1JVmZnR2VkbG5vTkROUm5BVXBUOTU0MkwzbzliakZTUzhsVTRyZi1Ka05XamhCcXNGMWEtVmhHdFV2VV9EWktKVHl1eVd3S1A1YmdmRUxTT2xNYTBNV0g1a2dvT1hlZEhCaVRBTTBZQ1UxQi1pWnVFelAxWmhlT0xlVXNhQnkyRXYzQ0YyS3ZmTENIVFlvWDNNLTNuS2FrU2ZyMnNVVGpqYdIBuAFBVV95cUxOcHhTTmFfZVJjbnpWbkl3MGlPcnZoSW0tNG1wS3V3ejlFYjZPZGRldG1Fb3l4VHNKdjNYbUcwb2t3b2dEX2tRa2toWFpjS0hrZVBJa1RKMWdjcnJVUE5ydW5HN01YeHVIbTk4U1dRX2ZfY2xnbDI4NHV4SzhlaEhIeWhkR3RZLVZyR0xsTmVFbFBnVmJOaXNqczdudkRKakw4V0xZOGpCSkZsNzJaX3dpWkxlbTV1c1Vj?oc=5",
+   "image": null,
+   "summary": "PM Modi Arrives At Trump's Miami Resort For G20 Summit &nbsp;&nbsp; NDTV",
+   "category": "hospitality"
+  },
+  {
+   "id": 10,
+   "title": "Marcus Hotels & Resorts, PGSA Hospitality acquire California hotel",
+   "source": "Hotel Management",
+   "published": "2026-12-14T14:39:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUowZ2NzQl9VVE9xZWEzUFlvOGd1ZTd1S0hJYTk4Q2VfOG0waUtVMUFtanNBc1E0VkhjSXFQajlpWU0wN1gyV3FkSUNOYW1jUXBrRkl5cXR2S05ST1FzRDBsR2Zqdzk0Zm9sSjkzLTNXbFNvVk0xTmpvVUZ1MXN6bnFBci1jNXNzdG9RWVhWdDNCXzNST0l0a3lScmd2MHhSNDFtREp6cGQ4a0RB?oc=5",
+   "image": null,
+   "summary": "Marcus Hotels & Resorts, PGSA Hospitality acquire California hotel &nbsp;&nbsp; Hotel Management",
+   "category": "hospitality"
+  },
+  {
+   "id": 11,
+   "title": "U.S. hotel performance for October 2026",
+   "source": "Hospitality Net",
+   "published": "2026-12-14T14:19:12+00:00",
+   "link": "https://www.hospitalitynet.org/news/4136047/us-hotel-performance-for-october-2026",
+   "image": null,
+   "summary": "U.S. hotel occupancy hit 68.2%, ADR $176.61, and RevPAR $120.50 in October 2026, with Tampa leading Top 25 Markets gains and only Oahu and Anaheim posting RevPAR declines.",
+   "category": "hospitality"
+  },
+  {
+   "id": 12,
+   "title": "U.S. hotel results for week ending 5 December",
+   "source": "Hospitality Net",
+   "published": "2026-12-14T14:17:58+00:00",
+   "link": "https://www.hospitalitynet.org/news/4136046/us-hotel-results-for-week-ending-5-december",
+   "image": null,
+   "summary": "U.S. hotels posted RevPAR of $95.32 for the week ending 5 December, up 3.8% year over year, with New Orleans leading Top 25 Markets on all three key metrics.",
+   "category": "hospitality"
+  },
+  {
+   "id": 13,
+   "title": "Exterior Work Finally Finishes on 51-Story Hotel Meta Skyscraper at 450 Eleventh Avenue in Hudson Yards, Manhattan",
+   "source": "New York YIMBY",
+   "published": "2026-12-14T13:00:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUW5mNjBicGdFSk1mMHlwWlJnbWF5ajVoREJBZW9OTm9xaXl1a0tqbVVCY3NyS0x2Wms3UG51d0w2VUQyT2pIbzRGTHNiMXdMUGYzNmMydnhwM2ZIZnMyWklFdnJjWGc1OTNmV3BCVVh2SkJSdUVNNW5pZGo2ZE1Hc1d4TkFqNGZHZ05PRktUSVJlM0FZbUUzUmYza01MQS12djNNcFpydEZ1cHdUMnNPVlplVFpKYmtzY2FEdldLWWdxdTR6SU5jN1BtNUlDb0E3SnU2aTdfVHJKUGtJMUZ1MkFudWxodw?oc=5",
+   "image": null,
+   "summary": "Exterior Work Finally Finishes on 51-Story Hotel Meta Skyscraper at 450 Eleventh Avenue in Hudson Yards, Manhattan &nbsp;&nbsp; New York YIMBY",
+   "category": "hospitality"
+  },
+  {
+   "id": 14,
+   "title": "Art Gaysel Turned Miami Beach Hotel Rooms Into Galleries for More Than 30 Queer Artists",
+   "source": "Gayety",
+   "published": "2026-12-13T23:06:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5odjJONlNPejd5eDl4Z1BiQlJncXhGcWZWRS1vcklnSjNGMUNRSElTWEFMVDFlazZjd3NnN3hZc0p4MWVXM2dTb2VkbmZWaDN1LWtHR3luVzVfOHJlQkkyQUdlUld5eWJ6M3V3djdteDlHbmZr?oc=5",
+   "image": null,
+   "summary": "Art Gaysel Turned Miami Beach Hotel Rooms Into Galleries for More Than 30 Queer Artists &nbsp;&nbsp; Gayety",
+   "category": "hospitality"
+  },
+  {
+   "id": 15,
+   "title": "Palm Beach historic inn becomes a living art gallery",
+   "source": "Florida Weekly",
+   "published": "2026-12-13T20:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2xHbzBkR05yRVp1UTV5VUVyMDlEdkg1aktTNExxejdkX1M5ZGxaR1plVThQU1Y4UUd6czFycjM4d0xyZzN0UnVPNUpNVUsxWk93TlhxVVUwVmQxd095QUdhX0lDZ3g1RzFBUEJIaGh5cnZpaUhxS2Eta2s3dWN0MFJ3bUZYRkZnaEtHRTdLaVF6WXlQY3EtMDkxeVlLMmtOcmFSTjR1YlZGNmlPUm12LThfRzhiNGhIM3JkY0VrSmN4Sl9sY1VDN0JlSFFmVWhFX2FQQ2lqRlE?oc=5",
+   "image": null,
+   "summary": "Palm Beach historic inn becomes a living art gallery &nbsp;&nbsp; Florida Weekly",
+   "category": "hospitality"
+  },
+  {
+   "id": 16,
+   "title": "Destiny USA CMBS Investors Wiped Out in Syracuse Mall Deal",
+   "source": "Hoodline",
+   "published": "2026-12-14T19:55:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9MUGo2VW1LLUdsemdDSmhDQXd6MVhpdi1LX05SVU91cUFlTVNPV3pTNlp3VlpURFVJYVhrSmpmQkRlVVZUNXdBTDlLVm9GX1Z3OWtwZ2dNUkVMbHNlYmliX3gyNlh6RUVsRjFmOWdyRDNRR3NZQzJCekRPVVJFQ0lIaFg5bTVJaENzeGtIRHdSUnFyZE90YjFXOS1fdEVva0E?oc=5",
+   "image": null,
+   "summary": "Destiny USA CMBS Investors Wiped Out in Syracuse Mall Deal &nbsp;&nbsp; Hoodline",
+   "category": "cre"
+  },
+  {
+   "id": 17,
+   "title": "St. John Properties Breaks Ground on 90,000 SF of New Space at Wake Forest Exchange",
+   "source": "citybiz",
+   "published": "2026-12-14T19:52:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTBzaVBFcHl0Yjd2NUFzSUlfT1pSZlB4YzczQlhkaWgzbUpDM3gyR1RnTVJ3R3NzTjctX20xS3NxWW9qX0lDVFpWbkxUakpNb2tBMjlUM01nQUZscVpnN0hiLVpwUTdoeTZSd0p2cjVoTFZkeVhxR29rNllDZm9jS2tsdnZrMnlpQ1NyYjJzalFLRndYbWpTZE1mNEticEZTc1hOMVZrZV9HbDNwZF92Zi0xU1g1aFR0V3JvWA?oc=5",
+   "image": null,
+   "summary": "St. John Properties Breaks Ground on 90,000 SF of New Space at Wake Forest Exchange &nbsp;&nbsp; citybiz",
+   "category": "cre"
+  },
+  {
+   "id": 18,
+   "title": "Commercial Amherst property sells for $2.4M - Buffalo Business First",
+   "source": "The Business Journals",
+   "published": "2026-12-14T19:43:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUQ1a2c4R2RLSzk1OUZ0d2pNTmpLWEdTRTNpWl96anU4T2NqUVVGS0xJaUZFMDVERTNLSzF1ZEpoSlhsYnhqMHVfcHdacGhwSUpJSXVSRE5WNEhDdUREXzB2Uk13TkFGWWlsZ2VqdEJLbFhFa2JreC1ZbEhBVG5YSElFemhJdXctckhiT0pZR3otYlhVQ21YQ3VPLWkxdmJu?oc=5",
+   "image": null,
+   "summary": "Commercial Amherst property sells for $2.4M - Buffalo Business First &nbsp;&nbsp; The Business Journals",
+   "category": "cre"
+  },
+  {
+   "id": 19,
+   "title": "Casey hires another firm to sell multiple properties in bankruptcy process",
+   "source": "The Business Journals",
+   "published": "2026-12-14T19:41:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUhpZ1FpZVlzeThoTnpQRHZDM1RqSHphUF9jNW5sWU9oejIzLU9jWms2UllRRk9COTVINlc0RXNBbVc1eTM1N3B4MG9hVjhzaGZ6WnFOTFFSc0Y1OFRuWEVuWnBVZ0ltQlk3N0ZiMG1QREhDRm5iS01GZjRmV3FZNi1TSUR2cWl0?oc=5",
+   "image": null,
+   "summary": "Casey hires another firm to sell multiple properties in bankruptcy process &nbsp;&nbsp; The Business Journals",
+   "category": "cre"
+  },
+  {
+   "id": 20,
+   "title": "Keenan Marina to open at former Tommy’s Boats Comstock Park showroom",
+   "source": "Crain's Grand Rapids Business",
+   "published": "2026-12-14T19:12:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEpMbmxoS241WUFfb3lTWTdXY2NGWWZvMDVnS0RWMkd4NGFCT0x6R1RmSUFJWmhvSlliZTVwSFA1UDBfMTFXcV9MX2R3VEFDbzNhWTJUVjNwdXJGR2NYY0YwWS1KdlZteExZYTNCUHQ1RmxqaVhuSk1lbGdFYm92czA4MDNfRWRUeVFzam11bEE3cTZidEpRb2l1M0ZUN013QzdGR19WaU9oOEZhNHlF?oc=5",
+   "image": null,
+   "summary": "Keenan Marina to open at former Tommy’s Boats Comstock Park showroom &nbsp;&nbsp; Crain's Grand Rapids Business",
+   "category": "cre"
+  },
+  {
+   "id": 21,
+   "title": "Lender seizes River North hotel",
+   "source": "Crain's Chicago Business",
+   "published": "2026-12-14T19:05:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3NWdzVzMnJRN0llQWxNbkh1aHYwYTNpSVhCcGZVV2xxVzAtQ3d0VFRVOF9BTm05VUpfelNCYlVsYjlFX1ZUTXg0X1M3ZmZvUDRaMmZaUU5lUGQ5b1BJSjJaa1NWd3F6TFFIS1o4b2x0Z2xfT1U1T1ItZDIzTVZKcTdfRUI1Y19Zel9PR1pDLWNwMnBxUm5MSXdlSTh0em5raElLQnJieWZwQVU?oc=5",
+   "image": null,
+   "summary": "Lender seizes River North hotel &nbsp;&nbsp; Crain's Chicago Business",
+   "category": "cre"
+  },
+  {
+   "id": 22,
+   "title": "‘No longer for sale’: Myrtle Beach seafood restaurant on iconic fishing pier taken off the market",
+   "source": "Post and Courier",
+   "published": "2026-12-14T19:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTThfUmRDbWpFOGxwd185QkRlUTJrU1RYdWpBSDktTVlIQzIxbFhLUk9UbHlxX3ZDejVlZXQ1SS13SkxjdGxvVFRBMUNUaEk4dklONktBenJvVUYxT0pOcGY3UUFoWFgxZ1pOMmpCM3ZWZV9NSjhQQVZpRHZsdjcxVktSTHJjZFV2eUdXZVpCSVpjWUJfc2V4dGRyMHMyek9OSnFkc1VvM1NVRS1uSmgwVEpPRjBlTVlTVU53RzlqYXpOandObmVUb0h4OUFXMEtlRUtwdHBNT0Y3SnJSV0dzdWcydTBpVmlIbFhhcHpR?oc=5",
+   "image": null,
+   "summary": "‘No longer for sale’: Myrtle Beach seafood restaurant on iconic fishing pier taken off the market &nbsp;&nbsp; Post and Courier",
+   "category": "cre"
+  },
+  {
+   "id": 23,
+   "title": "Marcus & Millichap Capital Corp Provides Financing for Lakewood California Multifamily Property",
+   "source": "Yield PRO",
+   "published": "2026-12-14T18:59:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tWHVjTDBDTzN6QzhYWlhBOXRCOGJfemtXWGhwVVVzRVFsOURXbDRxdThDNFRUT09BMkZvblF3SXAwUkpVOXkxRnB2V2U0SFp0Q2lZ?oc=5",
+   "image": null,
+   "summary": "Marcus & Millichap Capital Corp Provides Financing for Lakewood California Multifamily Property &nbsp;&nbsp; Yield PRO",
+   "category": "cre"
+  },
+  {
+   "id": 24,
+   "title": "CUNY-backed Dominican arts group closes $35M deal for Inwood home",
+   "source": "Crain's New York Business",
+   "published": "2026-12-14T18:37:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQendOZFZFS2IyNkRHYnczZTQwOExwRjVKUGotOXVRSE1iQmRPdVd4NGtVM3FTdlN1czJWMXBuUXdfY2oydE5JRW1VNVNacGZYTTBTYkpLbDN0ekVXWHV0SEVqa3EtNlRlbHFHOG53OUFLSHQ0YzNrYmMxUlk0aWg4akcyWDd1cV82TVcyQWxpR3lNdnA0bmN4R1lYOUhqRTVr?oc=5",
+   "image": null,
+   "summary": "CUNY-backed Dominican arts group closes $35M deal for Inwood home &nbsp;&nbsp; Crain's New York Business",
+   "category": "cre"
+  },
+  {
+   "id": 25,
+   "title": "Global Commercial Real Estate Investment Outlook 2027",
+   "source": "Spherical Insights",
+   "published": "2026-12-14T18:31:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGxhWGdRaHpFa1k0VXFycWVEM0Fsc3RKcEtaNUhPa05yNW5SQVc2MXpGSWRvSUNYVVBTMF9QaVcweElXbzFTRkF5SHAxZEZKcHo2a2diZF9kTVdkcVBnSG40cmVxdFBuMzc1M1g4dUdmNVhIQjUtMEdMaWZUVktMUEFXX1E5ajRkRVZlMGlkSlE3YlVqTWV2VGExNFVoNU5KMnIwamNheFJrcGhIVVJwaF9uTDM5TGR3WG5OVUtMcTh1em9WT3ctODc5T1JGVVhRLXRfVW55dnRuZlk?oc=5",
+   "image": null,
+   "summary": "Global Commercial Real Estate Investment Outlook 2027 &nbsp;&nbsp; Spherical Insights",
+   "category": "cre"
+  },
+  {
+   "id": 26,
+   "title": "New 10-story mixed-use building planned for East Harlem",
+   "source": "Crain's New York Business",
+   "published": "2026-12-14T18:27:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUUtYXBxT0RNb1VsQ3dZRFZQeWh5aDFzaXNvaXRrN3B4TDNLUnF2ZDBLWmI2MVRWUTNTNHpvSmdJTVJfN3h4blNCbTBPeTFVTXVOS2dkbjZGZFo4c05xeHNPSUUtektxRFlmLXItVmdtbVF2ZXp1UGRMeW9HYzhhbl9RdEZyS2txbFZqc2w5TkphRzJjakMxLWZUZHNNUkpUZ1hNbEMyX3ViY3hFYUFpNUE5QVZ1MXc?oc=5",
+   "image": null,
+   "summary": "New 10-story mixed-use building planned for East Harlem &nbsp;&nbsp; Crain's New York Business",
+   "category": "cre"
+  },
+  {
+   "id": 27,
+   "title": "BMO 2026-5C17 raises $479.9 million from CRE",
+   "source": "Asset Securitization Report",
+   "published": "2026-12-14T18:09:25+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWEJLZ2lBWFNVeDljaFRCY01EY3ZtMkVPUW1XV0RfbjhLRU5JYXNyLVdPdVd4RDdYeGxQTmNOX2JBQ3VxQllPTjZWUjQyU0pxQklZc3NCTEV3bUlCX3JaTEN5dFN1alZsMVJZMFlwX0p0N2hvYUtndXl1bU1SYmRZZVRid3V4VFdhSUtkVA?oc=5",
+   "image": null,
+   "summary": "BMO 2026-5C17 raises $479.9 million from CRE &nbsp;&nbsp; Asset Securitization Report",
+   "category": "cre"
+  },
+  {
+   "id": 28,
+   "title": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
+   "source": "The Washington Post",
+   "published": "2026-12-14T19:00:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFd5Zzdhalp1WTNnaUtJQWlyc2s5dlkwOVhlUUl1UnM5UXdfbnVGM3B6YW92dV8xVHJ1aFgzWlVEd1VNeENNLWowYmJCSzVpZHBEWFpKLWoyUDQzajVPb2FuT1lYT2NucmEyX0Z0Y0FBVWlXTHEwYnFlc0pUN29IY2luVXBDay1IUlBSVnRIYUhXMEpKY3ZmXzJ3ekFkd0ZjZmtpRFJucFoxbTVOZ1hlZ3BTMzVSdXhseHc?oc=5",
+   "image": null,
+   "summary": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation &nbsp;&nbsp; The Washington Post See more headlines & perspectives on Google News",
+   "category": "us"
+  },
+  {
+   "id": 29,
+   "title": "Putin calls into G20 to defend his war and criticize everyone else — except Trump",
+   "source": "Politico",
+   "published": "2026-12-14T18:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUtmSEN6azdZOUdrVUtsU05MZnZ6WDdrR2ctRElGcDJMdHdNNFBiaWllR1o0aUdLZEZEYzk4Z2VXbzdfSnhCZFE0Snp6TGxaa05JVzlNTXV2SUJ0a1dfQk9jOS03bzNXVHRqdGczMm9RVU9uUlAwVFFaR1ZrN3V5QlN2N2lWQ19CbEZIWndDbmRVamtUcnV4WE1SdzB6S2J6YkdUSi0zZ0djd21BXzZpN2plUFphTUhVWE1yN1cySHA0SHRYTGc3eg?oc=5",
+   "image": null,
+   "summary": "Putin calls into G20 to defend his war and criticize everyone else — except Trump &nbsp;&nbsp; Politico G20 summit live: Global divisions over AI and wars are on display at G20 as Trump lets cameras i",
+   "category": "us"
+  },
+  {
+   "id": 30,
+   "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
+   "source": "AP News",
+   "published": "2026-12-14T18:44:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaDMtcnZuNXZ1THVfOFFnQjVhVUpjQXdXS2VvRGpfS3Ezck80WWtzcFQ0Sko4UkdiUjlHRjZEODRSRzZBbE9HSWx1QVM2UmZSbXJrN2U4NUtUNUJOaXJ3NEx0UXVPcEh4RGoxcE1XWVBxd2JYU1I2MFJFQmlsNGh4UmtuUTNPbkk5U3VMOWJVdVV0ZjNfb2tyeTVMZ2ROQQ?oc=5",
+   "image": null,
+   "summary": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders &nbsp;&nbsp; AP News See more headlines & perspectives on Google News",
+   "category": "us"
+  },
+  {
+   "id": 31,
+   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+   "source": "The New York Times",
+   "published": "2026-12-14T18:33:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3JHSzMxUXZNM1ItZXlfRmRHaExCTHJUU0UzQ3lZTjVPOXUwNUhYQXFTc09zMEdWWHhqSlBQRF9naENLbUpnelF5ZWRzT0tzNVlLZUo5SE1vamY5aDBtbUpwTlpFR0lxYWxocEJZQXp3TUtjSU14QUpXWHdYRHl4cEpDazlBRzZhdnF5Tg?oc=5",
+   "image": null,
+   "summary": "California Supreme Court Weighs Newsom Death Row Commutations &nbsp;&nbsp; The New York Times See more headlines & perspectives on Google News",
+   "category": "us"
+  },
+  {
+   "id": 32,
+   "title": "Boeing announces another round of layoffs, 800+ Washington workers losing jobs",
+   "source": "KOMO",
+   "published": "2026-12-14T18:31:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWlZURWlwM18weWhKcXN0dTlELXQ1SHh1LVpLTW0xcWhPczNzWUZNOWVjcVpqOE1nNGxZamFyV3NkYmNxRVMxdVZiRWRPS2ZkeERWdUZRSVJnVUl2YlIzOThYRWEwOHJQY2k1X0F4eFBXS1RiXzlkNURRT3UwWl9GZE84dENHaU1Ub1YxR0Q0ekJNVEVqOU93T0lLQUJwa3hBT25pamdKRklqRjljSGd6bXFPYzZNOTc3Ti1iMjlZSTF0TWJYRWwyYWQ5REhMUDFJQnRhWFpfRUhrdVp5d1R4MjlIZnVzNkxCOTM3NjhDR3J2dFdzWnMyMzhxSVpVRHM1REJXajBZTWkyY3BsNlFTbVlJYUtLSmxoSmxURWdaVmR0dno3QTVJU1h2RQ?oc=5",
+   "image": null,
+   "summary": "Boeing announces another round of layoffs, 800+ Washington workers losing jobs &nbsp;&nbsp; KOMO See more headlines & perspectives on Google News",
+   "category": "us"
+  },
+  {
+   "id": 33,
+   "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+   "source": "AP News",
+   "published": "2026-12-14T18:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdrc1ZNMkNQZWw2UFZNMmQ0VloyOTdZVmIwMFNheVZuR1JzSWFPaXNnOS0ya0dJVjJYd0xnajVMVVVJOVRtTXNJOFdwNXFaY2p5cjRmVWJETUJyTHZkX09QQ05XaEdSR1pTclBvQWxheVBqaW14b3BmOEYzYlJMNkZ2eE9mSXZGc1F3M0RTVWRaWkstMlBvTmdfdDRMUQ?oc=5",
+   "image": null,
+   "summary": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools &nbsp;&nbsp; AP News Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms &nbsp",
+   "category": "us"
+  },
+  {
+   "id": 34,
+   "title": "December storm to soak most of East Monday",
+   "source": "The Weather Channel",
+   "published": "2026-12-14T17:33:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbU1yWHRmM05iWVhKamVGMWN5MEJYY0twVkdURC1LN1J5M3lFb1NRbWZaV2cyS3Mxcl92VXV3Y0FxWW1zUW1WVnJYbkVuWHlpSzdBNHBXSjVSMUM4VWNMWHRzZkdCY3lUMTU2ckZZMER4RXB3S2czZDZWdVIzUEx4dTdXN3NhZXRYMzJXVm9Pb0xSSTlCR3hSRUFOcndNVFE?oc=5",
+   "image": null,
+   "summary": "December storm to soak most of East Monday &nbsp;&nbsp; The Weather Channel Severe winter weather takes aim at 210 million people across 25 states, bringing heavy rain and possibly tornadoes to Florid",
+   "category": "us"
+  },
+  {
+   "id": 35,
+   "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+   "source": "The Guardian",
+   "published": "2026-12-14T17:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU04VURzQ0VlN1VCRWV5QnZ4aDk0QzlNcmRmcVVvWDFSOXZSR29tMldaUDhDdEdmWDcxaUczbGtLNzNIM2FISDRxd29EQjQ5YThSZExHaERvS3NWT0E0elRQRjZaZzd0RWdUVDF4UlRUbUd5cUlsa1ZmRGlaUU5GSllJQlBfRTdxMXhheUwyOHBBRlZuRTRDLXBmdmVtUk1GNXZYdg?oc=5",
+   "image": null,
+   "summary": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ &nbsp;&nbsp; The Guardian UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI &nbsp;&n",
+   "category": "us"
+  },
+  {
+   "id": 36,
+   "title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
+   "source": "Bloomberg",
+   "published": "2026-12-14T15:17:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVdFYldOREptTy1iRkdDaHlleHZoNW9hbWd5YkFDX0VTNmlPSE1NY1VKXzZfQ282MjBURXhOZkRkWGdKdGVWQlR6cEIyeHlTWUFBSUtGZzI4QjQ1SlVtLVRkeDV6UnZjZVRkRE10RlNvUWdOTHk0Ym8tRW5uamM4ZW9iR2JWd3dsOWtQVWpTNk9idWFUbWcxMlJ5WVFBb2lRYXNxdHNvaHBHLWFiNGlr?oc=5",
+   "image": null,
+   "summary": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall &nbsp;&nbsp; Bloomberg Canada's annual inflation rate falls sharply to 2.4% in November &nbsp;&nbsp; Reuters Bank of Canada has clear signa",
+   "category": "us"
+  },
+  {
+   "id": 37,
+   "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+   "source": "Reuters",
+   "published": "2026-12-14T15:01:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+   "image": null,
+   "summary": "Oil rebounds from 4-month lows on continued attacks in Middle East &nbsp;&nbsp; Reuters Oil Rebounds After Friday’s Losses Amid Surplus Prospects, Gulf Risks &nbsp;&nbsp; WSJ Oil falls 6% as political",
+   "category": "us"
+  },
+  {
+   "id": 38,
+   "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+   "source": "AP News",
+   "published": "2026-12-14T19:38:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0?oc=5",
+   "image": null,
+   "summary": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ &nbsp;&nbsp; AP News Buffett’s Will Leaves Millions to Friends, Family—and a CNBC Anchor &nbsp;&nbsp; WS",
+   "category": "us"
+  },
+  {
+   "id": 39,
+   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "source": "NPR",
+   "published": "2026-12-14T19:04:49+00:00",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "image": null,
+   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+   "category": "us"
+  },
+  {
+   "id": 40,
+   "title": "Stock Market Today: Dow, S&P 500 Slip; Anthropic in Focus — Live Updates",
+   "source": "WSJ",
+   "published": "2026-12-14T18:58:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0xtaWtZRkNwQ2MweXlIOGtNa2xtcTFqZVpZalgxQnR1Vnd5TTMzWFNIaVctUTRhWDBmRUNPbUdVVzJKOEM2cUY3X3hnWjZmUU5OLXItQ1MzT24xb1FXNElON3NhejFyd1JvUU9FcEpuXy1Na3BCS25CLXBONUd2TXpsSnJsZU0?oc=5",
+   "image": null,
+   "summary": "Stock Market Today: Dow, S&amp;P 500 Slip; Anthropic in Focus — Live Updates &nbsp;&nbsp; WSJ Stocks’ comeback attempt fails as S&amp;P 500 retreats with tech and banks lower: Live updates &nbsp;&nbsp",
+   "category": "us"
+  },
+  {
+   "id": 41,
+   "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+   "source": "AP News",
+   "published": "2026-12-14T18:55:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
+   "image": null,
+   "summary": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on &nbsp;&nbsp; AP News At G20, Trump announces Christmas ceasefire between Russia, Ukraine &nbsp;&nbsp; ABC Ne",
+   "category": "us"
+  },
+  {
+   "id": 42,
+   "title": "Tracking severe weather threats across Central Florida",
+   "source": "WESH",
+   "published": "2026-12-14T18:47:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWF5WVJLNHlmVkVnNGlPQTZPcHBYclhwNnNtQlozYVU4Z2ZjZ2dIOWZkRGZsNXFfNGMzalRvV3BvNWdUN0hqNFp2Q0szSTl1ZVNMS0F4b1RROXpNek04aUd6V3JUbG5kYlQ4RW8xNlNhQ1ktOGw2eUdOaDRnbmdFNFFNcWo1YWdJVWhNbU9mcUFhZm51?oc=5",
+   "image": null,
+   "summary": "Tracking severe weather threats across Central Florida &nbsp;&nbsp; WESH 8 million in Florida on tornado watch as sprawling storm surges across the eastern US &nbsp;&nbsp; ABC News - Breaking News, La",
+   "category": "us"
+  },
+  {
+   "id": 43,
+   "title": "Trump Wants China to Refine American Oil",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-14T18:54:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW96WW4xVnZia01ISW5SdUcxSzE1NDVjTUd3cGhVcDNsenFMajktc1A2bjd4czFBcUZDcUh0WUl1UWthVjFjVlYzbWVZcjZGQld3S3JuRnNWcVRqd25ZVVFROWdJeHRDRjJMMnVEWDN6a1N5VlY0aGlpMUt6RzYwbERZU0lzZ3hGcmxRM1VrQzZaTlRiOHM2RXEweXHSAaIBQVVfeXFMTXM5VExpcHVWOE5Id1R3SmtmN1l4cHVTWXdEMzBfdzdHYnpPN2I1UnluVGk3eGV5a2RQTEFOOWt3RDk5LU12bW9NWE5aZXYzRUVDM2FIMUtKOWRfek5vZDNPUmFFNXZoa3kyNm9FbGJkWWR1N3FXY2ZFbi10dEJBUW9ReElUNjZpc2o2blJjSUNaZThnanFiNnB4NUVRbnA1WGpB?oc=5",
+   "image": null,
+   "summary": "Trump Wants China to Refine American Oil &nbsp;&nbsp; Crude Oil Prices Today | OilPrice.com",
+   "category": "global"
+  },
+  {
+   "id": 44,
+   "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
+   "source": "Bozeman Daily Chronicle",
+   "published": "2026-12-14T18:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS1ZRQmtJYUt6Q2xVdlBPWkE0QUZ5RFJsRVU4YUJIOHRPQWVwT0R4YUp6TEhFQTVoaFhreVM4N3JZYXNCNnJvak56THh6UUlCUUZVOGsyVUo0T2s4NFBhTG83cFVjNHBRYTFacXZ3SU1nLXdDT2ZWM3Z5R0UwbjRzbF9IUVRvalZFRjZONVJIZENNRXBNelE5ZExUUDBacUlSWW1ZYWtpejZLRDZYa2dteHkxakU3LXBkXzB3dE9qM1F3S2lDcnZGeEp0RGpMaGdncWt4WVRVQVExTzgwZEUyYzRtOUhVWDBfU3BRbFJCcmZ0TXU1QlRoY3ZfdzNmVWwx?oc=5",
+   "image": null,
+   "summary": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says &nbsp;&nbsp; Bozeman Daily Chronicle",
+   "category": "global"
+  },
+  {
+   "id": 45,
+   "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
+   "source": "Bloomberg",
+   "published": "2026-12-14T17:34:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZkOVFZZmV5NGRJSnNEbDlONkZ5M21ON2xCcWVsUmtiYnVEY3ljMlBEZnlzLTVYZVM5b05FSDdudzg4VFJzUTYtRnFsYkwzOVA3X3JVcjhtdWdYVUthaWhUY0Vzc3NpU1kyQ1VRVnNmVjFERVlvajBLbDZ3MEJ5SGx1dGtGSkdjX0psOTlTOF9Bcl9fVHhLaUhHYUZtWG5ycWxGTmVtdlliQVpmRWc?oc=5",
+   "image": null,
+   "summary": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices &nbsp;&nbsp; Bloomberg",
+   "category": "global"
+  },
+  {
+   "id": 46,
+   "title": "Wall Street wobbles as bank stocks fall and tech stocks swing",
+   "source": "Union-Bulletin",
+   "published": "2026-12-14T17:31:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSGJJZUlTeGJ3ZEFlODYxR2l6LVFuQ183UWh1ZmxFMzRxMGxaakV5NVZJREZyYWxXUktneGRUQ2liWEZqMEZQQmhSQjg3OUZjSmFzX3B2U1l5SWZBS2taTUoycHpDNnhwd21SUzVBQlZzalIwZFV5ZDJiWVB4WjNTRUc2RnNHUkwyX0p6V2M4ejc0Z0RPU3V5UlZHY2ZtUHhWNC1iVlFFemxqUHNDNmI2bThjbF9TTTFwa1hDZWc4NzZJSWVBc2wzdW8yYjdDNlU2elZZeTVoUGlualdHc1BTcjZsb3N5a1Nm?oc=5",
+   "image": null,
+   "summary": "Wall Street wobbles as bank stocks fall and tech stocks swing &nbsp;&nbsp; Union-Bulletin",
+   "category": "global"
+  },
+  {
+   "id": 47,
+   "title": "US, Mexico will not sign trade pact at G20, Sheinbaum says",
+   "source": "StreetInsider",
+   "published": "2026-12-14T20:27:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJFNDRoQUdGQ0xfTkZhRnptUlE4VGM5eE9jN3hJMHBFYVQ5LTZVcE9fSlMwbzY3d2JoODlVa1RhUmZtMVpqY3M2VWhNN3picHNFWlhTNWE2UHR1M19jYThsLUJFMFJkdGZuSWdMaHRKV1lWZzVUWURpa2ZIYUc4UUFUN2J3SGxEXzJldGdjVkFaWVM4NldJdVhVdUFxcTlPWC1tU3Bta3FRdFEzUmZwbW14QVI?oc=5",
+   "image": null,
+   "summary": "US, Mexico will not sign trade pact at G20, Sheinbaum says &nbsp;&nbsp; StreetInsider",
+   "category": "global"
+  },
+  {
+   "id": 48,
+   "title": "Mexico Tourism Grows as International Air Arrivals Fall",
+   "source": "Vallarta Daily",
+   "published": "2026-12-14T20:07:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdG1Ba3RmMDNqbDkycDRvRjNodm1jY19XaDhITTVodFB2cFVSc014c001d1hTVVRkUXpBM0VQUTBFRjNGaGhMZWZlbVRtYWpNYnBNcUhzY0RueTVsU2ljYmJoOHhncjFxVThwZTdWa0lsOE5tUmd4anQtZHpCLUVRWVhOTEJxSzZFdG1ycjdKWQ?oc=5",
+   "image": null,
+   "summary": "Mexico Tourism Grows as International Air Arrivals Fall &nbsp;&nbsp; Vallarta Daily",
+   "category": "global"
+  },
+  {
+   "id": 49,
+   "title": "Brazil joins China in rejecting US overcapacity agenda at G20, Mexico avoids row",
+   "source": "South China Morning Post",
+   "published": "2026-12-14T19:56:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEdYSTNhQlR3TDJxOFV4U0lxOVpyZ2JxZUJ1TVhRR01rdDJuRTY1MEhibUthS2JtRFpkcnNVMjVsc2ZDT1djalZqdDNYbk42OUhlTmhmdVVDd0FMaDdybmVrVVF3aHptTDE5UWhBazMyRS1SSm5ZRlphOUtqNjladUhOeHFfUEFKMDk0Q2c1Mk1UN25vSDg5d2ttUlFHMUh6NUFDSktiZUt4MnEyQ3FQWGt5QXg1X05HUzhfRmNyZTY0MG_SAcMBQVVfeXFMTTE1WENubzNNSm5vZUtyczJGVTEzeUFEUUFUT2stZTdyQ3g3cEhXM0RMUGNDR19fSjJrT3U5Q0UtUXF0RXBmaFdJQVctN0ZiSWhaTVlJakxaZVdPQTV0cDVJZlpuS19FMXN6cGVWT2x3Tlo2M2FoMzlPVjY3WF9TLVZCcmNkMnZON01rVGNPVkw0cWctblV6MjhIZmtNXzNacTY0b3UzYWpzaGZSZ0dZNzdlRmtIMHRiTFZBeUgtMDlKSXp3?oc=5",
+   "image": null,
+   "summary": "Brazil joins China in rejecting US overcapacity agenda at G20, Mexico avoids row &nbsp;&nbsp; South China Morning Post",
+   "category": "global"
+  },
+  {
+   "id": 50,
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "source": "BBC",
+   "published": "2026-12-14T19:35:45+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "category": "global"
+  },
+  {
+   "id": 51,
+   "title": "Claudia Sheinbaum rules out signing a trade agreement between Mexico and the US during the G20",
+   "source": "voz.us",
+   "published": "2026-12-14T19:21:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY3dlZlh3TW1wQURQd0QtU2t2Zkp5aGFhY0xsalQ1NzVNX1dEdWQ2c1Y3RFlONU1TV0hYOG4xQlh2WHRCMFRma1NKX0MzTzdXbkJvYi1BTXYxUmZEdkRFTm0yMkczVUZkMEZsdFhxZDQ0VjM5TzNKdnkyUWVPRE1XNW9OYV9vejl3UkZlMEtBZTdOTjdjaVdYUlRBcTZTWjVTdWJQY1QyNnhqeE5uVlNuNndjUDZQRXZrMHhlMzlNRXNHN1hyNTV2dVJBXzlaYVk?oc=5",
+   "image": null,
+   "summary": "Claudia Sheinbaum rules out signing a trade agreement between Mexico and the US during the G20 &nbsp;&nbsp; voz.us",
+   "category": "global"
+  },
+  {
+   "id": 52,
+   "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+   "source": "Reuters",
+   "published": "2026-12-14T19:19:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "image": null,
+   "summary": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets &nbsp;&nbsp; Reuters",
+   "category": "global"
+  },
+  {
+   "id": 53,
+   "title": "Sheinbaum makes big call on pursuing US-Mexico trade deal at Trump's G20 summit",
+   "source": "TAG24 NEWS USA INC",
+   "published": "2026-12-14T19:13:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFBXTk1pbzBZdFhOUGhGU05JVHU4Y1pWajBIcHNYQnVtVlMwQ1ROMFdTNU51R0ZQdXZ6YzloYUZ0WWVXb3lyM0Qzc0ZMOGlZdkg5Y1ROX0M2ZVhWN3hUUklYNTJsakhyUDRGX1N5VmpuZ18xVTFMRkxLZS1MTDJ3QlRub0huaWRzLUtWMTlxdWhadjN0bmotcnpTcF9sN29jWWtXT1NheFpKZVFjRGd6UW1iYS0teXRoWlBfeFBOaDRIOURublBQOEtB0gHPAUFVX3lxTE1SMWt0cV9qdGtJa0ZwLTVROG9lRnp0X241TmJzRHpJS0xnR0pVMzNXSXp1S1VBekFnakpWOGZuNGp3Q3NHVU5hNXNHajBkcFBoYWJINzBwWGVIUmExcnpLd0Itand4djQ1S0hRQ2pFemVGNThyeHY5M2pNSVY3czgyYkdfOFNMSG5XZ3pwbVBvYTMyOWJERWVQVWVzSGR6bHNPSFVDNWJxb2x6bDBQRUtIck5oanBGSlkwTVk3cGdrQVRQUjNveWdyeHlTdjVwYw?oc=5",
+   "image": null,
+   "summary": "Sheinbaum makes big call on pursuing US-Mexico trade deal at Trump's G20 summit &nbsp;&nbsp; TAG24 NEWS USA INC",
+   "category": "global"
+  },
+  {
+   "id": 54,
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T19:09:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+   "image": null,
+   "summary": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais &nbsp;&nbsp; Al Jazeera",
+   "category": "global"
+  },
+  {
+   "id": 55,
+   "title": "Dr. Copper Is Flashing a Global Recession Warning",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-14T19:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejBic3NmcjRSSGswRXBFVW1fR1N4ZGt2RWR2MW0wUU1yLVRTT1pRUXVfZXc1VXo4Y0FQRHkza09OSHltY1B3Z2RIWjM0NjBNNEo2ZmEyT0hKZ0lGNTJaUDl6YS03NENEZEduSlNzd0llN25nTlAtTy0wQlhxNWphdkNHUHo2R3JKQlpHYUJDTjZWMnVFclgtdNIBngFBVV95cUxPc2w0emJzTVV0bm5OUFE0VklvOENyZTRyTjJDcllGcm13ZkxvU0t3MGQ2eVNtaWxSS1lCWXBJaE5KWVF0b0NYV1ZuWDVUQV80amgyNV85MDZBbHprSDdYYmZ1bS01bDIzMXI0c21xR1NiN0ktMmFnNFpKUWlqN1ZZSk1kOEZ5R0EtTmwxM0JRQVdYbGZWNHg3M0I3ME1tUQ?oc=5",
+   "image": null,
+   "summary": "Dr. Copper Is Flashing a Global Recession Warning &nbsp;&nbsp; Crude Oil Prices Today | OilPrice.com",
+   "category": "global"
+  },
+  {
+   "id": 56,
+   "title": "New Imbalances Reshape Global Oil Markets as 2027 Outlooks Diverge",
+   "source": "Hart Energy",
+   "published": "2026-12-14T18:55:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZl9iV2d3VUIwa1ZORWRMNEJpdk5lanRNeE4xYzh6bE5kSjJBTTJJUkVkX2g4N1BMaWpYU0JmazF5UjV4RDBOZHpvZm12c3dvZVF6NWFUeFA3Njd2LTZPNnRNZXlocFdRMno3Ny04bVF0cVVHaEg3NHVQRkVzcHlVU0NoOEZWTUx0VmhZOUpOeWRrTFZ4bTVkMA?oc=5",
+   "image": null,
+   "summary": "New Imbalances Reshape Global Oil Markets as 2027 Outlooks Diverge &nbsp;&nbsp; Hart Energy",
+   "category": "global"
+  },
+  {
+   "id": 57,
+   "title": "Sheinbaum rules out US-Mexico trade deal during G20 - International - World",
+   "source": "Ahram Online",
+   "published": "2026-12-14T18:44:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1FTTk1jWnQ0TmhPYVhBUHJOTzlRRjh3TTg0aF9OMlhkdHFqNEduVWtMZ1Etd3FlSm93TDNKc2hKTlBSZUdjVko2c1JiX2FubWJNRzVlWmxWa2pIRWNOb3FLdmZDV3JBeHdGbUNrbzV0dEtDcU1lVG85LXVZM0pabFNXUU5MaWRLek1CaHVyUUx4cHl5SVFlRkQ2dkc1eWJ4SXFIWDVjQVRDSV9hRVVn?oc=5",
+   "image": null,
+   "summary": "Sheinbaum rules out US-Mexico trade deal during G20 - International - World &nbsp;&nbsp; Ahram Online",
+   "category": "global"
+  }
+ ]
+}

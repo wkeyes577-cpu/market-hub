@@ -133,11 +133,27 @@
    "performance": [],
    "news": [
     {
+     "title": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+     "source": "The Points Guy",
+     "published": "2026-12-14T20:03:13+00:00",
+     "summary": "1 Hotel Austin review: Inside Austin's newest luxury hotel &nbsp;&nbsp; The Points Guy",
+     "image": null,
+     "markets": [
+      "austin"
+     ],
+     "topics": [],
+     "brands": [
+      "one_hotels"
+     ]
+    },
+    {
      "title": "El Tropicano hotel is back, but not quite as you remember it",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzZIVlZXc21sLWdXbWkwS0lKYU5wTnlEWUdfSzBTX2tiRmQzTnZlaWRYdnBNR2V2MHg2eHhXeE41eUEwZTR2aDBSdzZoZ05vZ19TdGdrWEt2VExVRk5wRGEzdW5ib203TFN4cUdFRHU1bi1teDhTN3B5RUVpQVJ0MFRFeWZKMVlHZ3RVam5QeXhVSWF0U3I1RjBsOGRZX2pNVDV0QmFfSHY1dTA?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-14T18:42:06+00:00",
      "summary": "El Tropicano hotel is back, but not quite as you remember it &nbsp;&nbsp; San Antonio Express-News",
+     "image": null,
      "markets": [
       "san_antonio"
      ],
@@ -150,6 +166,7 @@
      "source": "Ocala StarBanner",
      "published": "2026-12-14T16:00:00+00:00",
      "summary": "Hotel, grocery stores, new homes and more: 2026's top growth/development stories &nbsp;&nbsp; Ocala StarBanner",
+     "image": null,
      "markets": [],
      "topics": [
       "Openings and development"
@@ -162,6 +179,7 @@
      "source": "Music Business Worldwide",
      "published": "2026-12-14T12:21:14+00:00",
      "summary": "UMG’s hospitality arm to unveil UMusic Hotel Tulum and ODEA beach club on December 15 &nbsp;&nbsp; Music Business Worldwide",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -172,26 +190,18 @@
      "source": "Hotel Online",
      "published": "2026-12-13T22:11:27+00:00",
      "summary": "HFTP Urges Hotels and Travelers to Guard Against Reservation-Based Cyber Scams &nbsp;&nbsp; Hotel Online",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
     },
     {
      "title": "Universal Helios Grand Hotel Guest Gives Epic Universe Visitors an Unexpected Show",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1V4NlZ5NGpsUDMwRlZObXpqVnVkck1rNnJCWVQzaUdyVTB3VHJBWVlmUmxWc3BmWG9aTS1OSy1zZnBZY0U2NjdUa3F3QlBjdElOcVhpMFAxbHdtc3BYT0RiVVJnczQ3SDVOdWlxX19QUm94RWpIcUs2T29mQ2lmamt1QVVEU3QzRGFYRTZTQ2lrb0hBYXlPUHM4Wk44Wl83VkwxNDYzSy1IQnhlUno1OGI3d1c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2VXVU5HdnlOVU56SWxmQl84NTlrQThmWTkxcXJpVG1CWFE4Y0R0c0F6Rnh5NlRnRUxMOVZBd0d4Q3hRVjdTa2xUcTBaS2V4eGlxel9oYUV4S2FvSE1mcUdjdDU4YzdGVDN6aHJmMWtjOGFRd3huNWdSS2NpSTkySWdQWDhOcTdwMWUzOGI5NjNhRi1VVU1UaFpwNEp6R293S2dycU9OZVhtZE14dExrSmJXTUxCRko1bllNbVdKS1h0NDlXWjlIS3diQQ?oc=5",
      "source": "WDW News Today",
      "published": "2026-12-12T14:36:55+00:00",
      "summary": "Universal Helios Grand Hotel Guest Gives Epic Universe Visitors an Unexpected Show &nbsp;&nbsp; WDW News Today",
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Major works underway at Cavan Hotel",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVBBTTZtZHdWV2RDX2Nia1d5dFRRLWt2TTZwVFFBYlFQTU1BUlZpdjI1WG5RSW5ZZHl0cVVOUDZ0UkxHR2oxTDhvMzctNUNzbFZha0JUNXFlYmRiMG1NdXk2OVV6cl9CVThvcjJRaFZBMWhkQzEwR01RRVk3WnJoMHF3?oc=5",
-     "source": "Northern Sound",
-     "published": "2026-12-12T12:56:20+00:00",
-     "summary": "Major works underway at Cavan Hotel &nbsp;&nbsp; Northern Sound",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -202,6 +212,7 @@
      "source": "WRBI Radio",
      "published": "2026-12-11T22:31:01+00:00",
      "summary": "Pool Area Furnace Malfunction Prompts Hotel Evacuation &nbsp;&nbsp; WRBI Radio",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -212,6 +223,7 @@
      "source": "The Business Journals",
      "published": "2026-12-11T14:47:00+00:00",
      "summary": "University of Dayton hotel tops list of region's largest &nbsp;&nbsp; The Business Journals",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -220,7 +232,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 34,
+    "score": 29,
     "coverage_pct": 70,
     "parts": [
      {
@@ -244,8 +256,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 33,
-      "raw": 2
+      "score": 14,
+      "raw": 1
      },
      {
       "part": "search",
@@ -393,6 +405,7 @@
      "source": "San Antonio Express-News",
      "published": "2026-12-14T18:42:06+00:00",
      "summary": "El Tropicano hotel is back, but not quite as you remember it &nbsp;&nbsp; San Antonio Express-News",
+     "image": null,
      "markets": [
       "san_antonio"
      ],
@@ -405,6 +418,7 @@
      "source": "Yahoo",
      "published": "2026-12-14T17:00:00+00:00",
      "summary": "Michelin group opens restaurant this week at updated River Walk hotel &nbsp;&nbsp; Yahoo",
+     "image": null,
      "markets": [],
      "topics": [
       "Experiences",
@@ -418,6 +432,7 @@
      "source": "Luxury Travel Advisor",
      "published": "2026-12-14T13:59:06+00:00",
      "summary": "Signia Hilton Indianapolis Opens as City’s Tallest Hotel &nbsp;&nbsp; Luxury Travel Advisor",
+     "image": null,
      "markets": [],
      "topics": [
       "Openings and development"
@@ -432,6 +447,7 @@
      "source": "Hotel Management",
      "published": "2026-12-14T13:28:59+00:00",
      "summary": "Technology helps hotels monetize more than the guestroom &nbsp;&nbsp; Hotel Management",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -442,6 +458,7 @@
      "source": "MySA",
      "published": "2026-12-14T11:39:22+00:00",
      "summary": "Can’t swing Hotel Emma? New Pearl hotel might have you covered &nbsp;&nbsp; MySA",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -452,6 +469,7 @@
      "source": "Hotel Online",
      "published": "2026-12-13T22:11:27+00:00",
      "summary": "HFTP Urges Hotels and Travelers to Guard Against Reservation-Based Cyber Scams &nbsp;&nbsp; Hotel Online",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -462,6 +480,7 @@
      "source": "Markets of Tomorrow",
      "published": "2026-12-13T14:47:02+00:00",
      "summary": "Perlen House is adding 166 suites to San Antonio's Pearl, across from Hotel Emma &nbsp;&nbsp; Markets of Tomorrow",
+     "image": null,
      "markets": [
       "san_antonio"
      ],
@@ -474,6 +493,7 @@
      "source": "24/7 Wall St.",
      "published": "2026-12-12T13:56:00+00:00",
      "summary": "Hampton Inns, Gaylord Resorts and Marriott Ballrooms: $90,000 Across These 3 Hotel REITs Pays More Than $3,300 a Year &nbsp;&nbsp; 24/7 Wall St.",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": [
@@ -488,6 +508,7 @@
      "source": "Markets of Tomorrow",
      "published": "2026-12-13T14:47:02+00:00",
      "summary": "Perlen House is adding 166 suites to San Antonio's Pearl, across from Hotel Emma &nbsp;&nbsp; Markets of Tomorrow",
+     "image": null,
      "markets": [
       "san_antonio"
      ],
@@ -500,6 +521,7 @@
      "source": "KSAT",
      "published": "2026-12-10T01:49:43+00:00",
      "summary": "San Antonio considers Denman Estate Park expansion, but hotelier already has plans &nbsp;&nbsp; KSAT",
+     "image": null,
      "markets": [
       "san_antonio"
      ],
@@ -509,7 +531,7 @@
    ],
    "hurricane_watch": false,
    "experiences": {
-    "score": 58,
+    "score": 56,
     "coverage_pct": 70,
     "parts": [
      {
@@ -533,7 +555,7 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 50,
+      "score": 43,
       "raw": 3
      },
      {
@@ -701,6 +723,7 @@
      "source": "New York YIMBY",
      "published": "2026-12-14T13:00:43+00:00",
      "summary": "Exterior Work Finally Finishes on 51-Story Hotel Meta Skyscraper at 450 Eleventh Avenue in Hudson Yards, Manhattan &nbsp;&nbsp; New York YIMBY",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -715,6 +738,7 @@
      "source": "New York YIMBY",
      "published": "2026-12-13T13:00:15+00:00",
      "summary": "Façade Installation Progresses on 54-Story RIU Hotel at 1710 Broadway in Midtown, Manhattan &nbsp;&nbsp; New York YIMBY",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -727,9 +751,25 @@
      "source": "Bisnow",
      "published": "2026-12-11T23:53:08+00:00",
      "summary": "Shuttered LuxUrban Hotel Sold To Hawkins Way Capital &nbsp;&nbsp; Bisnow",
+     "image": null,
      "markets": [],
      "topics": [
       "Sales and deals"
+     ],
+     "brands": []
+    },
+    {
+     "title": "Washington Post. . New Yorkers gathered on Park Avenue to sing Christmas carols following the Brick Presbyterian Church’s tree-lighting ceremony.",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVMSzBIRmRsMVl4MGl2M2lqTzM5NFZOZEQyU1ljQ3hyNElUOG0tVW04WHRiM1VwSGRHakR6SkRMbEpnY1ZZNWpGZzdKTlZmZnJteVluWkk4S2xFbl8yLU9UTEVlQzhIQnRKbmRIVFRnR2lQRDlOQS1VR0JzTkZ3TGRJeXdQa205Y1BtclJ4aDZsSEtrSmR6aTVuSGZIVmx1YjVqM1ln?oc=5",
+     "source": "Facebook",
+     "published": "2026-12-11T01:15:02+00:00",
+     "summary": "Washington Post. . New Yorkers gathered on Park Avenue to sing Christmas carols following the Brick Presbyterian Church’s tree-lighting ceremony. &nbsp;&nbsp; Facebook",
+     "image": null,
+     "markets": [
+      "new_york"
+     ],
+     "topics": [
+      "Experiences"
      ],
      "brands": []
     },
@@ -739,6 +779,7 @@
      "source": "Secret NYC",
      "published": "2026-12-10T22:40:00+00:00",
      "summary": "In 1930, El Quijote opened in Manhattan’s ‘Little Spain’; today, NYC’s oldest Spanish restaurant still stands where Jimi Hendrix and Janis Joplin grabbed a drink &nbsp;&nbsp; Secret NYC",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -753,6 +794,7 @@
      "source": "The Infatuation",
      "published": "2026-12-10T08:00:00+00:00",
      "summary": "NYC’s New Restaurant Openings - New York &nbsp;&nbsp; The Infatuation",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -768,6 +810,7 @@
      "source": "https://deeparrival.com/",
      "published": "2026-12-09T23:45:12+00:00",
      "summary": "Hard Rock Hotel New York Offers a $40 Dining Credit for Two Nights &nbsp;&nbsp; https://deeparrival.com/",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -775,23 +818,12 @@
      "brands": []
     },
     {
-     "title": "Celebrate New Year’s Eve In Style At These Manhattan Hotels",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM09mVVNMMGNnR3lyUTdqNlU5bDdqamxRSjdiWnd3RTN2eVA3dnJPaUxibHNvbUJFT2ZVNUp0ZHhqWko1TnRZNm55UXJZY1JNOG5jLUlIZjNzd2xsOW14Rzk5dkFXOFpxaGppOUttZkd1OG9XekRHNFZQeWVFNjBSdFVfZlZVYmYyRW83d1owVF9fTS1kcnhZUmpIN3Vvd3VMQU1tZzZVcWszQ3V3UXlv?oc=5",
-     "source": "Forbes",
-     "published": "2026-12-09T11:54:26+00:00",
-     "summary": "Celebrate New Year’s Eve In Style At These Manhattan Hotels &nbsp;&nbsp; Forbes",
-     "markets": [
-      "new_york"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Buddy & Son Lower East Side Restaurant at PUBLIC New York",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdV9ETmdoR1J4aF9jdmdwYVZacGtjRnRBSzdRaFB0TTJEd2tfdzU3MzlHMTZNN3RPZ2JPaXZmR2s4UTBnSlRQRkp3bGV5b0lDYnN2eDlHcmlNY29ncWJTdFE1SUV1bVVOR0NuRW9QNFpnejRhV3g0VnZjdkhHamhXeFcwUHZBblFDZVNQb3hRTGdiSUU?oc=5",
-     "source": "We Heart",
-     "published": "2026-12-09T10:30:09+00:00",
-     "summary": "Buddy & Son Lower East Side Restaurant at PUBLIC New York &nbsp;&nbsp; We Heart",
+     "title": "Nammos is officially bringing its first U.S. restaurant to Midtown Manhattan",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVVNSlc3UUtBZXFxWDZIYTQxWlNfb2x1TldGX250c2ZIbzVIbm90SWkxOXJ1Zm5qVEJZTnNTQ3R4R09KVnJVTS1pemJNQm9TZHJJYXd0WlR2bmZlNUh5Y1dwTjNHQVhOSmhtckw5eXgzLXhGbTZGeWpoSnlqSElEaGNfN3F2ajE0SHVhNEFLYVpKU2pBY2JyTF9KVWU0WGpnbW9EZG13?oc=5",
+     "source": "Markets of Tomorrow",
+     "published": "2026-12-09T20:01:56+00:00",
+     "summary": "Nammos is officially bringing its first U.S. restaurant to Midtown Manhattan &nbsp;&nbsp; Markets of Tomorrow",
+     "image": null,
      "markets": [
       "new_york"
      ],
@@ -804,7 +836,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 94,
+    "score": 98,
     "coverage_pct": 70,
     "parts": [
      {
@@ -828,8 +860,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 83,
-      "raw": 5
+      "score": 100,
+      "raw": 7
      },
      {
       "part": "search",
@@ -985,6 +1017,7 @@
      "source": "Skift",
      "published": "2026-12-14T16:40:14+00:00",
      "summary": "Generator in Talks With Two Hotel Groups on New Shared Hotel Pass &nbsp;&nbsp; Skift",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -995,6 +1028,7 @@
      "source": "micebook.",
      "published": "2026-12-14T16:35:23+00:00",
      "summary": "Ten international hotel openings to know about in 2027 &nbsp;&nbsp; micebook.",
+     "image": null,
      "markets": [],
      "topics": [
       "Openings and development"
@@ -1007,6 +1041,7 @@
      "source": "Hotel Management",
      "published": "2026-12-14T13:00:00+00:00",
      "summary": "One-on-One: American Hotel & Lodging Association's Rosanna Maietta &nbsp;&nbsp; Hotel Management",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1017,6 +1052,7 @@
      "source": "Hotel Online",
      "published": "2026-12-13T23:10:39+00:00",
      "summary": "AHLA Welcomes Agreement To Avert Government Shutdown, Protect Holiday Travel &nbsp;&nbsp; Hotel Online",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1027,6 +1063,7 @@
      "source": "Hoodline",
      "published": "2026-12-13T19:52:28+00:00",
      "summary": "Herndon Dulles Hotel Could Become 112 Apartments, But Workers Fear Layoffs &nbsp;&nbsp; Hoodline",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1037,6 +1074,7 @@
      "source": "Business Traveller",
      "published": "2026-12-11T18:55:25+00:00",
      "summary": "Restaurant Review: Dogon, Washington, DC — Afro-Caribbean Fine Dining Reaches for the Stars &nbsp;&nbsp; Business Traveller",
+     "image": null,
      "markets": [
       "washington_dc"
      ],
@@ -1046,21 +1084,23 @@
      "brands": []
     },
     {
-     "title": "This Blue Ridge Mountain Inn Just Earned A Spot Among The World’s Most Legendary Hotels",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CQUlleFRHdXFZVFNMN25yRHN2REhzRnN0UzlXeWxFWmx2bjdpT05yOHVBVXpOZzZCREcxbHBjclpvWkU3elRKcUhJZ2FqR0RVcGFB?oc=5",
-     "source": "شبكة تواصل الإخبارية",
-     "published": "2026-12-11T16:05:02+00:00",
-     "summary": "This Blue Ridge Mountain Inn Just Earned A Spot Among The World’s Most Legendary Hotels &nbsp;&nbsp; شبكة تواصل الإخبارية",
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
      "title": "Glenwood Springs Historical Society archive: A historic Hotel Colorado gathering",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzNyUk9YeWxEUG5kRjV0V3JWYnkwNTU5ZG5fLXJ0MS1lTnNvSkx2em9WOWIyNGYyanhLZjc4QlQtY0Q1cEE0X1VVZUNFdGZIZXptX0lkZ3c2Nzg2NHh4d0ZPdmFOWG9ydERCUzRWcjUxY3NmWloyNHcybThHWHVVeGpjcU1JczAxMjZUY1BQOGdmb3E3ZVpFYTJwd25HTS1XQzhpUEhfS1FFNG9MYTBDMnpxZ1FEbG8xWkJzNEZPYw?oc=5",
      "source": "Post Independent",
      "published": "2026-12-11T11:37:00+00:00",
      "summary": "Glenwood Springs Historical Society archive: A historic Hotel Colorado gathering &nbsp;&nbsp; Post Independent",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "These are the 100 largest hotels in Greater Washington",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUVNRWpqaEhha0lqUjJ0VmpCVHBOMjROa2FSOERSZzl2WVNJT0trNG5nelF1S0NGbFpjcllQUmFTODg0T1p2M2h3UDhxdGVBc0dXOE9tbkhwV1dUVDBRMU5ubWRuSjNTN2QwSnVlRUFJRGpzT0NDTG8tTXV5Q2pqdFI0WVp5WkZRR1c1eEw5Qk5zWmItRmNQeGdUYjFqRDVSSFc0?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-11T10:00:00+00:00",
+     "summary": "These are the 100 largest hotels in Greater Washington &nbsp;&nbsp; The Business Journals",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1069,7 +1109,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 45,
+    "score": 44,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1093,7 +1133,7 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 33,
+      "score": 29,
       "raw": 2
      },
      {
@@ -1240,14 +1280,13 @@
    "performance": [],
    "news": [
     {
-     "title": "Carney staying at Trump-owned hotel near Miami for G20 meeting",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2FsdmRTeDBDWWFsY0Q3LTB2c2Z4VEpFdTB4QWswX0NYYUQycTQtaUxWWVNtQ3BySFpVVzBtVk5vcEpDNW0wX0tvb056RXZ6b0VtM21kVlNrUmttem1SZFF3N1FWQnBDS0NuOUltSU40SmJRV0JQMVhhRDJRRnk2MTFCWGYyMVdNa0dzeVk0emV2MFQxRXEwZmJCWWFQM3A1QUNyd2hJdlBVQldEa0ZEUg?oc=5",
-     "source": "National Post",
-     "published": "2026-12-14T18:45:22+00:00",
-     "summary": "Carney staying at Trump-owned hotel near Miami for G20 meeting &nbsp;&nbsp; National Post",
-     "markets": [
-      "miami"
-     ],
+     "title": "Trump hosts world leaders at his resorts, promoting his family business",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWVwT3JxNGxiWlBucWhsYnZXUmp5djduNG1Bc1ljLWxNV2FrbWpPbzlUekQ1X1ZsZEtrNnVVMEE2ZHpNa0lqVXBReDVleDlZMlFsVWlXLUlNQ0hZUjJHV1FpZmI5Zk5rWVlkRnM1UFpxdXR1ZlNtaGZXX2dwT2czenBxVnpqY01PTVd1Y1ItLXJiY3hldlRrNDd2OHRwR2RiUGg4RzZMdW9CaENOZHVxU004YXUzdw?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-12-14T18:00:00+00:00",
+     "summary": "Trump hosts world leaders at his resorts, promoting his family business &nbsp;&nbsp; The Washington Post",
+     "image": null,
+     "markets": [],
      "topics": [],
      "brands": []
     },
@@ -1257,6 +1296,7 @@
      "source": "NDTV",
      "published": "2026-12-14T17:59:44+00:00",
      "summary": "\"Time Of Incredible Opportunity\": Trump Opens G20 Summit At His Swanky Miami Resort &nbsp;&nbsp; NDTV",
+     "image": null,
      "markets": [
       "miami"
      ],
@@ -1271,6 +1311,20 @@
      "source": "Miami’s Community News",
      "published": "2026-12-14T17:56:00+00:00",
      "summary": "Business Beyond the Beach: Inside the Kimpton Surfcomber Hotel | South Beach Hospitality &nbsp;&nbsp; Miami’s Community News",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Carney staying at Trump-owned hotel near Miami for G20 meeting",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LVnR3VVNLTXR4alJIbGQxS3YtcDNoM1Z0THdhbU16TVlwczJoME5uUVVtRks2RlMxU0ZsM0gxUjNoQWJTU2t2R1hLVjdQREpLSmV0SmNjLUdyYnZQXzhCS1VYa01mWmM4aHlIbDE0VVpyZ1kwV3l3VjdzVFdGdw?oc=5",
+     "source": "Yahoo News Canada",
+     "published": "2026-12-14T17:14:18+00:00",
+     "summary": "Carney staying at Trump-owned hotel near Miami for G20 meeting &nbsp;&nbsp; Yahoo News Canada",
+     "image": null,
      "markets": [
       "miami"
      ],
@@ -1283,6 +1337,7 @@
      "source": "NDTV",
      "published": "2026-12-14T15:38:31+00:00",
      "summary": "PM Modi Arrives At Trump's Miami Resort For G20 Summit &nbsp;&nbsp; NDTV",
+     "image": null,
      "markets": [
       "miami"
      ],
@@ -1295,8 +1350,22 @@
      "source": "CNN",
      "published": "2026-12-14T11:00:20+00:00",
      "summary": "Rooms for $400-$900 at Trump’s luxury resort? That’s what some world leaders are getting at the G20 &nbsp;&nbsp; CNN",
+     "image": null,
      "markets": [],
      "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Trump offers G20 leaders rooms at his luxury Golf Club in Florida: Here’s who is staying and who is not | Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2xWMzFXdlRMYS1GMmcxcUd4aS1seVF1VEE5NnpPQmI4ZUlIS3I3T2JfYnRDZWtIb2NuaE5fUW9WeXllT0xTNm5EaXltSC03SkVfUE11ZER2UW5vSkVBVC1FLTNvQ29IVjNOZ1RTN0s2MXA3ZFhiSXoycGlISVhWSXpfdkVabnBHVkplc1MxaFNWNU5pX3B5UzlXZ1dMOFVDWWh4NFExVnZ0Z2tLSnNXYk5wczNrQUdHZk5JR1lXa0JuVEJZREIxaWc5RHRfdHVnNkJlZTNxbzdzcTlWeDYwX0lB0gHnAUFVX3lxTFBTeWU3TU82eEZjU2E2ZXVpdDZPN2gyYnZGS19wQTdUU2ZrRURZb2hxM2luMmdNZHZHdU5oTkhwZGpaNjdfOHZ3MUFIcDJFV2RfUnNuT2N1b0xIbTlzUF92ajhqdkxVX3lMOWwyZWdyUjJUWERfOXN0MGFpaThFOVhNNmpicGctN0RYanlzNWlZN0t2U1RYX3FnODVyRk90amxHZzZLZ0lZOFF1Q3JUQzlPWEQ2SGxmcUFZOGlWMWZrY0ZxUlNaN0VIRGQ1QS0zT05PbWhHc2FqNUFON0liRnE2SHJyUW5SUQ?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-14T10:54:55+00:00",
+     "summary": "Trump offers G20 leaders rooms at his luxury Golf Club in Florida: Here’s who is staying and who is not | Hindustan Times &nbsp;&nbsp; Hindustan Times",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences"
+     ],
      "brands": []
     },
     {
@@ -1305,34 +1374,13 @@
      "source": "The National",
      "published": "2026-12-14T06:40:34+00:00",
      "summary": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami &nbsp;&nbsp; The National",
+     "image": null,
      "markets": [
       "miami"
      ],
      "topics": [
       "Experiences"
      ],
-     "brands": []
-    },
-    {
-     "title": "The most-anticipated hotel openings of 2027",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ3lXT3ZiZWYwSFp4SWEzd3dTbC0zMUtHOVdFQU1CQmhtTlNhS29TN3piRk12blBkUGd4UXJTaWx6ZzJ4NmdzZ0YyTDVQWlRMMlN4ajk2R1BGYXpZbjdDTlNSYy15VkFhalhMc2NDejlUanc4aWxQV3FBUmtLOU1adUc2NA?oc=5",
-     "source": "Hotel Management",
-     "published": "2026-12-14T06:19:10+00:00",
-     "summary": "The most-anticipated hotel openings of 2027 &nbsp;&nbsp; Hotel Management",
-     "markets": [],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": []
-    },
-    {
-     "title": "Pompano Beach Turnpike Service Plaza to Close Amid G20 Travel Disruptions",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU1R0S1FpRmR0RkVuUmVBdEtKODJkeXdIbDgzVnplOEMySmFTT1FLTHMxRGhaY2dieUpmVWdvRm5OaEJScGN2QTdnQ3NZNEp4Yi1KMG1Xb2hXTUV5T1c5cHRDTWZlcUFUVkFfMjlwR08tQmVpc2dPVkRWcHNVTmpCakRJcklIVTR5U2RUWWQ2UExkV2tvX28teHh5R25BQXV0VWRRcEVReGlYeEpZZXMtRkZZdktZUmtOSTg5bUtHZGxtdm81S2RCeHppZGh0MUE2NmpVUlM0RHVsaGFGTmxILTV5cVlPb28?oc=5",
-     "source": "TAPinto",
-     "published": "2026-12-14T02:23:32+00:00",
-     "summary": "Pompano Beach Turnpike Service Plaza to Close Amid G20 Travel Disruptions &nbsp;&nbsp; TAPinto",
-     "markets": [],
-     "topics": [],
      "brands": []
     }
    ],
@@ -1343,6 +1391,7 @@
      "source": "La Revue des Hôtels",
      "published": "2026-12-07T19:54:23+00:00",
      "summary": "Trump National Doral, Miami: Donald Trump’s golf resort hosts the G20 summit on 14 and 15 December &nbsp;&nbsp; La Revue des Hôtels",
+     "image": null,
      "markets": [
       "miami"
      ],
@@ -1379,7 +1428,7 @@
       "part": "new_experiences",
       "weight": 15,
       "score": 100,
-      "raw": 6
+      "raw": 7
      },
      {
       "part": "search",
@@ -1535,6 +1584,7 @@
      "source": "Florida Weekly",
      "published": "2026-12-13T20:00:00+00:00",
      "summary": "Palm Beach historic inn becomes a living art gallery &nbsp;&nbsp; Florida Weekly",
+     "image": null,
      "markets": [
       "jupiter"
      ],
@@ -1549,6 +1599,7 @@
      "source": "cw34.com",
      "published": "2026-12-12T03:40:23+00:00",
      "summary": "Florida hotel employee airlifted after chemical explosion in laundry room &nbsp;&nbsp; cw34.com",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1559,6 +1610,7 @@
      "source": "Denton Record-Chronicle",
      "published": "2026-12-10T20:30:43+00:00",
      "summary": "Boutique hotel proposed for long-vacant space on downtown Denton Square &nbsp;&nbsp; Denton Record-Chronicle",
+     "image": null,
      "markets": [],
      "topics": [
       "Experiences"
@@ -1571,6 +1623,7 @@
      "source": "hotelbusiness.com",
      "published": "2026-12-10T15:02:38+00:00",
      "summary": "MHG Hotels expands into third-party management &nbsp;&nbsp; hotelbusiness.com",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1581,6 +1634,7 @@
      "source": "Asian Hospitality",
      "published": "2026-12-09T08:00:00+00:00",
      "summary": "MHG Hotels Expands Beyond Ownership With First Management Deal &nbsp;&nbsp; Asian Hospitality",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -1589,7 +1643,7 @@
    "deals": [],
    "hurricane_watch": true,
    "experiences": {
-    "score": 73,
+    "score": 72,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1613,7 +1667,7 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 33,
+      "score": 29,
       "raw": 2
      },
      {
@@ -1998,6 +2052,7 @@
      "source": "Markets of Tomorrow",
      "published": "2026-12-14T15:50:15+00:00",
      "summary": "Oleada Golf Links opens in Los Cabos as Ernie Els' first course in Mexico &nbsp;&nbsp; Markets of Tomorrow",
+     "image": null,
      "markets": [
       "los_cabos"
      ],
@@ -2013,6 +2068,7 @@
      "source": "Cabo Sun",
      "published": "2026-12-14T14:26:42+00:00",
      "summary": "Los Cabos Cracks Down On Unauthorized Tourist Drivers With Up To 3 Years In Prison &nbsp;&nbsp; Cabo Sun",
+     "image": null,
      "markets": [
       "los_cabos"
      ],
@@ -2025,6 +2081,7 @@
      "source": "DeeperBlue.com",
      "published": "2026-12-14T06:00:00+00:00",
      "summary": "Mexican Governor Confirms Removal of Up to 20 Customs Agents at Los Cabos Airport After Corruption Complaints &nbsp;&nbsp; DeeperBlue.com",
+     "image": null,
      "markets": [
       "los_cabos"
      ],
@@ -2037,6 +2094,7 @@
      "source": "deeparrival.com",
      "published": "2026-12-13T20:47:57+00:00",
      "summary": "Cancun Airport Customs: New Bag Check Rules Since Dec. 11 &nbsp;&nbsp; deeparrival.com",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2047,6 +2105,7 @@
      "source": "Cabo Sun",
      "published": "2026-12-13T16:07:11+00:00",
      "summary": "Los Cabos Officials Issue Warning To Tourists About Holiday Payment Scams: What To Look For &nbsp;&nbsp; Cabo Sun",
+     "image": null,
      "markets": [
       "los_cabos"
      ],
@@ -2059,6 +2118,7 @@
      "source": "Rus Tourism News",
      "published": "2026-12-13T15:14:29+00:00",
      "summary": "Hyatt Reveals New Luxury Hotels and All-Inclusive Resorts in Mexico &nbsp;&nbsp; Rus Tourism News",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": [
@@ -2071,6 +2131,7 @@
      "source": "Cabo Sun",
      "published": "2026-12-13T13:42:53+00:00",
      "summary": "Government Adds New Customs Rules At Los Cabos Airport To Help Protect Passengers &nbsp;&nbsp; Cabo Sun",
+     "image": null,
      "markets": [
       "los_cabos"
      ],
@@ -2083,6 +2144,7 @@
      "source": "InsideFlyer",
      "published": "2026-12-13T11:28:17+00:00",
      "summary": "Cabo Del Sol Four Seasons has family-focused resort features &nbsp;&nbsp; InsideFlyer",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": [
@@ -2093,7 +2155,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 30,
+    "score": 29,
     "coverage_pct": 70,
     "parts": [
      {
@@ -2117,7 +2179,7 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 33,
+      "score": 29,
       "raw": 2
      },
      {
@@ -2212,6 +2274,7 @@
      "source": "L'OFFICIEL USA",
      "published": "2026-12-08T06:18:43+00:00",
      "summary": "The Ultimate 2027 Travel Destinations, According to Industry Insiders &nbsp;&nbsp; L'OFFICIEL USA",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2345,6 +2408,7 @@
      "source": "Arizona Foothills Magazine",
      "published": "2026-12-14T16:09:17+00:00",
      "summary": "Hotel Valley Ho Welcomes Winter with Seasonal Spa Treatments &nbsp;&nbsp; Arizona Foothills Magazine",
+     "image": null,
      "markets": [],
      "topics": [
       "Experiences"
@@ -2357,6 +2421,7 @@
      "source": "AZ Big Media",
      "published": "2026-12-13T07:04:49+00:00",
      "summary": "Experience AZ: 5 of the best hotel restaurants to try in Arizona &nbsp;&nbsp; AZ Big Media",
+     "image": null,
      "markets": [],
      "topics": [
       "Experiences"
@@ -2369,6 +2434,7 @@
      "source": "Fabulous Arizona",
      "published": "2026-12-11T22:03:29+00:00",
      "summary": "Ring in 2027 at Arizona’s Omni Hotels & Resorts &nbsp;&nbsp; Fabulous Arizona",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2379,6 +2445,7 @@
      "source": "The Business Journals",
      "published": "2026-12-11T13:57:00+00:00",
      "summary": "NAR revenue weighed down by settlement payouts and falling dues &nbsp;&nbsp; The Business Journals",
+     "image": null,
      "markets": [],
      "topics": [
       "Experiences"
@@ -2391,6 +2458,7 @@
      "source": "ABC15 Arizona",
      "published": "2026-12-10T23:29:00+00:00",
      "summary": "MLB lockout threatens Scottsdale tourism, with nearly $24 million in hotel revenue at risk &nbsp;&nbsp; ABC15 Arizona",
+     "image": null,
      "markets": [
       "scottsdale"
      ],
@@ -2486,6 +2554,7 @@
      "source": "CITY NOW NEXT",
      "published": "2026-12-14T17:24:22+00:00",
      "summary": "23-Acre Mixed-Use Development Planned For Thompson Lane In Nashville. &nbsp;&nbsp; CITY NOW NEXT",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2500,6 +2569,7 @@
      "source": "OK Magazine",
      "published": "2026-12-14T16:42:02+00:00",
      "summary": "Kimpton Aertson Hotel: Nashville's Stylish Midtown Escape &nbsp;&nbsp; OK Magazine",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2512,6 +2582,7 @@
      "source": "WZTV",
      "published": "2026-12-14T15:20:32+00:00",
      "summary": "Head Hotel Honcho: Numbers from Nashville tourism leaders reveal top concerts at Nissan &nbsp;&nbsp; WZTV",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2526,6 +2597,7 @@
      "source": "Nashville Lifestyles",
      "published": "2026-12-12T20:05:52+00:00",
      "summary": "Bubbles Without Borders: A World Tour of Sparkling Wine &nbsp;&nbsp; Nashville Lifestyles",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2540,6 +2612,7 @@
      "source": "WKRN News 2",
      "published": "2026-12-12T14:00:00+00:00",
      "summary": "Biggest developments reshaping Nashville’s skyline in 2026 &nbsp;&nbsp; WKRN News 2",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2556,6 +2629,7 @@
      "source": "102.9 The Buzz",
      "published": "2026-12-09T22:34:10+00:00",
      "summary": "October Weekend Broke Records for Nashville Hotel Stays &nbsp;&nbsp; 102.9 The Buzz",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2568,6 +2642,7 @@
      "source": "WZTV",
      "published": "2026-12-09T14:42:43+00:00",
      "summary": "Not July 4. Not CMA Fest. An October weekend broke records for hotel stays in Nashville. &nbsp;&nbsp; WZTV",
+     "image": null,
      "markets": [
       "nashville"
      ],
@@ -2660,6 +2735,7 @@
      "source": "Post and Courier",
      "published": "2026-12-14T10:00:00+00:00",
      "summary": "Four Seasons rooftop redesign hits a glass ceiling with Charleston board &nbsp;&nbsp; Post and Courier",
+     "image": null,
      "markets": [
       "charleston"
      ],
@@ -2674,6 +2750,7 @@
      "source": "Post and Courier",
      "published": "2026-12-12T10:00:00+00:00",
      "summary": "Charleston airport makes room for more planes as $18.5M jet parking project takes off &nbsp;&nbsp; Post and Courier",
+     "image": null,
      "markets": [
       "charleston"
      ],
@@ -2686,6 +2763,7 @@
      "source": "Southern Living",
      "published": "2026-12-11T17:00:00+00:00",
      "summary": "5 Southern Chefs Share the Food Cities Worth Traveling For &nbsp;&nbsp; Southern Living",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2696,6 +2774,7 @@
      "source": "LODGING Magazine",
      "published": "2026-12-11T15:59:40+00:00",
      "summary": "Charlestowne Hotels Assumes Management of Jackson Hole’s Wyoming Inn &nbsp;&nbsp; LODGING Magazine",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2706,6 +2785,7 @@
      "source": "Southern Living",
      "published": "2026-12-11T15:38:43+00:00",
      "summary": "This Blue Ridge Mountain Inn Just Earned A Spot Among The World’s Most Legendary Hotels &nbsp;&nbsp; Southern Living",
+     "image": null,
      "markets": [],
      "topics": [],
      "brands": []
@@ -2792,11 +2872,23 @@
    },
    "news": [
     {
-     "title": "ACORE Capital Provides $250M Loan to Refinance St. Regis Aspen Resort in Colorado",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0xLVV9rMWkwNV9kYVYxM1pSRFQ4MnVtbk5pNDdHTDZxS1BJZ3haMTNrc3poTF9jTDVMY3hrR1VxQUhUNXJxdnlKYXNVZ05HcllfQ2EzSFQwd2c4Z2l4RVNES3BwVnJyT2NWclZpR0M3djZwRjNUanoxVi1zWWdKTHZYcFBKNFd0ZFZpVG14Nkg2OTRVVmRlT3BVWUxpNW5xcVYtWEdBWGJvdzBYS0E?oc=5",
-     "source": "REBusinessOnline",
-     "published": "2026-12-14T14:43:10+00:00",
-     "summary": "ACORE Capital Provides $250M Loan to Refinance St. Regis Aspen Resort in Colorado &nbsp;&nbsp; REBusinessOnline",
+     "title": "We Asked 4 Travel Pros for the Best Domestic New Year’s Eve Destination—and They All Picked the Same Spot",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVThSWW1VMGRKcnlEQ2N0QnY4Z2lqZV9TWTBGalJJbm1WV3RxdkRVcEpnTDJ0RUF1SVVwNkZEcUwzYzhIU2F0VUNTcmplZmZXdkJUNjJTUUJ0dE5GZ3ZBZGhtQ2JUNGc1VW5nY29hTGc5UlBtc1dDWERrN3ZyUFRSVy1qMV8tVkE?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-14T17:26:00+00:00",
+     "summary": "We Asked 4 Travel Pros for the Best Domestic New Year’s Eve Destination—and They All Picked the Same Spot &nbsp;&nbsp; Yahoo",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "ACORE Capital provides $250m refinancing for The St. Regis Aspen Resort",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1hyUkRncU1ibks2ZE9ZLWp0aEYwNVdYRU9RNWhpcXNBQVlySXJzU2l1cUhoNTNXREhQY0l5Vm43cERqSFlTQmQ3NnNEejh6LUt1Qy1IZUQwdlhCUWlqWUVCamVUMTUzbThENDZDU2xSRk1YYzZxX2d0dm5jbk1wakh4aUNZdTZuUjdLZ0kxNnhab0d1aHl3?oc=5",
+     "source": "Institutional Real Estate, Inc.",
+     "published": "2026-12-14T15:06:12+00:00",
+     "summary": "ACORE Capital provides $250m refinancing for The St. Regis Aspen Resort &nbsp;&nbsp; Institutional Real Estate, Inc.",
+     "image": null,
      "markets": [
       "aspen"
      ],
@@ -2806,11 +2898,12 @@
      "brands": []
     },
     {
-     "title": "ACORE Capital provides $250m refinancing for The St. Regis Aspen Resort",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1hyUkRncU1ibks2ZE9ZLWp0aEYwNVdYRU9RNWhpcXNBQVlySXJzU2l1cUhoNTNXREhQY0l5Vm43cERqSFlTQmQ3NnNEejh6LUt1Qy1IZUQwdlhCUWlqWUVCamVUMTUzbThENDZDU2xSRk1YYzZxX2d0dm5jbk1wakh4aUNZdTZuUjdLZ0kxNnhab0d1aHl3?oc=5",
-     "source": "Institutional Real Estate, Inc.",
-     "published": "2026-12-14T14:16:41+00:00",
-     "summary": "ACORE Capital provides $250m refinancing for The St. Regis Aspen Resort &nbsp;&nbsp; Institutional Real Estate, Inc.",
+     "title": "ACORE Capital Provides $250M Loan to Refinance St. Regis Aspen Resort in Colorado",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0xLVV9rMWkwNV9kYVYxM1pSRFQ4MnVtbk5pNDdHTDZxS1BJZ3haMTNrc3poTF9jTDVMY3hrR1VxQUhUNXJxdnlKYXNVZ05HcllfQ2EzSFQwd2c4Z2l4RVNES3BwVnJyT2NWclZpR0M3djZwRjNUanoxVi1zWWdKTHZYcFBKNFd0ZFZpVG14Nkg2OTRVVmRlT3BVWUxpNW5xcVYtWEdBWGJvdzBYS0E?oc=5",
+     "source": "REBusinessOnline",
+     "published": "2026-12-14T14:43:10+00:00",
+     "summary": "ACORE Capital Provides $250M Loan to Refinance St. Regis Aspen Resort in Colorado &nbsp;&nbsp; REBusinessOnline",
+     "image": null,
      "markets": [
       "aspen"
      ],
@@ -2825,6 +2918,7 @@
      "source": "CommercialSearch",
      "published": "2026-12-14T14:04:22+00:00",
      "summary": "ACORE Capital Provides $250M Refi for Aspen Hotel &nbsp;&nbsp; CommercialSearch",
+     "image": null,
      "markets": [
       "aspen"
      ],
@@ -2837,20 +2931,9 @@
      "source": "deeparrival.com",
      "published": "2026-12-14T13:58:23+00:00",
      "summary": "Fairmont Château Frontenac Offers US$50 a Night in Hotel Credit &nbsp;&nbsp; deeparrival.com",
+     "image": null,
      "markets": [],
      "topics": [],
-     "brands": []
-    },
-    {
-     "title": "The most-anticipated hotel openings of 2027",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ3lXT3ZiZWYwSFp4SWEzd3dTbC0zMUtHOVdFQU1CQmhtTlNhS29TN3piRk12blBkUGd4UXJTaWx6ZzJ4NmdzZ0YyTDVQWlRMMlN4ajk2R1BGYXpZbjdDTlNSYy15VkFhalhMc2NDejlUanc4aWxQV3FBUmtLOU1adUc2NA?oc=5",
-     "source": "Hotel Management",
-     "published": "2026-12-14T06:19:10+00:00",
-     "summary": "The most-anticipated hotel openings of 2027 &nbsp;&nbsp; Hotel Management",
-     "markets": [],
-     "topics": [
-      "Openings and development"
-     ],
      "brands": []
     }
    ],
