@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:33:24+00:00",
+ "updated": "2026-12-14T20:38:38+00:00",
  "sections": [
   {
    "section": "economy",
@@ -502,7 +502,7 @@
     {
      "source": "Photo Austin, TX",
      "ok": true,
-     "detail": "2025-03-23"
+     "detail": "2026-03-03"
     },
     {
      "source": "Photo San Antonio, TX",
@@ -517,42 +517,42 @@
     {
      "source": "Photo Washington, DC",
      "ok": true,
-     "detail": "2025-06-11"
+     "detail": "2025-07-31"
     },
     {
      "source": "Photo Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2025-04-18"
     },
     {
      "source": "Photo Jupiter, FL",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "2026-10-30"
     },
     {
      "source": "Photo Taos, NM",
-     "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "ok": false,
+     "detail": "HTTP 429"
     },
     {
      "source": "Photo Huntsville, AL",
      "ok": true,
-     "detail": "2026-01-20"
+     "detail": "2025-09-14"
     },
     {
      "source": "Photo Los Cabos, Mexico",
      "ok": true,
-     "detail": "2024-12-18"
-    },
-    {
-     "source": "Photo Puerto Escondido, Mexico",
-     "ok": true,
      "detail": "no current photo; colored panel shown"
     },
     {
-     "source": "Photo Scottsdale, AZ",
+     "source": "Photo Puerto Escondido, Mexico",
      "ok": false,
      "detail": "HTTP 429"
+    },
+    {
+     "source": "Photo Scottsdale, AZ",
+     "ok": true,
+     "detail": "2025-05-08"
     },
     {
      "source": "Photo Nashville, TN",
