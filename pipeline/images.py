@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import time
 from datetime import date, timedelta
 
 from common import DATA, Status, get, load_config, read_json, today, write_json
@@ -24,7 +25,12 @@ def _taken(meta) -> date | None:
         return None
 
 
-def find_photo(query: str, cutoff: date):
+SKIP = re.compile(r"hotel|resort|room|lobby|interior|suite|restaurant|menu|food|fish|bird|insect|"
+                  r"flower|plant|lizard|animal|portrait|selfie|logo|sign|map|car|truck|bus|train", re.I)
+
+
+def find_photo(query: str, cutoff: date, must: str):
+    time.sleep(1.5)  # Commons rate limit
     r = get(API, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"filetype:bitmap {query}", "gsrlimit": 40,
@@ -32,6 +38,9 @@ def find_photo(query: str, cutoff: date):
     })
     pages = sorted((r.json().get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 999))
     for p in pages:
+        title = p.get("title", "")
+        if must.lower() not in title.lower() or SKIP.search(title):
+            continue  # file name must name the place, and be a city view, not a hotel, animal or object
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         taken = _taken(meta)
@@ -61,7 +70,13 @@ def run():
             out[m["id"]] = prev
             continue
         try:
-            photo = find_photo(m["photo_query"], cutoff)
+            city = m["name"].split(",")[0].split(" and ")[0]
+            must = {"New York": "Manhattan", "Los Cabos": "Cabo"}.get(city, city)
+            photo = None
+            for q in (m["photo_query"], f"{city} skyline", f"{city} downtown", city):
+                photo = find_photo(q, cutoff, must)
+                if photo:
+                    break
             if photo:
                 photo["checked"] = today().isoformat()
                 out[m["id"]] = photo
