@@ -1,0 +1,50 @@
+name: Daily data refresh
+
+on:
+  schedule:
+    - cron: "30 11 * * *"   # 5:30 AM Central (standard time), ready before 6 AM
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Run only these modules (space-separated: news economy hotels brands markets emerging). Blank = all."
+        required: false
+        default: ""
+      force_emerging:
+        description: "Rebuild the emerging markets ranking now (normally on the 1st)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Pull data
+        working-directory: pipeline
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+          SEATGEEK_CLIENT_SECRET: ${{ secrets.SEATGEEK_CLIENT_SECRET }}
+          FORCE_EMERGING: ${{ inputs.force_emerging && '1' || '' }}
+        run: python run_all.py ${{ inputs.only }}
+      - name: Save data
+        run: |
+          git config user.name "market-hub-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data history
+          git diff --cached --quiet || git commit -m "Data refresh $(date -u +%Y-%m-%d)"
+          git push

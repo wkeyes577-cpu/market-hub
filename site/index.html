@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hospitality Market Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Hospitality Market Hub</h1>
+    <span id="updated" class="muted">Loading…</span>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="today" aria-selected="true">Today</button>
+    <button role="tab" data-tab="economy">Economy</button>
+    <button role="tab" data-tab="hotels">Hotels and travel</button>
+    <button role="tab" data-tab="markets">Markets</button>
+    <button role="tab" data-tab="emerging">Emerging markets</button>
+    <button role="tab" data-tab="news">News and brands</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-today" class="tab active"></section>
+  <section id="tab-economy" class="tab"></section>
+  <section id="tab-hotels" class="tab"></section>
+  <section id="tab-markets" class="tab"></section>
+  <section id="tab-emerging" class="tab"></section>
+  <section id="tab-news" class="tab"></section>
+</main>
+<footer>
+  <details id="status"><summary>Data sources status</summary><div id="status-body"></div></details>
+  <p class="muted">Free public data. Each figure shows its source and as-of date. A check mark means a second source agrees; a warning means they differ.</p>
+</footer>
+<div id="tip" class="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

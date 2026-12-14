@@ -1,0 +1,113 @@
+{
+  "_note": "Major brands: stock quote from Stooq with Yahoo Finance as the check. Quarterly RevPAR and pipeline are entered by hand from each earnings release in manual/brand_quarterly.json.",
+  "major": [
+    {
+      "id": "marriott",
+      "name": "Marriott International",
+      "ticker": "MAR",
+      "stooq": "mar.us",
+      "yahoo": "MAR",
+      "cik": "0001048286",
+      "news_query": "Marriott International",
+      "kw": "marriott"
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton Worldwide",
+      "ticker": "HLT",
+      "stooq": "hlt.us",
+      "yahoo": "HLT",
+      "cik": "0001585689",
+      "news_query": "Hilton Worldwide",
+      "kw": "hilton"
+    },
+    {
+      "id": "hyatt",
+      "name": "Hyatt Hotels",
+      "ticker": "H",
+      "stooq": "h.us",
+      "yahoo": "H",
+      "cik": "0001468174",
+      "news_query": "Hyatt Hotels",
+      "kw": "hyatt"
+    },
+    {
+      "id": "ihg",
+      "name": "IHG Hotels & Resorts",
+      "ticker": "IHG",
+      "stooq": "ihg.us",
+      "yahoo": "IHG",
+      "cik": null,
+      "news_query": "IHG Hotels",
+      "kw": "ihg"
+    },
+    {
+      "id": "wyndham",
+      "name": "Wyndham Hotels & Resorts",
+      "ticker": "WH",
+      "stooq": "wh.us",
+      "yahoo": "WH",
+      "cik": "0001722684",
+      "news_query": "Wyndham Hotels",
+      "kw": "wyndham"
+    },
+    {
+      "id": "choice",
+      "name": "Choice Hotels",
+      "ticker": "CHH",
+      "stooq": "chh.us",
+      "yahoo": "CHH",
+      "cik": "0001046311",
+      "news_query": "Choice Hotels",
+      "kw": "choice hotels"
+    },
+    {
+      "id": "accor",
+      "name": "Accor",
+      "ticker": "AC.PA",
+      "stooq": "ac.fr",
+      "yahoo": "AC.PA",
+      "cik": null,
+      "news_query": "Accor hotels",
+      "kw": "accor"
+    }
+  ],
+  "luxury_watch": [
+    {
+      "id": "four_seasons",
+      "name": "Four Seasons",
+      "news_query": "\"Four Seasons\" hotel",
+      "kw": "four seasons"
+    },
+    {
+      "id": "rosewood",
+      "name": "Rosewood",
+      "news_query": "Rosewood hotel",
+      "kw": "rosewood"
+    },
+    {
+      "id": "auberge",
+      "name": "Auberge Resorts",
+      "news_query": "\"Auberge Resorts\"",
+      "kw": "auberge"
+    },
+    {
+      "id": "montage",
+      "name": "Montage",
+      "news_query": "Montage hotel",
+      "kw": "montage"
+    },
+    {
+      "id": "aman",
+      "name": "Aman",
+      "news_query": "Aman hotel",
+      "kw": "aman"
+    },
+    {
+      "id": "one_hotels",
+      "name": "1 Hotels",
+      "news_query": "\"1 Hotel\" OR \"1 Hotels\"",
+      "kw": "1 hotel"
+    }
+  ]
+}

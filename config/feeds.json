@@ -1,0 +1,22 @@
+{
+  "_note": "Trade news feeds. A feed that fails is skipped and reported on the status panel.",
+  "trade": [
+    {"name": "Hotel Dive", "url": "https://www.hoteldive.com/feeds/news/"},
+    {"name": "Hospitality Net", "url": "https://www.hospitalitynet.org/news/global.xml"},
+    {"name": "Hotel Management", "url": "https://www.hotelmanagement.net/rss.xml"},
+    {"name": "Lodging Magazine", "url": "https://lodgingmagazine.com/feed/"},
+    {"name": "Hotel-Online", "url": "https://www.hotel-online.com/rss"},
+    {"name": "Skift", "url": "https://skift.com/feed/"},
+    {"name": "Hotel Investment Today", "url": "https://www.hotelinvestmenttoday.com/rss"}
+  ],
+  "google_news": "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en",
+  "topics": {
+    "Sales and deals": ["acquire", "acquires", "acquired", "sells", "sold", "sale of", "buys", "purchase", "for sale", "marketing for sale", "transaction", "per key", "portfolio"],
+    "Financing": ["loan", "refinanc", "cmbs", "debt", "lender", "financing", "credit facility"],
+    "Openings and development": ["opens", "opening", "debut", "groundbreaking", "breaks ground", "construction", "pipeline", "conversion", "rebrand", "renovation", "development"],
+    "Performance": ["revpar", "occupancy", "adr", "average daily rate", "str ", "costar"],
+    "Labor": ["labor", "wage", "union", "strike", "staffing"],
+    "Experiences": ["restaurant", "michelin", "festival", "concert", "venue", "museum", "attraction", "experience", "spa", "golf", "art "]
+  },
+  "deal_query": "hotel (sold OR acquires OR \"for sale\" OR \"acquired\") {market}"
+}

@@ -1,0 +1,180 @@
+{
+  "_note": "Core markets for the daily check-in. Signature events list typical timing only; review each quarter. Luxury recognition counts are entered by hand from the Michelin Guide, Forbes Travel Guide and AAA lists; null means not yet entered.",
+  "core": [
+    {
+      "id": "austin",
+      "name": "Austin, TX",
+      "country": "US",
+      "hesperus": "Waterloo Hotel (in development); home office",
+      "lat": 30.2672, "lon": -97.7431, "radius_mi": 15,
+      "bls": {"state": "48", "area": "12420", "label": "Austin-Round Rock-San Marcos MSA"},
+      "airports": ["AUS"],
+      "news_query": "Austin hotel",
+      "signature_events": [
+        {"name": "SXSW", "months": [3]},
+        {"name": "Formula 1 U.S. Grand Prix (COTA)", "months": [10]},
+        {"name": "Austin City Limits Music Festival", "months": [10]},
+        {"name": "University of Texas home football", "months": [9, 10, 11]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "san_antonio",
+      "name": "San Antonio, TX",
+      "country": "US",
+      "hesperus": "Hotel Emma expansion (Pearl)",
+      "lat": 29.4241, "lon": -98.4936, "radius_mi": 15,
+      "bls": {"state": "48", "area": "41700", "label": "San Antonio-New Braunfels MSA"},
+      "airports": ["SAT"],
+      "news_query": "San Antonio hotel",
+      "signature_events": [
+        {"name": "San Antonio Stock Show & Rodeo", "months": [2]},
+        {"name": "Fiesta San Antonio", "months": [4]},
+        {"name": "Spurs home season", "months": [10, 11, 12, 1, 2, 3, 4]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "new_york",
+      "name": "New York, NY",
+      "country": "US",
+      "hesperus": "Aman, Baccarat, 1 Hotel Central Park, 1 Hotel Brooklyn, The Setai 5th Ave (sold)",
+      "lat": 40.7580, "lon": -73.9855, "radius_mi": 10,
+      "bls": {"state": "36", "area": "35620", "label": "New York-Newark-Jersey City MSA"},
+      "airports": ["JFK", "LGA", "EWR"],
+      "news_query": "New York hotel Manhattan",
+      "signature_events": [
+        {"name": "New York Fashion Week", "months": [2, 9]},
+        {"name": "Tribeca Festival", "months": [6]},
+        {"name": "U.S. Open tennis", "months": [8, 9]},
+        {"name": "UN General Assembly", "months": [9]},
+        {"name": "New York City Marathon", "months": [11]},
+        {"name": "Holiday season", "months": [12]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "washington_dc",
+      "name": "Washington, DC",
+      "country": "US",
+      "hesperus": "The Rosewood (sold)",
+      "lat": 38.9072, "lon": -77.0369, "radius_mi": 12,
+      "bls": {"state": "11", "area": "47900", "label": "Washington-Arlington-Alexandria MSA"},
+      "airports": ["DCA", "IAD", "BWI"],
+      "news_query": "Washington DC hotel",
+      "signature_events": [
+        {"name": "National Cherry Blossom Festival", "months": [3, 4]},
+        {"name": "Independence Day", "months": [7]},
+        {"name": "Congressional session peaks", "months": [1, 2, 3, 4, 5, 6, 9, 10, 11]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "miami",
+      "name": "Miami and Miami Beach, FL",
+      "country": "US",
+      "hesperus": "1 Hotel South Beach, Carillon Hotel repositioning",
+      "lat": 25.7907, "lon": -80.1300, "radius_mi": 12,
+      "bls": {"state": "12", "area": "33100", "label": "Miami-Fort Lauderdale-West Palm Beach MSA"},
+      "airports": ["MIA", "FLL"],
+      "news_query": "Miami Beach hotel",
+      "hurricane": true,
+      "signature_events": [
+        {"name": "Miami Open tennis", "months": [3]},
+        {"name": "Miami Music Week and Ultra", "months": [3]},
+        {"name": "Formula 1 Miami Grand Prix", "months": [5]},
+        {"name": "Art Basel Miami Beach", "months": [12]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter, FL",
+      "country": "US",
+      "hesperus": "Named by Will",
+      "lat": 26.9342, "lon": -80.0942, "radius_mi": 20,
+      "bls": {"state": "12", "area": "48424", "label": "West Palm Beach-Boca Raton-Boynton Beach division"},
+      "airports": ["PBI"],
+      "news_query": "Jupiter Florida hotel OR \"Palm Beach\" hotel",
+      "hurricane": true,
+      "signature_events": [
+        {"name": "Spring training, Roger Dean Chevrolet Stadium", "months": [2, 3]},
+        {"name": "Cognizant Classic (PGA Tour, Palm Beach Gardens)", "months": [2, 3]},
+        {"name": "Palm Beach International Boat Show", "months": [3]},
+        {"name": "Palm Beach winter season", "months": [12, 1, 2, 3, 4]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "taos",
+      "name": "Taos, NM",
+      "country": "US",
+      "hesperus": "Named by Will",
+      "lat": 36.4072, "lon": -105.5731, "radius_mi": 40,
+      "bls": null,
+      "airports": ["TSM", "SAF", "ABQ"],
+      "news_query": "Taos hotel OR \"Taos Ski Valley\"",
+      "signature_events": [
+        {"name": "Taos Ski Valley season", "months": [12, 1, 2, 3, 4]},
+        {"name": "Taos Pueblo Pow Wow", "months": [7]},
+        {"name": "Summer arts and outdoor season", "months": [6, 7, 8]},
+        {"name": "Taos Wool Festival", "months": [10]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "huntsville",
+      "name": "Huntsville, AL",
+      "country": "US",
+      "hesperus": "Named by Will",
+      "lat": 34.7304, "lon": -86.5861, "radius_mi": 15,
+      "bls": {"state": "01", "area": "26620", "label": "Huntsville MSA"},
+      "airports": ["HSV"],
+      "news_query": "Huntsville Alabama hotel",
+      "signature_events": [
+        {"name": "Panoply Arts Festival", "months": [4]},
+        {"name": "Orion Amphitheater concert season", "months": [4, 5, 6, 7, 8, 9, 10]},
+        {"name": "U.S. Space & Rocket Center (year-round)", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "los_cabos",
+      "name": "Los Cabos, Mexico",
+      "country": "MX",
+      "hesperus": "Resort at Pedregal (sold)",
+      "lat": 22.8905, "lon": -109.9167, "radius_mi": 30,
+      "bls": null,
+      "airports": ["SJD"],
+      "news_query": "Los Cabos hotel",
+      "signature_events": [
+        {"name": "Whale-watching season", "months": [12, 1, 2, 3, 4]},
+        {"name": "Bisbee's Black & Blue fishing tournament", "months": [10]},
+        {"name": "U.S. winter and spring break peak", "months": [12, 1, 2, 3]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    },
+    {
+      "id": "puerto_escondido",
+      "name": "Puerto Escondido, Mexico",
+      "country": "MX",
+      "hesperus": "Vivo Resorts",
+      "lat": 15.8720, "lon": -97.0767, "radius_mi": 30,
+      "bls": null,
+      "airports": ["PXM"],
+      "news_query": "\"Puerto Escondido\" hotel OR turismo",
+      "signature_events": [
+        {"name": "Big-wave surf season (Zicatela)", "months": [5, 6, 7, 8, 9]},
+        {"name": "Festival Costeño de la Danza", "months": [11]},
+        {"name": "Domestic holiday peaks (Semana Santa, year-end)", "months": [3, 4, 12]}
+      ],
+      "luxury": {"michelin": null, "forbes_star_hotels": null, "aaa_five_diamond": null}
+    }
+  ],
+  "watch": [
+    {"id": "scottsdale", "name": "Scottsdale, AZ", "lat": 33.4942, "lon": -111.9261, "radius_mi": 15, "news_query": "Scottsdale hotel"},
+    {"id": "nashville", "name": "Nashville, TN", "lat": 36.1627, "lon": -86.7816, "radius_mi": 15, "news_query": "Nashville hotel"},
+    {"id": "charleston", "name": "Charleston, SC", "lat": 32.7765, "lon": -79.9311, "radius_mi": 15, "news_query": "Charleston hotel"},
+    {"id": "aspen", "name": "Aspen, CO", "lat": 39.1911, "lon": -106.8175, "radius_mi": 30, "news_query": "Aspen hotel"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Entered by hand each quarter from the Lodging Econometrics and CoStar pipeline releases.",
+  "releases": [
+    {
+      "source": "Lodging Econometrics",
+      "period": "Q3 2026",
+      "published": "2026-10-26",
+      "url": "https://www.hospitalitynet.org/news/4135103/extended-stay-projects-account-for-40-of-the-us-hotel-construction-pipeline-as-luxury-and-upper-upscale-projects-reach-record-highs-at-q3-2026",
+      "total": {"projects": 5901, "rooms": 692999},
+      "under_construction": {"projects": 1094, "rooms": 137371},
+      "luxury": {"projects": 108, "rooms": 25776, "note": "Up 14% by projects and 19% by rooms year over year; record high"},
+      "upper_upscale": {"projects": 375, "rooms": 66028, "note": "Record-high project count; up 3% by projects year over year"}
+    }
+  ]
+}

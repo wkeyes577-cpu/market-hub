@@ -1,0 +1,6 @@
+{
+  "_note": "Monthly hotel performance for markets outside the CoStar weekly top 25, entered from tourism board reports and tax collections. Leave a field null until a figure is entered. Mexico markets use occupancy and visitors (no ADR in free data).",
+  "entries": [
+    {"market": "puerto_escondido", "period": "Jan-Jun 2026", "occupancy_pct": 46.07, "visitors": 620594, "rooms_inventory": 5043, "hotels": 253, "air_passengers": 516180, "source": "Oaxaca SECTUR tourism indicators (DataTur)", "url": "https://www.oaxaca.gob.mx/sectur/wp-content/uploads/sites/65/2026/07/1.-Indicadores-de-la-Actividad-Turistica-2026-Enero_-junio.pdf", "check": null}
+  ]
+}

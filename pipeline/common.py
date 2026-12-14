@@ -1,0 +1,141 @@
+"""Shared helpers for the daily data job."""
+from __future__ import annotations
+
+import csv
+import io
+import json
+import os
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config"
+DATA = ROOT / "site" / "data"
+HISTORY = ROOT / "history"
+
+UA = os.environ.get(
+    "HUB_USER_AGENT",
+    "market-hub/1.0 (personal market research dashboard)",
+)
+
+_session = requests.Session()
+_session.headers.update({"User-Agent": UA, "Accept": "*/*"})
+
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+
+
+def today() -> date:
+    return datetime.now(timezone.utc).date()
+
+
+def get(url: str, *, params=None, headers=None, timeout=30, retries=2, browser=False):
+    """GET with retries. Raises on final failure."""
+    h = dict(headers or {})
+    if browser:
+        h.setdefault(
+            "User-Agent",
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        )
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            r = _session.get(url, params=params, headers=h, timeout=timeout)
+            if r.status_code == 429 or r.status_code >= 500:
+                raise requests.HTTPError(f"HTTP {r.status_code}", response=r)
+            r.raise_for_status()
+            return r
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise last  # type: ignore[misc]
+
+
+def post_json(url: str, payload: dict, timeout=30):
+    r = _session.post(url, json=payload, timeout=timeout)
+    r.raise_for_status()
+    return r.json()
+
+
+def read_csv_text(text: str) -> list[dict]:
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def load_config(name: str):
+    with open(CONFIG / name, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def write_json(name: str, obj) -> None:
+    DATA.mkdir(parents=True, exist_ok=True)
+    with open(DATA / name, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1, default=str)
+
+
+def read_json(path: Path, default=None):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def append_history(name: str, key: str, record: dict) -> list[dict]:
+    """Keep a small rolling history file (one record per key, newest last)."""
+    HISTORY.mkdir(parents=True, exist_ok=True)
+    path = HISTORY / name
+    rows = read_json(path, []) or []
+    rows = [r for r in rows if r.get("key") != key]
+    rows.append({"key": key, **record})
+    rows = rows[-800:]
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=0)
+    return rows
+
+
+class Status:
+    """Collects per-source success or failure for the status panel."""
+
+    def __init__(self, section: str):
+        self.section = section
+        self.items: list[dict] = []
+
+    def ok(self, source: str, detail: str = ""):
+        self.items.append({"source": source, "ok": True, "detail": detail})
+
+    def fail(self, source: str, err) -> None:
+        msg = str(err)[:200]
+        self.items.append({"source": source, "ok": False, "detail": msg})
+        print(f"[{self.section}] FAILED {source}: {msg}")
+
+    def as_dict(self):
+        return {"section": self.section, "items": self.items}
+
+
+def pct_change(new, old):
+    try:
+        if new is None or old in (None, 0):
+            return None
+        return (float(new) / float(old) - 1) * 100
+    except (TypeError, ValueError):
+        return None
+
+
+def agree(a, b, tol_abs=None, tol_pct=None):
+    """Return 'match', 'mismatch' or 'unchecked' for a cross-check."""
+    if a is None or b is None:
+        return "unchecked"
+    try:
+        a, b = float(a), float(b)
+    except (TypeError, ValueError):
+        return "unchecked"
+    if tol_abs is not None and abs(a - b) <= tol_abs:
+        return "match"
+    if tol_pct is not None and b != 0 and abs(a / b - 1) * 100 <= tol_pct:
+        return "match"
+    return "mismatch"
