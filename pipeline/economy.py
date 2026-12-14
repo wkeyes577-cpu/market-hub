@@ -28,6 +28,7 @@ def fred_series(series_id: str, start: str) -> list[tuple[str, float]]:
         r = get(
             "https://fred.stlouisfed.org/graph/fredgraph.csv",
             params={"id": series_id, "cosd": start},
+            timeout=45,
         )
         rows = read_csv_text(r.text)
         out = []

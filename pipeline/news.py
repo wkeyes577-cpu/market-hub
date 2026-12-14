@@ -35,6 +35,8 @@ def _clean(s: str) -> str:
 
 
 def _fetch(url: str, source_name: str | None, status: Status, label: str):
+    if "news.google.com" in url:
+        time.sleep(2.5)  # stay under Google News rate limits
     try:
         r = get(url, browser=True, retries=1, timeout=25)
         feed = feedparser.parse(r.content)

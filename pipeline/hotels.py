@@ -9,7 +9,6 @@ from common import Status, agree, get, load_config, today, write_json
 
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august",
           "september", "october", "november", "december"]
-MON_ABBR = ["jan", "feb", "march", "april", "may", "june", "july", "aug", "sept", "oct", "nov", "dec"]
 
 WATCH_NAMES = ["Miami", "New York", "Washington", "San Antonio", "Austin", "Nashville", "Phoenix"]
 
@@ -60,45 +59,61 @@ def parse_release(text: str) -> dict:
     return out
 
 
-def _recent_saturdays(n=4):
-    d = today()
-    d -= timedelta(days=(d.weekday() - 5) % 7)  # back to Saturday
-    return [d - timedelta(days=7 * i) for i in range(n)]
+def _week_ending_from_title(title: str):
+    m = re.search(r"week ending\s+(\d{1,2})\s+([A-Za-z]+)|week ending\s+([A-Za-z]+)\.?\s+(\d{1,2})", title, re.I)
+    if not m:
+        return None
+    day, mon = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+    mon = mon.lower()[:3]
+    idx = [x[:3] for x in MONTHS].index(mon) + 1 if mon in [x[:3] for x in MONTHS] else None
+    if not idx:
+        return None
+    t = today()
+    year = t.year if idx <= t.month else t.year - 1
+    return date(year, idx, int(day)).isoformat()
 
 
-def costar_weekly(status: Status):
-    for sat in _recent_saturdays():
-        slug = f"us-hotel-results-week-ending-{sat.day}-{MONTHS[sat.month - 1]}"
-        for url in (
-            f"https://www.costar.com/products/str-benchmark/resources/press-releases/{slug}",
-            f"https://www.costar.com/en-gb/products/str-benchmark/resources/press-releases/{slug}",
-        ):
-            try:
-                r = get(url, browser=True, retries=0)
-            except Exception:  # noqa: BLE001
-                continue
-            text = _text(r.text)
-            parsed = parse_release(text)
-            if parsed.get("revpar") or parsed.get("occupancy"):
-                parsed.update({"week_ending": sat.isoformat(), "url": url, "source": "CoStar weekly U.S. hotel results"})
-                status.ok("CoStar weekly release", sat.isoformat())
-                return parsed
-    status.fail("CoStar weekly release", "no release found for the last 4 weeks")
+def lodging_mag(status: Status):
+    """Primary: Lodging Magazine republishes each CoStar weekly release (WordPress API)."""
+    try:
+        r = get("https://lodgingmagazine.com/wp-json/wp/v2/posts",
+                params={"search": "CoStar U.S. hotel results for week ending", "per_page": 8,
+                        "_fields": "title,link,content,date"}, browser=True)
+        posts = r.json()
+    except Exception as e:  # noqa: BLE001
+        status.fail("Lodging Magazine (CoStar release)", e)
+        return None
+    for p in posts:
+        title = _text(p["title"]["rendered"])
+        if "week ending" not in title.lower() or "u.s." not in title.lower():
+            continue
+        parsed = parse_release(_text(p["content"]["rendered"]))
+        if parsed.get("revpar") or parsed.get("occupancy"):
+            parsed.update({"week_ending": _week_ending_from_title(title), "title": title, "url": p["link"],
+                           "published": p["date"][:10], "source": "CoStar weekly U.S. hotel results (via Lodging Magazine)"})
+            status.ok("Lodging Magazine (CoStar release)", title)
+            return parsed
+    status.fail("Lodging Magazine (CoStar release)", "no parsable release in the latest posts")
     return None
 
 
-def lodging_mag_check(week_ending: str, status: Status):
-    """Lodging Magazine republishes the CoStar release; used to catch parsing errors."""
-    d = date.fromisoformat(week_ending)
-    slug = f"costar-u-s-hotel-results-for-week-ending-{MON_ABBR[d.month - 1]}-{d.day}"
+def hospitality_net_check(week_ending: str | None, status: Status):
+    """Check: the same release on Hospitality Net, found through its news feed."""
     try:
-        r = get(f"https://lodgingmagazine.com/{slug}/", browser=True, retries=0)
-        parsed = parse_release(_text(r.text))
-        status.ok("Lodging Magazine check")
-        return parsed
+        r = get("https://www.hospitalitynet.org/news/global.xml", browser=True)
+        links = re.findall(r"<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>", r.text, re.S)
+        for title, link in links:
+            title = _text(title)
+            if "hotel results for week ending" in title.lower() and title.lower().startswith("u.s."):
+                if week_ending and _week_ending_from_title(title) != week_ending:
+                    continue
+                page = get(link.strip(), browser=True)
+                status.ok("Hospitality Net check", title)
+                return parse_release(_text(page.text))
+        status.fail("Hospitality Net check", "release not in the current feed")
     except Exception as e:  # noqa: BLE001
-        status.fail("Lodging Magazine check", e)
-        return None
+        status.fail("Hospitality Net check", e)
+    return None
 
 
 def tsa(status: Status):
@@ -138,11 +153,11 @@ def tsa(status: Status):
 
 def run():
     status = Status("hotels")
-    weekly = costar_weekly(status)
+    weekly = lodging_mag(status)
     if weekly:
-        chk = lodging_mag_check(weekly["week_ending"], status)
+        chk = hospitality_net_check(weekly.get("week_ending"), status)
         weekly["check"] = {
-            "source": "Lodging Magazine (republished release)",
+            "source": "Hospitality Net (same release)",
             "status": agree(weekly.get("revpar"), (chk or {}).get("revpar"), tol_abs=0.01),
             "revpar": (chk or {}).get("revpar"),
         }

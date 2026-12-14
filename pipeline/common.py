@@ -34,6 +34,7 @@ def today() -> date:
 
 
 _dead_hosts: dict[str, str] = {}
+_timeouts: dict[str, int] = {}
 
 
 def get(url: str, *, params=None, headers=None, timeout=15, retries=1, browser=False):
@@ -60,15 +61,24 @@ def get(url: str, *, params=None, headers=None, timeout=15, retries=1, browser=F
             r.raise_for_status()
             print(f"  GET {host} {r.status_code} {time.time() - t0:.1f}s")
             return r
-        except (requests.ConnectionError, requests.Timeout) as e:
-            _dead_hosts[host] = type(e).__name__
+        except requests.Timeout as e:
+            _timeouts[host] = _timeouts.get(host, 0) + 1
+            if _timeouts[host] >= 2:
+                _dead_hosts[host] = "timed out twice"
+            print(f"  GET {host} FAILED timeout {time.time() - t0:.1f}s")
+            last = e
+            if host in _dead_hosts:
+                raise
+        except requests.ConnectionError as e:
+            _dead_hosts[host] = "connection refused"
             print(f"  GET {host} FAILED {type(e).__name__} {time.time() - t0:.1f}s")
             raise
         except Exception as e:  # noqa: BLE001
             last = e
             print(f"  GET {host} FAILED {e} {time.time() - t0:.1f}s")
             if attempt < retries:
-                time.sleep(2)
+                code = getattr(getattr(e, "response", None), "status_code", None)
+                time.sleep(20 if code == 429 else 2)
     raise last  # type: ignore[misc]
 
 

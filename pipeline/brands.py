@@ -16,7 +16,7 @@ def stooq(symbol: str):
 
 
 def yahoo(symbol: str):
-    r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}", params={"range": "1mo", "interval": "1d"}, browser=True)
+    r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}", params={"range": "1y", "interval": "1d"}, browser=True)
     res = r.json()["chart"]["result"][0]
     ts = res["timestamp"]
     closes = res["indicators"]["quote"][0]["close"]
@@ -42,21 +42,22 @@ def run():
     out = []
     for b in cfg["major"]:
         row = {"id": b["id"], "name": b["name"], "ticker": b["ticker"]}
-        closes = None
-        try:
-            closes = stooq(b["stooq"])
-            status.ok(f"Stooq {b['ticker']}")
-        except Exception as e:  # noqa: BLE001
-            status.fail(f"Stooq {b['ticker']}", e)
-        ycl = None
+        closes, ycl, scl = None, None, None
         try:
             ycl = yahoo(b["yahoo"])
+            closes = sorted(ycl.items())
             status.ok(f"Yahoo {b['ticker']}")
         except Exception as e:  # noqa: BLE001
             status.fail(f"Yahoo {b['ticker']}", e)
-        if not closes and ycl:  # fall back to the check source
-            closes = sorted(ycl.items())
-            row["primary_source"] = "Yahoo Finance"
+        try:
+            scl = dict(stooq(b["stooq"]))
+            status.ok(f"Stooq {b['ticker']}")
+        except Exception as e:  # noqa: BLE001
+            status.fail(f"Stooq {b['ticker']}", e)
+        row["primary_source"] = "Yahoo Finance"
+        if not closes and scl:
+            closes = sorted(scl.items())
+            row["primary_source"], scl = "Stooq", None
         if closes:
             last_d, last = closes[-1]
             prev = closes[-2][1]
@@ -67,10 +68,9 @@ def run():
                 "chg_ytd_pct": round((last / year_start[-1] - 1) * 100, 1) if year_start else None,
                 "history": [[d, round(c, 2)] for d, c in closes[-130:]],
             })
-            row.setdefault("primary_source", "Stooq")
-            if ycl and row["primary_source"] == "Stooq":
-                row["check"] = {"source": "Yahoo Finance", "value": ycl.get(last_d),
-                                "status": agree(last, ycl.get(last_d), tol_pct=0.5)}
+            if scl:
+                row["check"] = {"source": "Stooq", "value": scl.get(last_d),
+                                "status": agree(last, scl.get(last_d), tol_pct=0.5)}
         if b.get("cik"):
             try:
                 row["filings"] = sec_filings(b["cik"])
