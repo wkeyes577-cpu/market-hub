@@ -19,7 +19,7 @@ INDICATORS = [
     {"id": "COMREPUSQ159N", "name": "Commercial property prices", "why": "Direction of CRE values (BIS index)",
      "unit": "% y/y", "freq": "Quarterly", "change": "pp_1", "check": None},
     {"id": "TLCOMCONS", "name": "Commercial construction spending", "why": "New supply coming",
-     "unit": "$ mn ann.", "freq": "Monthly", "change": "yoy_pct", "check": None},
+     "unit": "$ mn/yr", "freq": "Monthly", "change": "yoy_pct", "check": None},
 ]
 
 SECTIONS = [

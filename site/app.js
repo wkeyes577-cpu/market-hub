@@ -93,9 +93,9 @@ function newsList(items, n = 10) {
     ${(it.topics || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></div></li>`).join("")}</ul>`;
 }
 
-const VERB_LABEL = { "1-week change": "this week", "1-month change": "this month", "vs prior month": "from last month", "year over year": "year over year", "vs prior week": "from last week" };
+const VERB_LABEL = { "vs prior quarter": "from last quarter", "1-week change": "this week", "1-month change": "this month", "vs prior month": "from last month", "year over year": "year over year", "vs prior week": "from last week" };
 function recap(name, value, unit, change, digits = 2) {
-  const v = `${nf(value, digits)}${unit === "%" || unit.startsWith("%") ? "%" : unit ? " " + unit : ""}`;
+  const v = unit.startsWith("$") ? `$${nf(value, digits)}${unit.slice(1)}` : `${nf(value, digits)}${unit === "%" || unit.startsWith("%") ? "%" : unit ? " " + unit : ""}`;
   if (!change || change.value == null) return `${name} is ${v}.`;
   if (change.label === "3-month average") return `${name}: ${v} last month; 3-month average ${nf(change.value, 0)}k.`;
   const amt = Math.abs(change.value), u = change.unit === "%" ? "%" : " " + change.unit;
@@ -216,12 +216,12 @@ const GOOD_UP = { DGS2: false, DGS5: false, DGS10: false, DGS30: false, SOFR: fa
   BAMLH0A0HYM2: false, CPIAUCSL: false, CPILFESL: false, CUSR0000SEHB: true, UNRATE: false, DRCRELEXFACBS: false, SUBLPDRCSN: false };
 function indicatorCard(i) {
   if (i.error || !i.latest) return `<div class="card"><h3>${esc(i.name)}</h3><p class="empty">Not available today.</p></div>`;
-  const digits = (i.unit === "index" && i.latest.value > 1000) || /^(k|\$ mn)/.test(i.unit || "") ? 0 : 2;
+  const digits = (i.unit === "index" && i.latest.value > 1000) || /^(k|\$ [mb]n)/.test(i.unit || "") ? 0 : 2;
   const unitTxt = i.unit === "$" ? "" : i.unit;
   return `<div class="card tile">
       <div class="label">${esc(i.name)} · <span title="${esc(i.why)}">${esc(i.freq)}</span></div>
       <div class="value">${i.unit === "$" ? "$" : ""}${nf(i.latest.value, digits)}<span class="small muted"> ${esc(unitTxt)}</span></div>
-      <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, GOOD_UP[i.id] ?? true)} ${esc(i.change.label)}` : ""}</div>
+      <div class="sub">${i.change ? `${delta(i.change.value, i.change.unit, GOOD_UP[i.id] ?? true, i.change.unit === "pp" ? 2 : 1)} ${esc(i.change.label)}` : ""}</div>
       <div class="recap">${esc(recap(i.name, i.latest.value, unitTxt, i.change, digits))}</div>
       <div class="sub">${esc(i.why)}</div>
       ${chartBox(spark(i.history, { unit: i.unit === "%" ? "%" : " " + unitTxt, h: 110, cls: "chart" }), `${fdate(i.history?.[0]?.[0])} to ${fdate(i.latest.date)}`)}
@@ -271,7 +271,7 @@ function renderExperiences() {
   const allLive = [...core, ...(m.watch || [])].filter((c) => c.live_events).sort((a, b) => b.live_events.total_90d - a.live_events.total_90d);
   $("#tab-experiences").innerHTML = `<h2>Experiences score</h2>
     <div class="card"><table>
-      <tr><th>#</th><th>Market</th><th class="num">Score</th><th style="width:22%"></th>${parts.map((p) => `<th class="num">${PART_NAMES[p]} <span class="muted">(${w[p] ?? ""}%)</span></th>`).join("")}</tr>
+      <tr><th>#</th><th style="min-width:150px">Market</th><th class="num">Score</th><th style="width:14%"></th>${parts.map((p) => `<th class="num">${PART_NAMES[p]} <span class="muted">(${w[p] ?? ""}%)</span></th>`).join("")}</tr>
       ${ranked.map((c, i) => { const ex = c.experiences || {}; const byPart = Object.fromEntries((ex.parts || []).map((p) => [p.part, p]));
         return `<tr><td>${i + 1}</td><td>${esc(c.name)}</td><td class="num"><b>${ex.score ?? "–"}</b></td><td><div class="bar"><span style="width:${ex.score || 0}%"></span></div></td>${parts.map((p) => cell(byPart[p])).join("")}</tr>`; }).join("")}
     </table>

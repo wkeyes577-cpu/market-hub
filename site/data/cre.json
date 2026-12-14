@@ -761,7 +761,7 @@
    "group": null,
    "name": "Commercial construction spending",
    "why": "New supply coming",
-   "unit": "$ mn ann.",
+   "unit": "$ mn/yr",
    "freq": "Monthly",
    "latest": {
     "date": "2026-10-01",
