@@ -196,6 +196,9 @@ def run():
                             "link": c["link"], "image": c.get("image"), "candidate_id": c["id"]})
     existing = read_json(DATA / "brief.json", {}) or {}
     if existing.get("generator") == "claude" and existing.get("date") == today().isoformat():
+        fallback = {k: v[:3] for k, v in facts.items()}
+        existing["bulletins"] = {**fallback, **(existing.get("bulletins") or {})}
+        write_json("brief.json", existing)
         status.ok("Daily brief", "kept today's AI brief")
     else:
         write_json("brief.json", {"date": today().isoformat(), "generated": now_iso(),

@@ -33,5 +33,18 @@ for i, x in enumerate(b, 1):
             errs.append(f"bullet {i}: {k} differs from candidate")
     if not (x.get("headline") or "").strip() or not (x.get("why") or "").strip():
         errs.append(f"bullet {i}: headline and why are required")
+links = {x.get("link") for v in inp.get("tab_facts", {}).values() for x in v} | {c.get("link") for c in cands.values()}
+for tab, items in (brief.get("bulletins") or {}).items():
+    if tab not in inp.get("tab_facts", {}):
+        errs.append(f"bulletin tab '{tab}' is not in tab_facts")
+    if not 1 <= len(items) <= 3:
+        errs.append(f"bulletin '{tab}': {len(items)} items (need 1 to 3)")
+    for x in items:
+        if not (x.get("text") or "").strip():
+            errs.append(f"bulletin '{tab}': empty text")
+        if x.get("link") and x["link"] not in links:
+            errs.append(f"bulletin '{tab}': link not from the inputs")
+if not brief.get("bulletins"):
+    errs.append("bulletins missing")
 print("\n".join(errs) or "brief.json OK")
 sys.exit(1 if errs else 0)
