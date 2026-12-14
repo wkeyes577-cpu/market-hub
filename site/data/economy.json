@@ -1,0 +1,116 @@
+{
+ "indicators": [
+  {
+   "id": "DGS10",
+   "name": "10-year Treasury yield",
+   "why": "Base for cap rates and loan pricing",
+   "unit": "%",
+   "freq": "Daily",
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)"
+  },
+  {
+   "id": "SOFR",
+   "name": "SOFR",
+   "why": "Floating-rate hotel debt cost",
+   "unit": "%",
+   "freq": "Daily",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "DFF",
+   "name": "Effective fed funds rate",
+   "why": "Policy rate",
+   "unit": "%",
+   "freq": "Daily",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "BAMLH0A0HYM2",
+   "name": "High-yield credit spread",
+   "why": "Lender risk appetite",
+   "unit": "%",
+   "freq": "Daily",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "SP500",
+   "name": "S&P 500",
+   "why": "Wealth effect for upper-income travelers",
+   "unit": "index",
+   "freq": "Daily",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "CPIAUCSL",
+   "name": "CPI, headline",
+   "why": "Inflation and rate path",
+   "unit": "% y/y",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "CPILFESL",
+   "name": "CPI, core",
+   "why": "Underlying inflation",
+   "unit": "% y/y",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "CUSR0000SEHB",
+   "name": "CPI: lodging away from home",
+   "why": "Hotel room price inflation",
+   "unit": "% y/y",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "PAYEMS",
+   "name": "Nonfarm payrolls, monthly change",
+   "why": "Overall jobs health",
+   "unit": "k jobs",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "UNRATE",
+   "name": "Unemployment rate",
+   "why": "Labor market slack",
+   "unit": "%",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "CES7000000001",
+   "name": "Leisure and hospitality jobs",
+   "why": "Hotel labor supply and cost",
+   "unit": "k jobs",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "UMCSENT",
+   "name": "Consumer sentiment (University of Michigan)",
+   "why": "Travel spending intent",
+   "unit": "index",
+   "freq": "Monthly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "A191RL1Q225SBEA",
+   "name": "Real GDP growth",
+   "why": "Overall growth",
+   "unit": "% ann.",
+   "freq": "Quarterly",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  },
+  {
+   "id": "DEXMXUS",
+   "name": "Mexican pesos per U.S. dollar",
+   "why": "Mexico markets: dollar buying power",
+   "unit": "MXN",
+   "freq": "Daily",
+   "error": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+  }
+ ]
+}

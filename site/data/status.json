@@ -1,0 +1,535 @@
+{
+ "updated": "2026-12-14T18:37:14+00:00",
+ "sections": [
+  {
+   "section": "news",
+   "items": [
+    {
+     "source": "Hotel Dive",
+     "ok": true,
+     "detail": "10 items"
+    },
+    {
+     "source": "Hospitality Net",
+     "ok": true,
+     "detail": "20 items"
+    },
+    {
+     "source": "Hotel Management",
+     "ok": true,
+     "detail": "4 items"
+    },
+    {
+     "source": "Lodging Magazine",
+     "ok": true,
+     "detail": "10 items"
+    },
+    {
+     "source": "Skift",
+     "ok": true,
+     "detail": "10 items"
+    },
+    {
+     "source": "Google News: Austin, TX",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Deal news: Austin, TX",
+     "ok": true,
+     "detail": "4 items"
+    },
+    {
+     "source": "Google News: San Antonio, TX",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Deal news: San Antonio, TX",
+     "ok": true,
+     "detail": "8 items"
+    },
+    {
+     "source": "Google News: New York, NY",
+     "ok": true,
+     "detail": "49 items"
+    },
+    {
+     "source": "Deal news: New York, NY",
+     "ok": true,
+     "detail": "22 items"
+    },
+    {
+     "source": "Google News: Washington, DC",
+     "ok": true,
+     "detail": "35 items"
+    },
+    {
+     "source": "Deal news: Washington, DC",
+     "ok": true,
+     "detail": "12 items"
+    },
+    {
+     "source": "Google News: Miami and Miami Beach, FL",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Deal news: Miami and Miami Beach, FL",
+     "ok": true,
+     "detail": "13 items"
+    },
+    {
+     "source": "Google News: Jupiter, FL",
+     "ok": true,
+     "detail": "9 items"
+    },
+    {
+     "source": "Deal news: Jupiter, FL",
+     "ok": true,
+     "detail": "1 items"
+    },
+    {
+     "source": "Google News: Taos, NM",
+     "ok": true,
+     "detail": "14 items"
+    },
+    {
+     "source": "Deal news: Taos, NM",
+     "ok": true,
+     "detail": "2 items"
+    },
+    {
+     "source": "Google News: Huntsville, AL",
+     "ok": true,
+     "detail": "2 items"
+    },
+    {
+     "source": "Deal news: Huntsville, AL",
+     "ok": true,
+     "detail": "1 items"
+    },
+    {
+     "source": "Google News: Los Cabos, Mexico",
+     "ok": true,
+     "detail": "36 items"
+    },
+    {
+     "source": "Deal news: Los Cabos, Mexico",
+     "ok": true,
+     "detail": "1 items"
+    },
+    {
+     "source": "Google News: Puerto Escondido, Mexico",
+     "ok": true,
+     "detail": "4 items"
+    },
+    {
+     "source": "Deal news: Puerto Escondido, Mexico",
+     "ok": false,
+     "detail": "feed returned no entries"
+    },
+    {
+     "source": "Google News: Scottsdale, AZ",
+     "ok": true,
+     "detail": "30 items"
+    },
+    {
+     "source": "Deal news: Scottsdale, AZ",
+     "ok": true,
+     "detail": "1 items"
+    },
+    {
+     "source": "Google News: Nashville, TN",
+     "ok": true,
+     "detail": "58 items"
+    },
+    {
+     "source": "Deal news: Nashville, TN",
+     "ok": true,
+     "detail": "12 items"
+    },
+    {
+     "source": "Google News: Charleston, SC",
+     "ok": true,
+     "detail": "58 items"
+    },
+    {
+     "source": "Deal news: Charleston, SC",
+     "ok": true,
+     "detail": "1 items"
+    },
+    {
+     "source": "Google News: Aspen, CO",
+     "ok": true,
+     "detail": "48 items"
+    },
+    {
+     "source": "Deal news: Aspen, CO",
+     "ok": true,
+     "detail": "3 items"
+    },
+    {
+     "source": "Google News: Marriott International",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: Hilton Worldwide",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: Hyatt Hotels",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: IHG Hotels & Resorts",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: Wyndham Hotels & Resorts",
+     "ok": true,
+     "detail": "41 items"
+    },
+    {
+     "source": "Google News: Choice Hotels",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: Accor",
+     "ok": true,
+     "detail": "52 items"
+    },
+    {
+     "source": "Google News: Four Seasons",
+     "ok": true,
+     "detail": "60 items"
+    },
+    {
+     "source": "Google News: Rosewood",
+     "ok": true,
+     "detail": "57 items"
+    },
+    {
+     "source": "Google News: Auberge Resorts",
+     "ok": true,
+     "detail": "2 items"
+    },
+    {
+     "source": "Google News: Montage",
+     "ok": true,
+     "detail": "15 items"
+    },
+    {
+     "source": "Google News: Aman",
+     "ok": true,
+     "detail": "35 items"
+    },
+    {
+     "source": "Google News: 1 Hotels",
+     "ok": true,
+     "detail": "34 items"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "items": [
+    {
+     "source": "BLS API",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "FRED DGS10",
+     "ok": false,
+     "detail": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+     "source": "FRED SOFR",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED DFF",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED BAMLH0A0HYM2",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED SP500",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED CPIAUCSL",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED CPILFESL",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED CUSR0000SEHB",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED PAYEMS",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED UNRATE",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED CES7000000001",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED UMCSENT",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED A191RL1Q225SBEA",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    },
+    {
+     "source": "FRED DEXMXUS",
+     "ok": false,
+     "detail": "skipped: fred.stlouisfed.org unreachable earlier this run (timed out twice)"
+    }
+   ]
+  },
+  {
+   "section": "hotels",
+   "items": [
+    {
+     "source": "Lodging Magazine (CoStar release)",
+     "ok": false,
+     "detail": "no parsable release in the latest posts"
+    },
+    {
+     "source": "TSA checkpoint numbers",
+     "ok": true,
+     "detail": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "section": "brands",
+   "items": [
+    {
+     "source": "Yahoo MAR",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq MAR",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "SEC MAR",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo HLT",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq HLT",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "SEC HLT",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo H",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq H",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "SEC H",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo IHG",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq IHG",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "Yahoo WH",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq WH",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "SEC WH",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo CHH",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq CHH",
+     "ok": false,
+     "detail": "no rows"
+    },
+    {
+     "source": "SEC CHH",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Yahoo AC.PA",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "Stooq AC.PA",
+     "ok": false,
+     "detail": "no rows"
+    }
+   ]
+  },
+  {
+   "section": "markets",
+   "items": [
+    {
+     "source": "BLS metro employment",
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "source": "QCEW 35055",
+     "ok": true,
+     "detail": "2026 Q2"
+    },
+    {
+     "source": "SeatGeek Austin, TX",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek San Antonio, TX",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek New York, NY",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Washington, DC",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Miami and Miami Beach, FL",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Jupiter, FL",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Taos, NM",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Huntsville, AL",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Los Cabos, Mexico",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Puerto Escondido, Mexico",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Scottsdale, AZ",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Nashville, TN",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Charleston, SC",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "SeatGeek Aspen, CO",
+     "ok": false,
+     "detail": "SEATGEEK_CLIENT_ID not set"
+    },
+    {
+     "source": "National Hurricane Center",
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "section": "emerging",
+   "items": [
+    {
+     "source": "emerging",
+     "ok": false,
+     "detail": "crashed: 'INTPTLAT'"
+    }
+   ]
+  }
+ ]
+}
