@@ -53,8 +53,13 @@ def parse_release(text: str) -> dict:
             out[key], out[key + "_yoy"] = _num(m.group(3)), sign * float(m.group(2))
     # Market sentences worth surfacing
     sentences = re.split(r"(?<=[.!?])\s+", text)
-    out["market_notes"] = [s.strip() for s in sentences
-                           if "Top 25" in s or any(n in s for n in WATCH_NAMES)][:6]
+    notes = []
+    for s in sentences:
+        if "Top 25" in s or any(n in s for n in WATCH_NAMES):
+            s = s.strip()
+            i = s.find("Among the")  # drop the headline figures that run into the first note
+            notes.append(s[i:] if i > 0 else s)
+    out["market_notes"] = notes[:6]
     return out
 
 
