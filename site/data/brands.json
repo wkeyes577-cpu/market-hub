@@ -6,9 +6,9 @@
    "ticker": "MAR",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 412.36,
-   "chg_1d_pct": -1.31,
-   "chg_ytd_pct": 32.9,
+   "close": 409.43,
+   "chg_1d_pct": -2.01,
+   "chg_ytd_pct": 32.0,
    "history": [
     [
      "2026-06-10",
@@ -528,7 +528,7 @@
     ],
     [
      "2026-12-14",
-     412.36
+     409.43
     ]
    ],
    "filings": [
@@ -560,9 +560,9 @@
    "ticker": "HLT",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 363.47,
-   "chg_1d_pct": -0.47,
-   "chg_ytd_pct": 26.5,
+   "close": 360.79,
+   "chg_1d_pct": -1.2,
+   "chg_ytd_pct": 25.6,
    "history": [
     [
      "2026-06-10",
@@ -1082,7 +1082,7 @@
     ],
     [
      "2026-12-14",
-     363.47
+     360.79
     ]
    ],
    "filings": [
@@ -1114,9 +1114,9 @@
    "ticker": "H",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 192.15,
-   "chg_1d_pct": 0.2,
-   "chg_ytd_pct": 19.9,
+   "close": 190.42,
+   "chg_1d_pct": -0.7,
+   "chg_ytd_pct": 18.8,
    "history": [
     [
      "2026-06-10",
@@ -1636,7 +1636,7 @@
     ],
     [
      "2026-12-14",
-     192.15
+     190.42
     ]
    ],
    "filings": [
@@ -1668,9 +1668,9 @@
    "ticker": "IHG",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 178.55,
-   "chg_1d_pct": -0.88,
-   "chg_ytd_pct": 26.8,
+   "close": 177.01,
+   "chg_1d_pct": -1.74,
+   "chg_ytd_pct": 25.7,
    "history": [
     [
      "2026-06-10",
@@ -2190,7 +2190,7 @@
     ],
     [
      "2026-12-14",
-     178.55
+     177.01
     ]
    ]
   },
@@ -2200,9 +2200,9 @@
    "ticker": "WH",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 77.65,
-   "chg_1d_pct": -1.73,
-   "chg_ytd_pct": 2.8,
+   "close": 76.23,
+   "chg_1d_pct": -3.53,
+   "chg_ytd_pct": 0.9,
    "history": [
     [
      "2026-06-10",
@@ -2722,7 +2722,7 @@
     ],
     [
      "2026-12-14",
-     77.65
+     76.23
     ]
    ],
    "filings": [
@@ -2754,9 +2754,9 @@
    "ticker": "CHH",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-14",
-   "close": 120.09,
-   "chg_1d_pct": -4.01,
-   "chg_ytd_pct": 26.1,
+   "close": 119.36,
+   "chg_1d_pct": -4.6,
+   "chg_ytd_pct": 25.3,
    "history": [
     [
      "2026-06-10",
@@ -3276,7 +3276,7 @@
     ],
     [
      "2026-12-14",
-     120.09
+     119.36
     ]
    ],
    "filings": [
@@ -3307,15 +3307,11 @@
    "name": "Accor",
    "ticker": "AC.PA",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-14",
-   "close": 51.26,
-   "chg_1d_pct": -0.85,
-   "chg_ytd_pct": 6.3,
+   "date": "2026-12-15",
+   "close": 51.14,
+   "chg_1d_pct": -0.23,
+   "chg_ytd_pct": 6.1,
    "history": [
-    [
-     "2026-06-16",
-     48.5
-    ],
     [
      "2026-06-17",
      48.15
@@ -3831,6 +3827,10 @@
     [
      "2026-12-14",
      51.26
+    ],
+    [
+     "2026-12-15",
+     51.14
     ]
    ]
   }

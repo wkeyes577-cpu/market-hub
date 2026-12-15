@@ -1,104 +1,106 @@
 {
- "date": "2026-12-14",
- "generated": "2026-12-14T20:33:44+00:00",
- "generator": "claude",
+ "date": "2026-12-15",
+ "generated": "2026-12-15T12:25:31+00:00",
+ "generator": "ranked headlines (AI brief pending)",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "U.S. hotel RevPAR up 3.8% in week ending Dec. 5",
-   "why": "Occupancy of 57.8% (+1.0%) and ADR of $165.02 (+2.8%) show growth led by rate heading into the holidays.",
+   "headline": "Hotel Equities Adds Five Hotels Across the U.S. and Canada, Accelerating Growth Into 2027",
+   "why": "",
    "source": "Hospitality Net",
-   "link": "https://www.hospitalitynet.org/news/4136046/us-hotel-results-for-week-ending-5-december",
-   "image": null,
-   "candidate_id": 12
-  },
-  {
-   "category": "Hospitality real estate",
-   "headline": "Los Cabos hotel occupancy climbs as the peso weakens",
-   "why": "A cheaper peso (19.74 per dollar) makes Los Cabos better value for U.S. travelers, which supports demand in a Hesperus market.",
-   "source": "Cabo Sun",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
+   "link": "https://www.hospitalitynet.org/news/4136071/hotel-equities-adds-five-hotels-across-the-us-and-canada-accelerating-growth-into-2027",
    "image": null,
    "candidate_id": 1
   },
   {
-   "category": "Commercial real estate",
-   "headline": "Lender seizes a River North hotel in Chicago",
-   "why": "Another hotel foreclosure points to continuing distress, which can open buying chances for well-capitalized investors.",
-   "source": "Crain's Chicago Business",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3NWdzVzMnJRN0llQWxNbkh1aHYwYTNpSVhCcGZVV2xxVzAtQ3d0VFRVOF9BTm05VUpfelNCYlVsYjlFX1ZUTXg0X1M3ZmZvUDRaMmZaUU5lUGQ5b1BJSjJaa1NWd3F6TFFIS1o4b2x0Z2xfT1U1T1ItZDIzTVZKcTdfRUI1Y19Zel9PR1pDLWNwMnBxUm5MSXdlSTh0em5raElLQnJieWZwQVU?oc=5",
+   "category": "Hospitality real estate",
+   "headline": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+   "why": "",
+   "source": "The Points Guy",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
    "image": null,
-   "candidate_id": 21
+   "candidate_id": 2
   },
   {
    "category": "Commercial real estate",
-   "headline": "CMBS investors wiped out in Destiny USA mall sale",
-   "why": "A total loss on a large securitized loan shows CRE lenders are still taking hits, which keeps credit for hotel deals tight.",
-   "source": "Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9MUGo2VW1LLUdsemdDSmhDQXd6MVhpdi1LX05SVU91cUFlTVNPV3pTNlp3VlpURFVJYVhrSmpmQkRlVVZUNXdBTDlLVm9GX1Z3OWtwZ2dNUkVMbHNlYmliX3gyNlh6RUVsRjFmOWdyRDNRR3NZQzJCekRPVVJFQ0lIaFg5bTVJaENzeGtIRHdSUnFyZE90YjFXOS1fdEVva0E?oc=5",
+   "headline": "Industrial Cap Rates Shrugged Off Rising Treasury Yields Better Than Any Other Sector",
+   "why": "",
+   "source": "Globest",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3liNDJyLTdRdUNxeWZuWTM2RWVXNGJZYlMwM0NleTZJQ2ZJMElMYTU3T1dHTmk1Q0M3MmZrMS1OanZRUExtN3hhRS1sTHlhMnVCSXd3emtHQ2ZraFJtdGhLSUhqTVV5UHFqMWV0RUc4Ukl0M2VVUnBiWnltWnk5N0dsZzhTNnVtVnFaZlBSZHpFU0w5VDVERGVFUWNmYTNKSmZ2LUgyNlhFaTllNU90Q1dRYXViRW5R?oc=5",
    "image": null,
    "candidate_id": 16
   },
   {
-   "category": "U.S. news",
-   "headline": "December storm to soak much of the East on Monday",
-   "why": "Severe weather across 25 states, with possible tornadoes in Florida, can disrupt flights and hotel stays this week.",
-   "source": "The Weather Channel",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbU1yWHRmM05iWVhKamVGMWN5MEJYY0twVkdURC1LN1J5M3lFb1NRbWZaV2cyS3Mxcl92VXV3Y0FxWW1zUW1WVnJYbkVuWHlpSzdBNHBXSjVSMUM4VWNMWHRzZkdCY3lUMTU2ckZZMER4RXB3S2czZDZWdVIzUEx4dTdXN3NhZXRYMzJXVm9Pb0xSSTlCR3hSRUFOcndNVFE?oc=5",
+   "category": "Commercial real estate",
+   "headline": "Clifford Chance advises Aareal Bank on its second synthetic SRT securitisation of multi-currency commercial real estate loans with a total volume of €2.5 billion",
+   "why": "",
+   "source": "Legal Desire",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaU5ac1ZJR0ZCdUtLUmdIRmlzQkoyTDJsRmFEWndSVTNzZHU1cXZNdThtOEVOeER4SWtwdVVmU1hwTlZORzJPMWoyVXZyQ0gyTVBtYW9iRzlSaVJhVHVJY25wUWdBMmZhbnN2MEZ6RVlkbS0tSEdEVHpYZDZWVGliQXFvN1dvRG9YMkV3RGF1RVFwWGFVeHhKa21ZQ3BZcjBzWTJQazBMY0hCa1VQWnJYTkl1bm9wMFJWNUZmdmZLM3dCd0NyUFJ2RktFOTBRdnhwN0R1MXlqWXZhX3U0NmU1QUhlY3dfSGVOUUVaTUk2WW5YZ2k3TWt6c0o0SDlmVm1kY3FhSE5IVlVpYURXSWV0aHBEbzA?oc=5",
    "image": null,
-   "candidate_id": 34
+   "candidate_id": 17
   },
   {
    "category": "U.S. news",
-   "headline": "Dow and S&P 500 slip as tech and bank stocks fall",
-   "why": "The S&P 500 is down 3.16% over the past week, a sign of shakier investor sentiment going into year-end.",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0xtaWtZRkNwQ2MweXlIOGtNa2xtcTFqZVpZalgxQnR1Vnd5TTMzWFNIaVctUTRhWDBmRUNPbUdVVzJKOEM2cUY3X3hnWjZmUU5OLXItQ1MzT24xb1FXNElON3NhejFyd1JvUU9FcEpuXy1Na3BCS25CLXBONUd2TXpsSnJsZU0?oc=5",
+   "headline": "China's economy limps towards year-end as trade risks mount",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
    "image": null,
-   "candidate_id": 40
+   "candidate_id": 28
+  },
+  {
+   "category": "U.S. news",
+   "headline": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+   "why": "",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+   "image": null,
+   "candidate_id": 29
   },
   {
    "category": "Global news",
-   "headline": "U.S. and Mexico fail to reach a trade deal at the G20",
-   "why": "Ongoing trade uncertainty can move the peso and cross-border travel, which matters for Los Cabos and Puerto Escondido.",
-   "source": "Bozeman Daily Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS1ZRQmtJYUt6Q2xVdlBPWkE0QUZ5RFJsRVU4YUJIOHRPQWVwT0R4YUp6TEhFQTVoaFhreVM4N3JZYXNCNnJvak56THh6UUlCUUZVOGsyVUo0T2s4NFBhTG83cFVjNHBRYTFacXZ3SU1nLXdDT2ZWM3Z5R0UwbjRzbF9IUVRvalZFRjZONVJIZENNRXBNelE5ZExUUDBacUlSWW1ZYWtpejZLRDZYa2dteHkxakU3LXBkXzB3dE9qM1F3S2lDcnZGeEp0RGpMaGdncWt4WVRVQVExTzgwZEUyYzRtOUhVWDBfU3BRbFJCcmZ0TXU1QlRoY3ZfdzNmVWwx?oc=5",
+   "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "why": "",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
+   "image": null,
+   "candidate_id": 43
+  },
+  {
+   "category": "Global news",
+   "headline": "Mexico, US fail to strike trade agreement",
+   "why": "",
+   "source": "Northwest Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2ZZM04wSk5kSlJ1ZEZ5Ty1Bd1JyenI2WFh1WldNUGo5ZzBHZlJhVEVNakJEUkdINkhkVlNaUTRzVG9saHFzSnM5Y1d2TWNVNll1el9YamhpbVJpTHNZWkY5MFZ5VGpoaW0zMm5JQ25qZmdTZ3UyZU1iZjBCRy1DMWNpa3NYUkc5eGFBcA?oc=5",
    "image": null,
    "candidate_id": 44
-  },
-  {
-   "category": "Global news",
-   "headline": "Gold falls as energy prices raise bets on a hawkish Fed",
-   "why": "Expectations of higher rates for longer keep borrowing costs up, with the 10-year Treasury at 4.88%.",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "image": null,
-   "candidate_id": 52
   }
  ],
  "bulletins": {
   "economy": [
    {
-    "text": "The Fed's target range is 4.00% to 4.25% after the December 10 change; next meeting is Jan 26-27, 2027."
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
    },
    {
-    "text": "SOFR rose 22 bp this week to 4.13%, raising costs on floating-rate hotel loans."
+    "text": "10-year Treasury yield: 4.88%, down 13 bp this week."
    },
    {
-    "text": "The 10-year Treasury fell 13 bp to 4.88%, while 30-year mortgages edged up to 7.23%."
+    "text": "30-year mortgage rate (Freddie Mac): 7.23%, up 2 bp this week."
    }
   ],
   "cre": [
    {
-    "text": "Banks are tightening CRE lending: a net 8.8% tightened standards, up 20 points from last quarter."
+    "text": "$733 Billion in Commercial Real Estate Debt Comes Due in 2027: 2 Fortress REITs Built to Profit (and Continue Raising Their Dividends).",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQV0RlaFlzMExzWV82T3BnNWpIZ3ZiYUN0QVQwMHRGS3FEOU01Y01WMDkzVkFrVW1Caklta2dzNjRoRVlDV1kyRTlaOS1sUldUNzM1b1M5c0J4Nlp1OFI5WmRrWWVKVko0TnNQbU9PWlpQUHc2cFlTR3lGNFNDSEVCM3VrWXFiYlpQa3BlMEVoSGVCTWlBSkd1UFFlaE9DYUtjWUR5cjZfV001eFBLRjhhc2tEWkJsN3BPZThzWWRZUGVIV2NWMXowWG5RN08wYk9QaDBaalVKWlFLR2pteVFidWFDYWdTMW9GcmR3MlN4Z2t2dnZWR2paVXFDc0hWb0JzVHc?oc=5",
+    "source": "The Motley Fool"
    },
    {
-    "text": "Bank CRE loan delinquencies eased slightly to 1.48%."
+    "text": "Billionaires Row investor panned in court after $64M loss on supertall",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazN0d2Yza3YyYXVCLU0xQWo2VnV5aV9ENHU5eU4wR0xlVUx4VUlDRjh0TlVJNGVHMVlyOXhmY1RUMnU5VUxxNURPMWE1eVJRdkJsc3IycEdlaXhJU3R6cndRd0UwMUFOeXhJNjRmSFJGaVc0Z0ZsV0Q0aXBrMDJqTE9NSDV5RUFXR0ZBb0xqOGx3RmJ0RXpVeHhvbFBBY2M3M3pLR0tKYUFWdW1ZZUc0ZFlfSWM?oc=5",
+    "source": "Crain's New York Business"
    },
    {
-    "text": "How apartment owners can fend off a \u2018debt cliff:\u2019 Add more equity",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pa1Y5emV6Q0xfMkI1aUZSaHgxaTA3bzk4YzNaY1Z1U3NuSWpKZkRKb0FpNm9icWZGTUpwbGNwWi1NTzhZb1hub0w5Vlc3R0dCNEJ1SGJzMjdzVHpDMnRtMXdZdzRDRDlXdGc?oc=5",
-    "source": "HousingWire"
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
    }
   ],
   "emerging": [
@@ -108,42 +110,42 @@
   ],
   "experiences": [
    {
-    "text": "New York leads the experiences score at 98, followed by Jupiter at 72 and Miami at 60."
+    "text": "Highest experiences scores: New York 98, Jupiter 79, San Antonio 60."
    },
    {
-    "text": "Coming up: San Antonio Stock Show & Rodeo, New York Fashion Week, and the Spurs home season."
-   }
-  ],
-  "world": [
-   {
-    "text": "Analysis: the Iran war threatens Middle East oil dominance, a risk for energy prices.",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTNLUlVXS0RlY21KSUl6ODBpa3RsMnJBeXIweGJKcEZkU1BhQjZKdlhIYk9ld0dOTlhyWUszaHFVV3RTb0RqNU1QQmlkUG9fUjFRdF9xLTViQ3ZJYjJGakVOeVhfNW5KX01pYVBwM0J4OTN2Q2tEX0dySm5fb0twTC1od0Nxd0ZubUE?oc=5",
-    "source": "Troy Media"
-   },
-   {
-    "text": "A strong earthquake in northwest China has killed at least 62 people.",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
-    "source": "AP News"
-   },
-   {
-    "text": "The Supreme Court left in place state laws requiring the Ten Commandments in public schools.",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-    "source": "NPR"
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
    }
   ],
   "hosp": [
    {
-    "text": "U.S. RevPAR rose 3.8% to $95.32 in the week ending Dec. 5, led by a 2.8% gain in ADR."
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
    },
    {
-    "text": "Los Cabos hotel occupancy is rising as the peso weakens.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFR2blllazlsTGo3elg5SlU3ZjJ0eGFjdThBeS1MTUtqYlFtRW85VmJNdGVCa2k4ekNSZjBzeTA1ZldiV2xPVko0ZEY3aWxpcXNKbnlublpobm5rZGN0ZlVPX2FZeEJxdkZScmVpNFA5ZkhtLXkxVllsbDlGN05RUzJVRzU1bnVNS1ROREhUTjFka2hTcVU5b1M5R1JYQ1VhQnNqYVViRGVCNVRiMkFkVXBqR04xZw?oc=5",
-    "source": "Cabo Sun"
+    "text": "Hotel Equities Adds Five Hotels Across the U.S. and Canada, Accelerating Growth Into 2027",
+    "link": "https://www.hospitalitynet.org/news/4136071/hotel-equities-adds-five-hotels-across-the-us-and-canada-accelerating-growth-into-2027",
+    "source": "Hospitality Net"
    },
    {
-    "text": "Austin: 1 Hotel Austin opens as the city's newest luxury hotel.",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
-    "source": "The Points Guy"
+    "text": "Un Deux Trois Cafe coming to Cedar Park Marriott Hotel and Convention Center",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjhFckZ2WWZnY05MUkt1VTBVaVdpSnZ2UXUzZjFzMjY2bkhSSkYySzYzOVJoN3VxZmdTdzFydG12aWNIYks1RWQ0cUhwYVdOVVFiWm5ieEFYX21ucDlUdXRxd1c0NlM5V09QbUMxNExraXUtMFpPQTRJSHJHY0UxazNYR01Yd3BOcU5WMEVodWJJS1VyNi1yZENLbUpOeUpSMkR0Z21NSk41VjdZODk1YUV4blp6b1JHY2VvTVNZWDg?oc=5",
+    "source": "Community Impact Newspaper"
+   }
+  ],
+  "world": [
+   {
+    "text": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Top court asks for Air India crash report to be submitted confidentially",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
+    "source": "CNBC"
    }
   ]
  }
