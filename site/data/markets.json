@@ -650,9 +650,9 @@
     }
    },
    "live_events": {
-    "total_90d": 6737,
+    "total_90d": 6740,
     "split_90d": {
-     "concert": 1007,
+     "concert": 1010,
      "sports": 231,
      "theater": 5499
     },
@@ -723,7 +723,7 @@
      ],
      [
       "2026-12-15",
-      6737
+      6740
      ]
     ]
    },
@@ -857,7 +857,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 100,
-      "raw": 8.815518423966498
+      "raw": 8.815963560853438
      },
      {
       "part": "luxury",
@@ -1612,6 +1612,19 @@
      "brands": []
     },
     {
+     "title": "Trump Organization cancels entity tied to Nashville hotel project",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3FvMXkta0F3YlZYbVphY2NJSmxyUFl0VzRnelJaSjFhV1BYUWFmclJLWGJPYzJmYlVwdUNCSDI1aTVIa1JLUjhPNHFwUU1RZGJjNXJUc0JGaTN6X3dOYUFjTDVNLTVrT2R4X2FaTGtPRVlpVlFsd0VlSndmcFkwS0FzRlg5VktvcGFNQ3RKM1A0ZHFxaTFUdHl3c3lBdw?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-14T19:57:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "nashville"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
      "title": "Palm Beach historic inn becomes a living art gallery",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2xHbzBkR05yRVp1UTV5VUVyMDlEdkg1aktTNExxejdkX1M5ZGxaR1plVThQU1Y4UUd6czFycjM4d0xyZzN0UnVPNUpNVUsxWk93TlhxVVUwVmQxd095QUdhX0lDZ3g1RzFBUEJIaGh5cnZpaUhxS2Eta2s3dWN0MFJ3bUZYRkZnaEtHRTdLaVF6WXlQY3EtMDkxeVlLMmtOcmFSTjR1YlZGNmlPUm12LThfRzhiNGhIM3JkY0VrSmN4Sl9sY1VDN0JlSFFmVWhFX2FQQ2lqRlE?oc=5",
      "source": "Florida Weekly",
@@ -2184,15 +2197,13 @@
      "brands": []
     },
     {
-     "title": "Four Seasons Cabo Del Sol Review: A Stellar, Family Friendly Los Cabos Resort",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YMkZYNlpzSGN5WWxXTUdyNTgxSWk2b1hPbmJ3bG5ZYjdlSkZOSUQ1NlpSWlBYamJyU1VqcFhvazJJaVVRNTl3aWJ0RnBmMXlCdEx2MFl2b3pJYTl4M2lYblY3aWZuUVFIOG15d293?oc=5",
-     "source": "One Mile at a Time",
+     "title": "Cabo Del Sol Four Seasons has family-focused resort features",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWxwVlpjWmNsZFh1dDhvN29wWVdBOHdBTXQ3YXF4VVhCRVlFcWZOSzVmdW5MUWo3cVgxMVdtUWlleFV4a1RLSkhlRzdZU1ZmUThFQy1BUXlJampWWnM2QTI5d2ZFVXZvcmJyZWh1empJcDA2cGpsY2F1UFh3dW5wR1RQU2daTnF6dlE3ejgzck12OHV2VHpTcG9vOA?oc=5",
+     "source": "InsideFlyer",
      "published": "2026-12-13T11:28:17+00:00",
      "summary": "",
      "image": null,
-     "markets": [
-      "los_cabos"
-     ],
+     "markets": [],
      "topics": [],
      "brands": [
       "four_seasons"

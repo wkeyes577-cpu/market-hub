@@ -3,32 +3,15 @@
  "generated": "2026-12-15T12:26:29Z",
  "generator": "claude",
  "bulletins": {
-  "world": [
+  "economy": [
    {
-    "text": "Trump and Xi meet at the G20 as the U.S.-China trade truce nears expiry.",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-    "source": "Reuters"
+    "text": "10-year Treasury yield: 4.88%, down 13 bp this week; 30-year mortgage rate 7.23%."
    },
    {
-    "text": "Exxon told senators a proposed oil windfall tax would raise fuel costs.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
-    "source": "CNBC"
+    "text": "SOFR: 4.13%, up 22 bp this week. Fed funds target 4.00% to 4.25%; next meeting Jan 26-27, 2027."
    },
    {
-    "text": "India's top court asks for the Air India crash report to be submitted confidentially.",
-    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending Dec 5: RevPAR $95.32, up 3.8% year over year; occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% by projects year over year."
-   },
-   {
-    "text": "TSA screenings averaged 2.22 million a day over 7 days, down 2.8% from the prior week."
+    "text": "CPI headline 3.73%, up 0.02 pp; unemployment 4.0%, down 0.1 pp."
    }
   ],
   "cre": [
@@ -44,17 +27,6 @@
     "source": "Crain's New York Business"
    }
   ],
-  "economy": [
-   {
-    "text": "10-year Treasury yield: 4.88%, down 13 bp this week; 30-year mortgage rate 7.23%."
-   },
-   {
-    "text": "SOFR: 4.13%, up 22 bp this week. Fed funds target 4.00% to 4.25%; next meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "CPI headline 3.73%, up 0.02 pp; unemployment 4.0%, down 0.1 pp."
-   }
-  ],
   "emerging": [
    {
     "text": "Top emerging metros: Raleigh-Cary, NC; Fayetteville-Springdale-Rogers, AR; Greenville-Anderson-Greer, SC."
@@ -66,6 +38,34 @@
    },
    {
     "text": "Upcoming signature events: San Antonio Stock Show & Rodeo, Spurs home season, New York Fashion Week."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending Dec 5: RevPAR $95.32, up 3.8% year over year; occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% by projects year over year."
+   },
+   {
+    "text": "TSA screenings averaged 2.22 million a day over 7 days, down 2.8% from the prior week."
+   }
+  ],
+  "world": [
+   {
+    "text": "Trump and Xi meet at the G20 as the U.S.-China trade truce nears expiry.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Exxon told senators a proposed oil windfall tax would raise fuel costs.",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
+    "source": "CNBC"
+   },
+   {
+    "text": "India's top court asks for the Air India crash report to be submitted confidentially.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
    }
   ]
  },

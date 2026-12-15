@@ -3308,8 +3308,8 @@
    "ticker": "AC.PA",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-15",
-   "close": 51.14,
-   "chg_1d_pct": -0.23,
+   "close": 51.16,
+   "chg_1d_pct": -0.2,
    "chg_ytd_pct": 6.1,
    "history": [
     [
@@ -3830,7 +3830,7 @@
     ],
     [
      "2026-12-15",
-     51.14
+     51.16
     ]
    ]
   }

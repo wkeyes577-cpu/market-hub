@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:25:31+00:00",
+ "updated": "2026-12-15T13:02:33+00:00",
  "sections": [
   {
    "section": "news",
@@ -16,8 +16,8 @@
     },
     {
      "source": "Hotel Management",
-     "ok": true,
-     "detail": "4 items"
+     "ok": false,
+     "detail": "403 Client Error: Forbidden for url: https://www.hotelmanagement.net/rss.xml"
     },
     {
      "source": "Lodging Magazine",
@@ -37,7 +37,7 @@
     {
      "source": "Deal news: Austin, TX",
      "ok": true,
-     "detail": "6 items"
+     "detail": "7 items"
     },
     {
      "source": "Google News: San Antonio, TX",
@@ -52,22 +52,22 @@
     {
      "source": "Google News: New York, NY",
      "ok": true,
-     "detail": "48 items"
+     "detail": "47 items"
     },
     {
      "source": "Deal news: New York, NY",
      "ok": true,
-     "detail": "20 items"
+     "detail": "21 items"
     },
     {
      "source": "Google News: Washington, DC",
      "ok": true,
-     "detail": "38 items"
+     "detail": "37 items"
     },
     {
      "source": "Deal news: Washington, DC",
      "ok": true,
-     "detail": "12 items"
+     "detail": "11 items"
     },
     {
      "source": "Google News: Miami and Miami Beach, FL",
@@ -82,7 +82,7 @@
     {
      "source": "Google News: Jupiter, FL",
      "ok": true,
-     "detail": "13 items"
+     "detail": "15 items"
     },
     {
      "source": "Deal news: Jupiter, FL",
@@ -152,7 +152,7 @@
     {
      "source": "Google News: Charleston, SC",
      "ok": true,
-     "detail": "55 items"
+     "detail": "54 items"
     },
     {
      "source": "Deal news: Charleston, SC",
@@ -162,7 +162,7 @@
     {
      "source": "Google News: Aspen, CO",
      "ok": true,
-     "detail": "58 items"
+     "detail": "56 items"
     },
     {
      "source": "Deal news: Aspen, CO",
@@ -192,7 +192,7 @@
     {
      "source": "Google News: Wyndham Hotels & Resorts",
      "ok": true,
-     "detail": "39 items"
+     "detail": "38 items"
     },
     {
      "source": "Google News: Choice Hotels",
@@ -212,7 +212,7 @@
     {
      "source": "Google News: Rosewood",
      "ok": true,
-     "detail": "51 items"
+     "detail": "50 items"
     },
     {
      "source": "Google News: Auberge Resorts",
@@ -227,7 +227,7 @@
     {
      "source": "Google News: Aman",
      "ok": true,
-     "detail": "36 items"
+     "detail": "35 items"
     },
     {
      "source": "Google News: 1 Hotels",
@@ -442,7 +442,7 @@
     {
      "source": "Google News: commercial real estate",
      "ok": true,
-     "detail": "51 items"
+     "detail": "48 items"
     },
     {
      "source": "Commercial Observer",
@@ -462,7 +462,7 @@
     {
      "source": "Google News: CRE sectors",
      "ok": true,
-     "detail": "54 items"
+     "detail": "53 items"
     }
    ]
   },
@@ -482,7 +482,7 @@
     {
      "source": "TSA checkpoint numbers",
      "ok": true,
-     "detail": "2026-12-13"
+     "detail": "2026-12-14"
     }
    ]
   },
@@ -577,7 +577,7 @@
     {
      "source": "SeatGeek New York, NY",
      "ok": true,
-     "detail": "6737"
+     "detail": "6740"
     },
     {
      "source": "SeatGeek Washington, DC",
@@ -697,7 +697,7 @@
     {
      "source": "Daily brief",
      "ok": true,
-     "detail": "57 candidates, fallback written"
+     "detail": "kept today's AI brief"
     }
    ]
   }
