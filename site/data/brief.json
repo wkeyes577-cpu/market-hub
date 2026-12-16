@@ -1,146 +1,152 @@
 {
- "date": "2026-12-15",
- "generated": "2026-12-15T12:26:29Z",
- "generator": "claude",
- "bulletins": {
-  "economy": [
-   {
-    "text": "10-year Treasury yield: 4.88%, down 13 bp this week; 30-year mortgage rate 7.23%."
-   },
-   {
-    "text": "SOFR: 4.13%, up 22 bp this week. Fed funds target 4.00% to 4.25%; next meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "CPI headline 3.73%, up 0.02 pp; unemployment 4.0%, down 0.1 pp."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Banks tightening CRE lending standards rose to 8.8 net percent, up 20.1 points from last quarter."
-   },
-   {
-    "text": "Bank CRE loan delinquency rate: 1.48%, down 0.04 pp from last quarter."
-   },
-   {
-    "text": "Billionaires Row investor panned in court after a $64M loss on a Manhattan supertall.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazN0d2Yza3YyYXVCLU0xQWo2VnV5aV9ENHU5eU4wR0xlVUx4VUlDRjh0TlVJNGVHMVlyOXhmY1RUMnU5VUxxNURPMWE1eVJRdkJsc3IycEdlaXhJU3R6cndRd0UwMUFOeXhJNjRmSFJGaVc0Z0ZsV0Q0aXBrMDJqTE9NSDV5RUFXR0ZBb0xqOGx3RmJ0RXpVeHhvbFBBY2M3M3pLR0tKYUFWdW1ZZUc0ZFlfSWM?oc=5",
-    "source": "Crain's New York Business"
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: Raleigh-Cary, NC; Fayetteville-Springdale-Rogers, AR; Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 98, Jupiter 79, San Antonio 60."
-   },
-   {
-    "text": "Upcoming signature events: San Antonio Stock Show & Rodeo, Spurs home season, New York Fashion Week."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending Dec 5: RevPAR $95.32, up 3.8% year over year; occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% by projects year over year."
-   },
-   {
-    "text": "TSA screenings averaged 2.22 million a day over 7 days, down 2.8% from the prior week."
-   }
-  ],
-  "world": [
-   {
-    "text": "Trump and Xi meet at the G20 as the U.S.-China trade truce nears expiry.",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-    "source": "Reuters"
-   },
-   {
-    "text": "Exxon told senators a proposed oil windfall tax would raise fuel costs.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
-    "source": "CNBC"
-   },
-   {
-    "text": "India's top court asks for the Air India crash report to be submitted confidentially.",
-    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   }
-  ]
- },
+ "date": "2026-12-16",
+ "generated": "2026-12-16T12:13:43+00:00",
+ "generator": "ranked headlines (AI brief pending)",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Marcus Hotels joint venture buys 150-room Hotel Paseo in Palm Desert",
-   "why": "A branded upscale resort-market sale with planned room, F&B and public-space reinvestment is a live pricing comp for full-service deals.",
-   "source": "Hospitality Net",
-   "link": "https://www.hospitalitynet.org/news/4136067/marcus-hotels-resorts-forms-joint-venture-with-pgsa-hospitality-to-acquire-hotel-paseo-in-palm-desert-ca",
+   "headline": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+   "why": "",
+   "source": "The Points Guy",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
    "image": null,
-   "candidate_id": 5
+   "candidate_id": 1
   },
   {
    "category": "Hospitality real estate",
-   "headline": "G20 summit brings world leaders to Trump's Doral resort near Miami",
-   "why": "A global summit at a Miami-area resort puts the core Miami market in front of high-profile visitors this week.",
-   "source": "The Palm Beach Post",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1VGVExOazVEQ2ZyRmJPVFZOVGxMcUxqRFgzQzJoTE1xY3NVQlhqdm9aR1ZqdmEyUjdFaHZiN190SzF5Wkh2cXlBcEhBZVQ0V0dhWGJ5b3dpNmtlNzgwalMyOXZqd1c0Z2thQkl2LXMwdlhrbm1XZmVJbkdCOWxnTjg3SDdYeVpDSmJOdkI3cTNVWnRySWFFRDA4MlpGck5GWFpZSGtHRVF4Y1dFOUxsT0pqTTNhTFBwczVOQU8zbzZhRHZrMkxrSFVVM21hcGlobDJrTjhBNlZ5Q29wWS1MVkFSMkU?oc=5",
+   "headline": "New York’s storied Carlyle to open a Dubai hotel branch in 2029",
+   "why": "",
+   "source": "circuit.news",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlxYTY1OW85dHpnUzdKVUxncUpmaHd3U0xyMjZZRGxiT2JpdXBpaXlaZDFNMlFPVjdfZEVYVGxsa1BoOWxNM0dOaGJaVFBHbFNOakdrUVR5ckVEcDFEalY3X0dXQ2JKbTFrNFZmZ1FvSHQwRnlTcjIxcnh1NFpFUFZEMVJDNDJPeWJlQTFMLTRDZXhsOGtsMTRPUQ?oc=5",
    "image": null,
-   "candidate_id": 8
+   "candidate_id": 2
   },
   {
    "category": "Commercial real estate",
-   "headline": "Industrial cap rates held up best as Treasury yields rose",
-   "why": "With the 10-year at 4.88%, sectors that hold cap rates steady attract capital that might otherwise compete for hotels.",
-   "source": "Globest",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3liNDJyLTdRdUNxeWZuWTM2RWVXNGJZYlMwM0NleTZJQ2ZJMElMYTU3T1dHTmk1Q0M3MmZrMS1OanZRUExtN3hhRS1sTHlhMnVCSXd3emtHQ2ZraFJtdGhLSUhqTVV5UHFqMWV0RUc4Ukl0M2VVUnBiWnltWnk5N0dsZzhTNnVtVnFaZlBSZHpFU0w5VDVERGVFUWNmYTNKSmZ2LUgyNlhFaTllNU90Q1dRYXViRW5R?oc=5",
+   "headline": "Commercial Cap Rates Rose Far Less Than Treasury Yields",
+   "why": "",
+   "source": "Real Estate Daily News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXVOUWVSTWtBT1ZpQTc4QVV2OEdYcW9mOUppOFZvel9QOHRISEc5ejNxWmJ2ai1LWmcwQUJyb0tBS3gtZkxwSnlnQlNSWHZ3RURYOWRkZFJDQk5lVm1Sa3c3YjJ3ajBhQ3B4YUVuRlV2NG5vc0J2WnlSUGs0Y3hHallkc2tDYThKREZGQVRBOTdSTWM?oc=5",
    "image": null,
    "candidate_id": 16
   },
   {
    "category": "Commercial real estate",
-   "headline": "New York's ten largest office leases of 2026 led by AmEx, Citadel",
-   "why": "Big Manhattan office commitments support weekday corporate travel demand for New York full-service hotels.",
+   "headline": "Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank",
+   "why": "",
    "source": "Commercial Observer",
-   "link": "https://commercialobserver.com/2026/12/new-york-city-10-largest-office-leases-2026/",
+   "link": "https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/",
    "image": null,
-   "candidate_id": 22
+   "candidate_id": 17
   },
   {
    "category": "U.S. news",
-   "headline": "Stock futures rise ahead of wholesale inflation report",
-   "why": "With headline CPI at 3.73%, a hot wholesale reading could keep borrowing costs high for hotel acquisitions and refinancing.",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+   "headline": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+   "why": "",
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2tMcmFSZng5amdCX3lyR1FMYlVrdVR5dFY1bDkycEFBaGc0ai1FeGxyLXlMbkxJV1ZBQk9NNm9idFgwUVAtUEsyTzdnZmhiaVhDb2thV1VaRVVtYXdlU0c2TXI2OEU5NFM3eTc0Z3NZVlJtMlozQVluTUtyVlg5MHA4NGNBYUdyMGU0Q0VZd0JIb05XTjZpUEJnbngyMmhXcEMtdk9LdXhPZFlvX3l4ZnZJbw?oc=5",
+   "image": null,
+   "candidate_id": 28
+  },
+  {
+   "category": "U.S. news",
+   "headline": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
    "image": null,
    "candidate_id": 29
   },
   {
-   "category": "U.S. news",
-   "headline": "Trump and Xi meet at G20 as their trade truce nears expiry",
-   "why": "A lapse in the U.S.-China truce could unsettle markets and rates just as the 10-year eased 13 bp this week.",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "category": "Global news",
+   "headline": "Oil price drop: why stocks aren't rallying this time",
+   "why": "",
+   "source": "Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3ItTmk5Wm5oaVZEdmZTNVI4NHVxa2VDcC0zcVIxSUxPNzNZTnBreHhzbURUUlNoMm5OQlpOM0p5alRBM3BEYWMxWjFxRnF4ZVB2b2czanRzZmdQY0hnanBZeU5rd0ZyakRXOTdQVkR5MDI4OXJpMUpqUl9SVzhkZXpIMnNXYXZvWDltZVJRLUpWTnRVZjRsOHN3?oc=5",
    "image": null,
-   "candidate_id": 30
+   "candidate_id": 43
   },
   {
    "category": "Global news",
-   "headline": "Mexico and the U.S. fail to reach a trade agreement",
-   "why": "Trade friction can move the peso, now 19.84 per dollar, which affects costs and returns on Los Cabos and Puerto Escondido projects.",
-   "source": "Northwest Arkansas Democrat-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2ZZM04wSk5kSlJ1ZEZ5Ty1Bd1JyenI2WFh1WldNUGo5ZzBHZlJhVEVNakJEUkdINkhkVlNaUTRzVG9saHFzSnM5Y1d2TWNVNll1el9YamhpbVJpTHNZWkY5MFZ5VGpoaW0zMm5JQ25qZmdTZ3UyZU1iZjBCRy1DMWNpa3NYUkc5eGFBcA?oc=5",
+   "headline": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
    "image": null,
    "candidate_id": 44
-  },
-  {
-   "category": "Global news",
-   "headline": "Dollar holds firm ahead of several central bank meetings",
-   "why": "A strong dollar makes U.S. hotels pricier for foreign guests and buyers while stretching U.S. spending in Mexico.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWVOblZQcnh0c2RMTzczbE9GakxQNzFkMDIwQVYyS0ZjVjBXMmlHSVhVeC1EVERtRzhFQ0VlTEZnUHFrZy04a1BaaElxWDEtMlJlSVBmQV9NTVA5eU5EdHM3YVlQSXhBNDZPQXF6LWJBQnZJMjg5WkRLRnBmSVN6SVlFQTBxUHpEOWh6MVg0U3pxakhUN3dLODloWV9tYXQ3?oc=5",
-   "image": null,
-   "candidate_id": 57
   }
- ]
+ ],
+ "bulletins": {
+  "economy": [
+   {
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+   },
+   {
+    "text": "10-year Treasury yield: 4.86%, down 15 bp this week."
+   },
+   {
+    "text": "30-year mortgage rate (Freddie Mac): 7.23%, up 2 bp this week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "A look back at commercial real estate in 2026",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYV9CZTdpTVFJek80bFNQemhZRHA3VkFFQ0NrdzlBcTRNcXJIcjhoRFNmT1VVYV9vcVo2RGlGbVUwQ1RNTW41SEpzTTAzWUtOcU8wdUtjSWN5TjZXZ0l3bUtMZGQ3SzB3WUptd3JVMEpYMGpWVThWZHpVSFV0clpXdXJ4VQ?oc=5",
+    "source": "Business Record"
+   },
+   {
+    "text": "Miami-Dade hemp farm slated for auction over $7M foreclosure judgment",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcmFMNnR5bmtxVWFkUVEzMHVCTW9QUlBmZDVhQUV0eklHWFdKQjMzMlJNaTJON1A1RHlYc0xqengteDRhTk1CdHJ6N0JBY0FoSUVEZDFfVzhYaXZuME9xZ18xX3BiZ0NWWmg1TjgySmU5S2MtRVB0WlFpTHhMTGo3ZUZrVk1PNzZJdzE2X1l4WE5PanJlN1ZVcFcxbVRaUU5U?oc=5",
+    "source": "The Business Journals"
+   },
+   {
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Highest experiences scores: New York 95, Jupiter 77, San Antonio 63."
+   },
+   {
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "1 Hotel Austin review: Inside Austin's newest luxury hotel",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Zb2p4MmQ0ZnpWcmMxb1B3UnV2VmNVQlVMSTh6TXZkTEsyMks3U3R6R3c5NUJTUHRGUDNyaDBQTkpsQmxVNmhNa2hlSFd5VkVaUEJsTGY1TzZZTXk1ZU9Ndk14NA?oc=5",
+    "source": "The Points Guy"
+   },
+   {
+    "text": "Mexico Hotel Renovations and Rebrandings to Know for 2027",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT083NzBhZ1JhUFdsUDRZSWtXN2NGbVJ2X2JSbHphamFoM2RjM25XRjFsZFhXajc5QTBtUzI2bEtEU3ZEMGU2QkVIRUJFTlFpQlNQT21fQjRmcjZKV01aQkVCOTdsY2hoT25kZ0VXWEEzVXFvUWFjT05NY0M4UXBUbl9DVkFCcVNHR2szbzVn?oc=5",
+    "source": "TravelAge West"
+   }
+  ],
+  "world": [
+   {
+    "text": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Marco Rubio 2028 presidential buzz ignites ‘internal war’ among aides over next secretary of state",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGVRbFViMndTclZMazZ3U0NXRmlEY0h5Nnh4ZzRLbzZiR29sM0l6NTRpcmhKVy1kbzZzenhOUm5xc3FjanhLTzRXX0RsdWtmdkYzUktMUVdhTGZVRmhhNUxoZmlqdGdZWEdEdlRPdFlsaU5rbEk5UW9qdWhfUXlkSnZmSUVNWEZ5MnAzU1c4MThlSTJJVFFhTTc3c1RfclRkV1J4NGdJeThxYi1Dcl9hTXNJY0tWd1djTmJLUDFnelpKV3JJNll3amNUY2dreDU5?oc=5",
+    "source": "New York Post"
+   },
+   {
+    "text": "Oil price drop: why stocks aren't rallying this time",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3ItTmk5Wm5oaVZEdmZTNVI4NHVxa2VDcC0zcVIxSUxPNzNZTnBreHhzbURUUlNoMm5OQlpOM0p5alRBM3BEYWMxWjFxRnF4ZVB2b2czanRzZmdQY0hnanBZeU5rd0ZyakRXOTdQVkR5MDI4OXJpMUpqUl9SVzhkZXpIMnNXYXZvWDltZVJRLUpWTnRVZjRsOHN3?oc=5",
+    "source": "Opening Bell Daily"
+   }
+  ]
+ }
 }
