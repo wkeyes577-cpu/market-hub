@@ -1,148 +1,152 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-16T12:14:52+00:00",
- "generator": "claude",
- "bulletins": {
-  "world": [
-   {
-    "text": "Dollar at fresh highs on Fed rate hike bets.",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-    "source": "Reuters"
-   },
-   {
-    "text": "Global stocks are on the brink of losing their 2026 gains as the AI trade unravels.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0hnMXZNTmdoR3ZLaHpiM3ZtSVhQdl9odDRsYUF4RkFZMDZuTXhVWlNSZlh2SERoTWRBa3hPSkdCWXl2Snc3eTF6b1pST0thSXhCVkpmWU1ybnVKekdWTzZYcTloR2N6UTdIblVQSEtYU3d0b1pvT3pmQlNBTzBRdWZ0NUpHczMxNzhqNTNzNWNpT3FHZGVwMm13NVRITWdfWWtuOFc3ZHVacnRmUWltekxLYjBOdw?oc=5",
-    "source": "Bloomberg.com"
-   },
-   {
-    "text": "Zelenskiy says he would step down if it meant Russia would end the war.",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-    "source": "Reuters"
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending Dec 5: RevPAR $95.32, up 3.8% year over year; occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "A Miami Beach hotel and Starbucks redevelopment is delayed over concerns.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXh0VnZoRk1NS212STR0TVNtRWR5bXlBQ1JFbXcyZWI0bHZIc2hYdS12TExDellzUWJyX010dDVzeE1pbGc2NUFqeWRhTWgtSFhaWDNrdTFraTNWU1FWeVlPNF9mb215enNOMVhXbkxDcF9YWnFiWXlsNDdpT2NIYW0zcUNLZ1Q3QUVldndsZl9xcklvMmh0OFpRblBvX00?oc=5",
-    "source": "Bisnow"
-   },
-   {
-    "text": "Luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% by projects year over year."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Banks tightening CRE lending standards rose to 8.8 net percent, up 20.1 points from last quarter."
-   },
-   {
-    "text": "Commercial cap rates rose far less than Treasury yields.",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXVOUWVSTWtBT1ZpQTc4QVV2OEdYcW9mOUppOFZvel9QOHRISEc5ejNxWmJ2ai1LWmcwQUJyb0tBS3gtZkxwSnlnQlNSWHZ3RURYOWRkZFJDQk5lVm1Sa3c3YjJ3ajBhQ3B4YUVuRlV2NG5vc0J2WnlSUGs0Y3hHallkc2tDYThKREZGQVRBOTdSTWM?oc=5",
-    "source": "Real Estate Daily News"
-   },
-   {
-    "text": "Bank CRE loan delinquency rate: 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "economy": [
-   {
-    "text": "10-year Treasury yield: 4.86%, down 15 bp this week; SOFR 4.14%, up 23 bp."
-   },
-   {
-    "text": "Fed funds target 4.00% to 4.25%; next meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "CPI headline 3.73%; unemployment 4.0%; consumer sentiment 48."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: Raleigh-Cary, NC; Fayetteville-Springdale-Rogers, AR; Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 95, Jupiter 77, San Antonio 63."
-   },
-   {
-    "text": "Coming up: San Antonio Stock Show & Rodeo, Spurs home season, New York Fashion Week."
-   }
-  ]
- },
+ "date": "2026-12-17",
+ "generated": "2026-12-17T12:06:35+00:00",
+ "generator": "ranked headlines (AI brief pending)",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Concerns delay a Miami Beach hotel and Starbucks redevelopment",
-   "why": "A stalled hotel project in Miami Beach slows new supply in a core market and signals approval risk for redevelopment plays.",
-   "source": "Bisnow",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXh0VnZoRk1NS212STR0TVNtRWR5bXlBQ1JFbXcyZWI0bHZIc2hYdS12TExDellzUWJyX010dDVzeE1pbGc2NUFqeWRhTWgtSFhaWDNrdTFraTNWU1FWeVlPNF9mb215enNOMVhXbkxDcF9YWnFiWXlsNDdpT2NIYW0zcUNLZ1Q3QUVldndsZl9xcklvMmh0OFpRblBvX00?oc=5",
+   "headline": "Beyond IHG’s French Expansion: How Covivio Is Becoming a Hotel Operator in Its Own Right",
+   "why": "",
+   "source": "Hospitality Net",
+   "link": "https://www.hospitalitynet.org/opinion/4136121/beyond-ihgs-french-expansion-how-covivio-is-becoming-a-hotel-operator-in-its-own-right",
    "image": null,
-   "candidate_id": 7
+   "candidate_id": 1
   },
   {
    "category": "Hospitality real estate",
-   "headline": "New York's Carlyle to open a Dubai hotel in 2029",
-   "why": "A flagship New York luxury name exporting its brand shows how much value top-tier hotel brands now carry abroad.",
-   "source": "circuit.news",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlxYTY1OW85dHpnUzdKVUxncUpmaHd3U0xyMjZZRGxiT2JpdXBpaXlaZDFNMlFPVjdfZEVYVGxsa1BoOWxNM0dOaGJaVFBHbFNOakdrUVR5ckVEcDFEalY3X0dXQ2JKbTFrNFZmZ1FvSHQwRnlTcjIxcnh1NFpFUFZEMVJDNDJPeWJlQTFMLTRDZXhsOGtsMTRPUQ?oc=5",
+   "headline": "Four Seasons Hotel Washington, DC Awarded AAA Five Diamond Designation for 2026",
+   "why": "",
+   "source": "Four Seasons Press Room",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jRWY3UFlXV3FaeVczaXNNeEZKR0E4UExJU1ZlYjJnY19yanNVOEJBOVpZMlR3MUF2bmRMajktRjZQd0xXVUJ5clNPeTM4d2JCcC11Sm56Uk84clNValJLZXRWelZBU1JlNkpGeHNEYTZyYlU4VHdlTm13MWtQUQ?oc=5",
    "image": null,
    "candidate_id": 2
   },
   {
    "category": "Commercial real estate",
-   "headline": "The ten largest CMBS financings of 2026",
-   "why": "Strong CMBS issuance this year, led by a $3.05 billion single-asset deal, shows debt is available for large trophy assets.",
-   "source": "Commercial Observer",
-   "link": "https://commercialobserver.com/2026/12/10-largest-cmbs-financings-2026/",
+   "headline": "Tribal housing authority buys Eastside senior living complex for $112.5 million",
+   "why": "",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSmZhcl94bHdKV0hrcUlFSllYN1l2ZmFpY1RVbVRlQ2ZSTFdMMkdvQUhkdjVQUGxUeHFoVkpwcFJaNk45QWpwaGZVOVNUX2RfTXdpTFo2UEE0ZEprQmtsQXg1ck1ZeUFlZnlmclJLQTViSERvLXh5MGJuU2JNaURjV21sY0daMVJacVpQVTNIMU1rX2RtYzB3U1VFWm0wazZpQnl2OU0wZWw2Zw?oc=5",
    "image": null,
-   "candidate_id": 23
+   "candidate_id": 16
   },
   {
    "category": "Commercial real estate",
-   "headline": "Flagstar Bank moves a Bronx co-op complex to foreclosure sale",
-   "why": "A possible sale above $50 million after weak rent growth is a reminder that lenders are clearing distressed New York assets.",
+   "headline": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
+   "why": "",
    "source": "Commercial Observer",
-   "link": "https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/",
+   "link": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/",
    "image": null,
    "candidate_id": 17
   },
   {
    "category": "U.S. news",
-   "headline": "Dow and Nasdaq erase their 2026 gains",
-   "why": "With the S&P 500 down 5.01% this week, a weaker wealth effect could soften spending by upscale and luxury travelers.",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
+   "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
    "image": null,
-   "candidate_id": 37
+   "candidate_id": 28
   },
   {
    "category": "U.S. news",
-   "headline": "China says Trump vowed to cooperate on chips at Xi dinner",
-   "why": "Easier U.S.-China tech relations could calm markets that have been pulled down by the AI trade.",
+   "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+   "why": "",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDMnVrSzRUdEZEMlpVSDJRRno1WHc2aWsxbDVkbjI0QWN5cWxGc0tsRHhLTS0tR05rZS1LUzVwdDR0Vi1SdG45Y0syRWxHVWt5dWJPOFBSVXJ2NXB0UkpVNVdqTGk0OGFHd0hqR1F1bVVhMlNRaHBCdi1yQUhYd9IBgwFBVV95cUxOTG11dTJ2c3NQNVZjXzg3TUJyamJydXBaTHVOcnFsZi1MYVFmQkQ1QVdfUjRVdUdERjZnT01uN0twUE1td1hNQUxSMHQ3ZngwdkxJSnYwQ0I3WWx4UjduTXVFMHVIcDJ2ZHZUUTdkSFFReGFfc2paOTFGdGd2dHFmVEtaWQ?oc=5",
+   "image": null,
+   "candidate_id": 29
+  },
+  {
+   "category": "Global news",
+   "headline": "Surprise as interest rates left unchanged by Bank of England",
+   "why": "",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+   "candidate_id": 43
+  },
+  {
+   "category": "Global news",
+   "headline": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
+   "why": "",
    "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
    "image": null,
-   "candidate_id": 30
-  },
-  {
-   "category": "Global news",
-   "headline": "Mexico's tourism had a weak 2026 despite the World Cup",
-   "why": "Soft Mexico tourism bears directly on demand assumptions for the Los Cabos and Puerto Escondido projects.",
-   "source": "Mexico Business News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHk4YWpYZlpiQzg3QkhmMXJmMUpKek84QWhnTHFoMjdVRTBvaHYxVTd6Qkl4ODlHWFdBWlc2SW42SXU5VVVpMVB2MjVPcnJuOTBscHNvV3ZrS0ZpdkxWNnQyZzNoSHg2aF83Q29NU0JRQVlHZ3RSY1BvaXozcXFJNmI1elpsRlZlX2NtSFhKUUc4akNFVlRlQThwQTJWQVVxa2N1UQ?oc=5",
-   "image": null,
-   "candidate_id": 49
-  },
-  {
-   "category": "Global news",
-   "headline": "Dollar hits fresh highs on bets the Fed will hike rates",
-   "why": "A rate hike would raise borrowing costs on top of SOFR at 4.14%, and a strong dollar makes U.S. hotels pricier for foreign guests.",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-   "image": null,
-   "candidate_id": 54
+   "candidate_id": 44
   }
- ]
+ ],
+ "bulletins": {
+  "economy": [
+   {
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+   },
+   {
+    "text": "10-year Treasury yield: 4.84%, down 17 bp this week."
+   },
+   {
+    "text": "30-year mortgage rate (Freddie Mac): 7.23%, up 2 bp this week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "What a Home’s Listing History Is Really Telling You",
+    "link": "https://commercialobserver.com/2026/12/what-a-homes-listing-history-is-really-telling-you/",
+    "source": "Commercial Observer"
+   },
+   {
+    "text": "Cayre, Adjmi scoop up FiDi retail condo for less than half its debt",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVZ2MndWQ0l5UmJuaFBCOVNTV0dqVUtZaW5ZYXNhRFJ6aWg0c0ZHTWJmUmtyOGp6dUgtNW41MjdGcjYwcGVMeWRNeE5fQ21EdkhjcHBXM2xtNVREMmpCdmEtQWdIOVpKdVNlbzFyMDkycVYwUE5IUkFkV3p3cmhEZWRsYkJ3bHRGeDFLZFZlVlo0N0xlS2JIQnhuT3ZKWUlhNWYzbXlpS09IVTU0aUZOUXYzbkdXVlM5?oc=5",
+    "source": "The Real Deal"
+   },
+   {
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Highest experiences scores: New York 88, Jupiter 78, San Antonio 68."
+   },
+   {
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Beyond IHG’s French Expansion: How Covivio Is Becoming a Hotel Operator in Its Own Right",
+    "link": "https://www.hospitalitynet.org/opinion/4136121/beyond-ihgs-french-expansion-how-covivio-is-becoming-a-hotel-operator-in-its-own-right",
+    "source": "Hospitality Net"
+   },
+   {
+    "text": "New York's Famous Carlyle Hotel Is Coming To Dubai In 2029",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2c0b3I4eENEUnM0a09wWUpJTnZxbmFtOXRWVzlwWEhWdURXN2ZUcVNZQXpCb0dBWEJJcThubnNVNExDbVdMVWtpcG01anl4LVBHRzZBMXMtRGhjNWY5NUdaNERkOF90LWhnWmh3WmRqTDNDVl9DS0xtcUJqRHdEa3hzdWl2WUl3RjRRUjh2VEZJZXRkTzhxcllCYw?oc=5",
+    "source": "Outlook Traveller"
+   }
+  ],
+  "world": [
+   {
+    "text": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Surprise as interest rates left unchanged by Bank of England",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   }
+  ]
+ }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:13:43+00:00",
+ "updated": "2026-12-17T12:06:35+00:00",
  "sections": [
   {
    "section": "news",
@@ -16,8 +16,8 @@
     },
     {
      "source": "Hotel Management",
-     "ok": false,
-     "detail": "403 Client Error: Forbidden for url: https://www.hotelmanagement.net/rss.xml"
+     "ok": true,
+     "detail": "5 items"
     },
     {
      "source": "Lodging Magazine",
@@ -32,7 +32,7 @@
     {
      "source": "Google News: Austin, TX",
      "ok": true,
-     "detail": "60 items"
+     "detail": "58 items"
     },
     {
      "source": "Deal news: Austin, TX",
@@ -47,22 +47,22 @@
     {
      "source": "Deal news: San Antonio, TX",
      "ok": true,
-     "detail": "14 items"
+     "detail": "13 items"
     },
     {
      "source": "Google News: New York, NY",
      "ok": true,
-     "detail": "51 items"
+     "detail": "54 items"
     },
     {
      "source": "Deal news: New York, NY",
      "ok": true,
-     "detail": "16 items"
+     "detail": "19 items"
     },
     {
      "source": "Google News: Washington, DC",
      "ok": true,
-     "detail": "43 items"
+     "detail": "45 items"
     },
     {
      "source": "Deal news: Washington, DC",
@@ -77,12 +77,12 @@
     {
      "source": "Deal news: Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "15 items"
+     "detail": "13 items"
     },
     {
      "source": "Google News: Jupiter, FL",
      "ok": true,
-     "detail": "17 items"
+     "detail": "21 items"
     },
     {
      "source": "Deal news: Jupiter, FL",
@@ -92,7 +92,7 @@
     {
      "source": "Google News: Taos, NM",
      "ok": true,
-     "detail": "12 items"
+     "detail": "13 items"
     },
     {
      "source": "Deal news: Taos, NM",
@@ -102,27 +102,27 @@
     {
      "source": "Google News: Huntsville, AL",
      "ok": true,
-     "detail": "4 items"
+     "detail": "5 items"
     },
     {
      "source": "Deal news: Huntsville, AL",
      "ok": true,
-     "detail": "0 items"
+     "detail": "1 items"
     },
     {
      "source": "Google News: Los Cabos, Mexico",
      "ok": true,
-     "detail": "33 items"
+     "detail": "36 items"
     },
     {
      "source": "Deal news: Los Cabos, Mexico",
      "ok": true,
-     "detail": "2 items"
+     "detail": "1 items"
     },
     {
      "source": "Google News: Puerto Escondido, Mexico",
      "ok": true,
-     "detail": "7 items"
+     "detail": "3 items"
     },
     {
      "source": "Deal news: Puerto Escondido, Mexico",
@@ -132,17 +132,17 @@
     {
      "source": "Google News: Scottsdale, AZ",
      "ok": true,
-     "detail": "31 items"
+     "detail": "35 items"
     },
     {
      "source": "Deal news: Scottsdale, AZ",
      "ok": true,
-     "detail": "2 items"
+     "detail": "6 items"
     },
     {
      "source": "Google News: Nashville, TN",
      "ok": true,
-     "detail": "53 items"
+     "detail": "54 items"
     },
     {
      "source": "Deal news: Nashville, TN",
@@ -152,7 +152,7 @@
     {
      "source": "Google News: Charleston, SC",
      "ok": true,
-     "detail": "56 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: Charleston, SC",
@@ -162,12 +162,12 @@
     {
      "source": "Google News: Aspen, CO",
      "ok": true,
-     "detail": "55 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: Aspen, CO",
      "ok": true,
-     "detail": "3 items"
+     "detail": "4 items"
     },
     {
      "source": "Google News: Marriott International",
@@ -177,7 +177,7 @@
     {
      "source": "Google News: Hilton Worldwide",
      "ok": true,
-     "detail": "52 items"
+     "detail": "48 items"
     },
     {
      "source": "Google News: Hyatt Hotels",
@@ -192,27 +192,27 @@
     {
      "source": "Google News: Wyndham Hotels & Resorts",
      "ok": true,
-     "detail": "37 items"
+     "detail": "42 items"
     },
     {
      "source": "Google News: Choice Hotels",
      "ok": true,
-     "detail": "58 items"
+     "detail": "60 items"
     },
     {
      "source": "Google News: Accor",
      "ok": true,
-     "detail": "54 items"
+     "detail": "47 items"
     },
     {
      "source": "Google News: Four Seasons",
      "ok": true,
-     "detail": "59 items"
+     "detail": "60 items"
     },
     {
      "source": "Google News: Rosewood",
      "ok": true,
-     "detail": "52 items"
+     "detail": "55 items"
     },
     {
      "source": "Google News: Auberge Resorts",
@@ -222,17 +222,17 @@
     {
      "source": "Google News: Montage",
      "ok": true,
-     "detail": "4 items"
+     "detail": "9 items"
     },
     {
      "source": "Google News: Aman",
      "ok": true,
-     "detail": "37 items"
+     "detail": "46 items"
     },
     {
      "source": "Google News: 1 Hotels",
      "ok": true,
-     "detail": "30 items"
+     "detail": "22 items"
     }
    ]
   },
@@ -242,7 +242,7 @@
     {
      "source": "Google News: U.S.",
      "ok": true,
-     "detail": "58 items"
+     "detail": "60 items"
     },
     {
      "source": "NPR News",
@@ -267,7 +267,7 @@
     {
      "source": "BBC World",
      "ok": true,
-     "detail": "31 items"
+     "detail": "28 items"
     },
     {
      "source": "Google News: global markets",
@@ -277,7 +277,7 @@
     {
      "source": "BBC Business",
      "ok": true,
-     "detail": "39 items"
+     "detail": "37 items"
     },
     {
      "source": "Google News: Mexico",
@@ -390,11 +390,6 @@
      "detail": ""
     },
     {
-     "source": "check frankfurter",
-     "ok": false,
-     "detail": "HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=15)"
-    },
-    {
      "source": "FRED DEXMXUS",
      "ok": true,
      "detail": ""
@@ -447,7 +442,7 @@
     {
      "source": "Google News: commercial real estate",
      "ok": true,
-     "detail": "48 items"
+     "detail": "47 items"
     },
     {
      "source": "Commercial Observer",
@@ -457,17 +452,17 @@
     {
      "source": "Google News: CRE deals",
      "ok": true,
-     "detail": "56 items"
+     "detail": "59 items"
     },
     {
      "source": "Google News: CRE lending",
      "ok": true,
-     "detail": "11 items"
+     "detail": "14 items"
     },
     {
      "source": "Google News: CRE sectors",
      "ok": true,
-     "detail": "53 items"
+     "detail": "60 items"
     }
    ]
   },
@@ -487,7 +482,7 @@
     {
      "source": "TSA checkpoint numbers",
      "ok": true,
-     "detail": "2026-12-14"
+     "detail": "2026-12-15"
     }
    ]
   },
@@ -572,27 +567,27 @@
     {
      "source": "SeatGeek Austin, TX",
      "ok": true,
-     "detail": "662"
+     "detail": "661"
     },
     {
      "source": "SeatGeek San Antonio, TX",
      "ok": true,
-     "detail": "411"
+     "detail": "412"
     },
     {
      "source": "SeatGeek New York, NY",
      "ok": true,
-     "detail": "6701"
+     "detail": "6635"
     },
     {
      "source": "SeatGeek Washington, DC",
      "ok": true,
-     "detail": "1492"
+     "detail": "1490"
     },
     {
      "source": "SeatGeek Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "434"
+     "detail": "432"
     },
     {
      "source": "SeatGeek Jupiter, FL",
@@ -622,22 +617,22 @@
     {
      "source": "SeatGeek Scottsdale, AZ",
      "ok": true,
-     "detail": "1482"
+     "detail": "1474"
     },
     {
      "source": "SeatGeek Nashville, TN",
      "ok": true,
-     "detail": "807"
+     "detail": "814"
     },
     {
      "source": "SeatGeek Charleston, SC",
      "ok": true,
-     "detail": "273"
+     "detail": "270"
     },
     {
      "source": "SeatGeek Aspen, CO",
      "ok": true,
-     "detail": "79"
+     "detail": "80"
     },
     {
      "source": "National Hurricane Center",
