@@ -44,24 +44,24 @@
    "bls_label": "Austin-Round Rock-San Marcos MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 1432.6,
-     "yoy_pct": 1.8,
+     "period": "2026-11-01",
+     "value_k": 1442.7,
+     "yoy_pct": 2.0,
      "series": "SMU48124200000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 152.7,
+     "period": "2026-11-01",
+     "value_k": 152.9,
      "yoy_pct": 1.6,
      "series": "SMU48124207000000001"
     }
    },
    "live_events": {
-    "total_90d": 664,
+    "total_90d": 660,
     "split_90d": {
-     "concert": 276,
-     "sports": 77,
-     "theater": 311
+     "concert": 270,
+     "sports": 78,
+     "theater": 312
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -109,18 +109,18 @@
       "url": "https://seatgeek.com/texas-longhorns-mens-basketball-tickets/ncaa-basketball/2027-01-16-11-am/18404490"
      },
      {
-      "title": "Auburn Tigers at Texas Longhorns Mens Basketball",
-      "date": "2027-01-12",
-      "venue": "Moody Center ATX",
-      "type": "ncaa_basketball",
-      "url": "https://seatgeek.com/texas-longhorns-mens-basketball-tickets/ncaa-basketball/2027-01-12-8-pm/18404487"
-     },
-     {
       "title": "Kill Tony Live - Austin",
       "date": "2026-12-31",
       "venue": "Moody Center ATX",
       "type": "entertainment",
       "url": "https://seatgeek.com/kill-tony-live-tickets/entertainment/2026-12-31-7-pm/18507876"
+     },
+     {
+      "title": "Auburn Tigers at Texas Longhorns Mens Basketball",
+      "date": "2027-01-12",
+      "venue": "Moody Center ATX",
+      "type": "ncaa_basketball",
+      "url": "https://seatgeek.com/texas-longhorns-mens-basketball-tickets/ncaa-basketball/2027-01-12-8-pm/18404487"
      }
     ],
     "history": [
@@ -143,11 +143,78 @@
      [
       "2026-12-18",
       664
+     ],
+     [
+      "2026-12-19",
+      660
      ]
     ]
    },
    "performance": [],
    "news": [
+    {
+     "title": "Sítio El Tropicano: San Antonio's 1962 hotel is reborn",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTFHZi1iV0pBektUX2lCMWFrTUxtU2ZMRVk0bXVsdlBUcl9lQjg4TEFsRXZmTEFfWTYxTmF5MU5TWWgwMmdTOW1SVnZnTXBYZHQtSGhkWGlCTnVyQ3duOEdnUUwzOE83MUFteTVXS1hrbkpuZmllVlBhQTJFUVdlOEdrSHp5OXIxdi0xWQ?oc=5",
+     "source": "La Revue des Hôtels",
+     "published": "2026-12-18T17:43:13+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "san_antonio"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "The Driskill Hotel in Austin: Dining, History & What's New",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLU1OTlZUMHktUENaX01jbTV1eXNhRVNRaGh1dno2QjBSTVlfUjZsYjFsVVZLdkk4OU04akludTJOVUlQSTQ3Q0kwbHNCVXgtQ0wzOGMtNU9yT3BzeHM2aEJ4ZnNkaVBORHhsS0JpY3pyWUE2a2F0bmFNWjE0UGZ6TmY2Nlhic19xVHVEM2htNzY0bWN1OFFNekxNNlpJTmZ4QWlrN01zUQ?oc=5",
+     "source": "D Magazine",
+     "published": "2026-12-18T17:12:36+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "austin"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Boise State fans landing in Austin for CFP looking forward to food, hospitality",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzUtLVNVZndXcVp3bVl2RnluRWllWXp2OENGSVVhUVNDR0lqc25Bb0ZMQ3BEbm43RnZxWkxYUHZhdHdINUJad0tTTzdDekI5RlhEU3dSaUpZc254MEdIeWFyZ0ZkcWhsU2lCUjFRTnhPWmc0Mk1tbF9uMjZEdzBDSXllTFBXLWE1LWhHU0I2Z1NEc194ZGFPWGdPYVJXNzhvMXpzemhTU1BtQmItcUl6ZQ?oc=5",
+     "source": "KEYE",
+     "published": "2026-12-18T16:41:45+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "austin"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "News | Hotels spark holiday spirit with intricate light displays, activities",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTlRNk9rWWI0ZFdXMUthZS1hTkJzbUd0eG1GdWdEVFVudzhFMVNiX1p4NkZtb0VPS0hpSklqTy15MjFWc1dhQ0swdklCR01rdGo2MnFTdGVlUHB3Zm8zbjVXQjdOZ2xlMkI4NDJsa0RsWTVCWWhOTEdXRTBvRHdqTmxwQ1d1dW8zUy0yQ3RHaFUweDUxQXVyaHRRUDNzQkxzMXVocS1WZVdCc2o3Sm9B?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-18T14:41:27+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
+     "title": "Ryman Hospitality Properties, Inc. Provides 2026 Business Update...",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW9CeDdZNFZZWEJROG1SNHl3Nlc0Q2k0dDB0eHdnRy0xelpFUlk1N2RBbW1wblNwaHEtb1RONGhheWRiNTZBRlpmejVDX0VwMFI1R0I1bks0TkpfaDlHZ1hoLW5WMzZib2dSQjhkYlhCSUVxcE9EbkdqVXUzUW5acUZGYTdsWDJRUkt2clViWFdBblYyaDVXZHZaSnBoc21faVQtWFM3VEJoVzRyRmhzekZPMEhmU0lrOWJzR1o1aEJIc2M?oc=5",
+     "source": "Quantisnow",
+     "published": "2026-12-18T11:54:40+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "Manchester's White Hotel pushes back closure, will remain open until end of February 2027",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDdJTElzUkdsOGpTWUczOE5GSUlHTVBZUDdRNGFMektmMWMtQlh2a0VmVW8zVHpHQ01rV194X3Exc1ZoVDNaUGFaMkJJR3d5WmV4UTZPSTd5a2R3eklWZ2dBXzB6WlRKRk9yQThKcUpZSHI4dGdRaWswMm12b0pqb1BKaGVRRlV6cmw1cC1oV09xTFk4OUpDczNCdVRlTjFKcEM5V1NsbWd1c3JUTGtWUUo2a2dCc2c?oc=5",
@@ -160,89 +227,25 @@
      "brands": []
     },
     {
-     "title": "St. Louis Recorder ramps up spending on travel: filet mignon, beach hotel, $300 meals",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVFfWGU1b3RIZnJMRDk2YldRa01oYmtmR3BMRGMxR1lENWlYVEZyRjBXbTRTb0NQM2J2TGtvNTZPVXFvc3loa0FjZ0pGa2pRajVCNHNwMjFuc29iUHFqVm1VbUo0dWZwTWZJbGVGMnV4S1NkMWFQRG9RQTRPam1wQW5DUFh0eF9hME00bjR5TmpRTzk0ZE5PZHItNk5zakJRT2IwN2hsMnQ?oc=5",
-     "source": "STLtoday.com",
-     "published": "2026-12-18T00:15:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "A Cocktail Bar That Opens At Breakfast: Hotel ZaZa Austin Debuts RR",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHM0OVA4Y1pUYUNWeWw5LUxrdk8xQk16cHF5X2s1NW1NUzA4Y2huQTMyTjlfV0RwRmFyUjhoZHdFUUxrMU1QWEJQcDBka1dLN2hOZTVPWHFaRUV2SF9zWFI5RElTWEJuMm9mcEZMNHBFWm4zSWZXUk5iZEJlc2xhYmxuUktrYTdZSVRXYjZkcUQzT25sVE5LaUxkeHR5QUxa0gGmAUFVX3lxTE1oS081VlRKcXZ3YTZWeVp0ZUwtbHhzYVlDZVVVSjBoOHZMaVlDVkVKcGxZam05NjN5ZWJLd2Z4SWxtdTkzbERGOEN6WjdxaGVYdlJTZHN3T0pXWGNmdEU3bzdRQVp0bkZZc3dZaDVTY3FZT1RzNlZYQjEtaDVySzV1U1NhSFlMVF9Bdm4zSUo2dWRIcTZhLUdocjkwMHZrMXJydW9jUVE?oc=5",
-     "source": "KXAN Austin",
-     "published": "2026-12-17T17:47:44+00:00",
+     "title": "Austin Restaurants Open On Christmas Day 2026: 45+ Brunch, Dinner & 24/7 Spots",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ISXgxUWRpQXZLV0ZBbm1kbS1MYUVITm5ndGRfVE0yTEs5TXVJckFmWThtTXdfblpoZ1BiLXZ0WE1wNkZYaEgtQTZ4UkxwclhOb004a24xdG11LTdwME1KZFhFWlBfblQ3YTJDMlJ3?oc=5",
+     "source": "The Austinot",
+     "published": "2026-12-18T08:00:37+00:00",
      "summary": "",
      "image": null,
      "markets": [
       "austin"
      ],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": []
-    },
-    {
-     "title": "The White Hotel : The end of the party",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVFmRHBJdXRNeUpxa2xzZmFhRUFrdXdPdUVWWERkV1lRUGdKdWRuVVRxZHZtZGJkQ0FuSklLQWZKZ1VkQktBYnY5MXBGLUpTakkydERCNnJCa3lyX3N0dkNfSGNFblI3ck4xcUpYQno1VWNVRHpZWExscTZ6NDhyRE1DRGUzOTg?oc=5",
-     "source": "Crack Magazine",
-     "published": "2026-12-17T15:44:20+00:00",
-     "summary": "The White Hotel : The end of the party Crack Magazine",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Austin’s Most Anticipated 2027 Winter Restaurant Openings",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORW5PTTBya3ZkZVZJZWNuYUg5SFZMVTZHd3NsVVZVRmQ1T0dGMXBGVzMtTXA4bnpHUlY3VUdNT1RYcDlEcTNTdzQ2aVdidXN3MS1TZDlMc1p2eUkycXdWZGpBc1NGTWRCWHlRSlZxcnJwUkNYaXg4Mk5LNGZmaWxrdU1WVEhxYmdFZnhQVDJDend0N1pSLXhpbXhUQVM?oc=5",
-     "source": "Eater Austin",
-     "published": "2026-12-17T15:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "austin"
-     ],
-     "topics": [
-      "Experiences",
-      "Openings and development"
-     ],
-     "brands": []
-    },
-    {
-     "title": "A Houston Guide: Hotel ZaZa Museum District is a Stylish Houston Escape Where Art, Luxury and Location Meet",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yN0dWQ0lMWEU5QjRqTV96anBBdDB1alIyckFCRUM1R0RIR1gwUG5YazVvdmZtYkdYSEFvNmNJdFpLeElra1dYNDlsekZiNk9RampabjRnQzZhUGt0b1A1cUtnYklVVlRTbDdJRmw1dV9KWmNLc1JMMGNrb0JLUQ?oc=5",
-     "source": "Texas Lifestyle Magazine",
-     "published": "2026-12-17T14:55:41+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
      "topics": [
       "Experiences"
      ],
      "brands": []
     },
     {
-     "title": "IHG to Open First Kimpton Hotel in Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdnVpaHo1TExERHRuRnFDVXNrN0Q4UEgzZjI4TzZveVFOeGdSeTdvY0ZfT2I1dkxEektlb2RRLW1zRWN4eXlGVHRBQ2lqX094aDNESFdXdVZBREZra0w3YjFqczU3RXdPWE5fVkVwVkF6V01OeUstQQ?oc=5",
-     "source": "https://safariindia.com/",
-     "published": "2026-12-17T08:32:53+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": [
-      "ihg"
-     ]
-    },
-    {
-     "title": "Denton City Council approves design of $21M downtown boutique hotel",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0VYYi1sblBSMDR1LVRQTWxmeWpOOFV1Q0pRVzRXZHV4enhaRklpUkdkZHNlVUw0TzBCN254aVlsa3JZSW9ISEtPWFhxVHI2T242TTlWUVNGc0JETDNZTnVyejFxUUtzQTJGLWxpQW9ZYWs5RWU3UDF0OEJ2UkZIM2tOVGNNNlRCQkxWOFBIUTZ2SDFJLVZDeGxuTTVvQUd2QTBUanJEV1RhYkVpWnd6SFRkaWE?oc=5",
-     "source": "Community Impact Newspaper",
-     "published": "2026-12-17T05:57:58+00:00",
+     "title": "St. Louis Recorder ramps up spending on travel: filet mignon, beach hotel, $300 meals",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVFfWGU1b3RIZnJMRDk2YldRa01oYmtmR3BMRGMxR1lENWlYVEZyRjBXbTRTb0NQM2J2TGtvNTZPVXFvc3loa0FjZ0pGa2pRajVCNHNwMjFuc29iUHFqVm1VbUo0dWZwTWZJbGVGMnV4S1NkMWFQRG9RQTRPam1wQW5DUFh0eF9hME00bjR5TmpRTzk0ZE5PZHItNk5zakJRT2IwN2hsMnQ?oc=5",
+     "source": "STLtoday.com",
+     "published": "2026-12-18T00:15:00+00:00",
      "summary": "",
      "image": null,
      "markets": [],
@@ -266,7 +269,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 74,
-      "raw": 6.499787040655854
+      "raw": 6.493753839851687
      },
      {
       "part": "luxury",
@@ -332,24 +335,24 @@
    "bls_label": "San Antonio-New Braunfels MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 1199.8,
+     "period": "2026-11-01",
+     "value_k": 1204.8,
      "yoy_pct": 1.1,
      "series": "SMU48417000000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 146.4,
-     "yoy_pct": -0.2,
+     "period": "2026-11-01",
+     "value_k": 147.9,
+     "yoy_pct": 1.6,
      "series": "SMU48417007000000001"
     }
    },
    "live_events": {
-    "total_90d": 429,
+    "total_90d": 420,
     "split_90d": {
-     "concert": 115,
+     "concert": 109,
      "sports": 104,
-     "theater": 210
+     "theater": 207
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -376,14 +379,7 @@
       "url": "https://seatgeek.com/alamo-bowl-tickets/ncaa-football/2026-12-29-8-pm/18283710"
      },
      {
-      "title": "Chicago Bulls at San Antonio Spurs",
-      "date": "2026-12-18",
-      "venue": "Frost Bank Center",
-      "type": "nba",
-      "url": "https://seatgeek.com/san-antonio-spurs-tickets/12-18-2026-san-antonio-texas-frost-bank-center/nba/18494574"
-     },
-     {
-      "title": "NCAA Womens Volleyball Championship - Finals",
+      "title": "NCAA Womens Volleyball Championship - Finals (Louisville vs Pittsburgh)",
       "date": "2026-12-20",
       "venue": "Alamodome",
       "type": "womens_college_volleyball",
@@ -409,6 +405,13 @@
       "venue": "Frost Bank Center",
       "type": "nba",
       "url": "https://seatgeek.com/san-antonio-spurs-tickets/1-6-2027-san-antonio-texas-frost-bank-center/nba/18494581"
+     },
+     {
+      "title": "Trippie Redd",
+      "date": "2026-12-22",
+      "venue": "Aztec Theatre",
+      "type": "concert",
+      "url": "https://seatgeek.com/trippie-redd-tickets/san-antonio-texas-aztec-theatre-2026-12-22-8-pm/concert/18618580"
      }
     ],
     "history": [
@@ -431,11 +434,65 @@
      [
       "2026-12-18",
       429
+     ],
+     [
+      "2026-12-19",
+      420
      ]
     ]
    },
    "performance": [],
    "news": [
+    {
+     "title": "Sítio El Tropicano: San Antonio's 1962 hotel is reborn",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTFHZi1iV0pBektUX2lCMWFrTUxtU2ZMRVk0bXVsdlBUcl9lQjg4TEFsRXZmTEFfWTYxTmF5MU5TWWgwMmdTOW1SVnZnTXBYZHQtSGhkWGlCTnVyQ3duOEdnUUwzOE83MUFteTVXS1hrbkpuZmllVlBhQTJFUVdlOEdrSHp5OXIxdi0xWQ?oc=5",
+     "source": "La Revue des Hôtels",
+     "published": "2026-12-18T17:43:13+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "san_antonio"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Christmas cocktails from Hotel Valencia | Great Day SA",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWEZqc3VKamZMQk5kWnhvdEJ2R0l4QkZMUnpCek5La2w1cjlMdU1MV3lHWGd3eE1jckp1ZU5HZlZwNWVVa0lQZWtBX0p6bkZOS3BaeU9Ddk5nZzNuUXJDNjd0NmNodFZBMm5JU2F0Sk53SEsxSVNvV2FmazRxblpVMTNRXzlhenY1b2pneWltUEhCR2dpMlJHMTAxcktNRFNkRzRrQ2Y1TGhsRGpJQVJDaHlDZGx6cHAwWHBMSkwxRTdqU1pFSm9DdFpzN0JyMkYwUHZWNXByRlVvQzBIdUJoRnFlQU1tYXc4YmhpZXprTGszUGZRQVgzSHVyc09uNEUyWXJDcQ?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-18T17:36:01+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Under Construction: New Morgan’s Hotel takes shape",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0lWOGszRm5JdDJlMXJDT29YcUxyaXpRT1l0WHgzYnBJaXBhMmFFTy1TQUtSU1dOTlZuM3JBUWxBWEpYM2d6QXhFeTN5bVRZUzJiRHJJMFNVWXZtcnI3RFQxdkhFMm9rRHlXOGZFRDJaVEZVMkg1N0VvaEE1cUJ2WWxxUnpRRHlpTndDZG1pUEFlRWV4NHhBMFdn?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-18T16:35:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Openings and development"
+     ],
+     "brands": []
+    },
+    {
+     "title": "San Antonio’s Gunter Hotel celebrates Christmas with a black-tie jazz extravaganza",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFU1TXBnVUpCRGJRMmwxM2dWU1NFS28zdFZhelJhSlljSW5iVTBNQjlacUJ3eE0tZzhoRHFCbTNkSlFMV3BvMWNqRlNCY3FfbHllek9JbUFTbHJfUmVheTZpbnNZSzVjdzhqdW1mcVI1UFVPZUtjeWlEbFdxaEJIRndJZnJONFRHbWVfT1o3bDNhaEZaRjdtQXBFUms2eVRDVWpTNVNoX2x4aEhRaHJ0SHRTNllUSEtIVG1yTWJyZ0ZqSUJw?oc=5",
+     "source": "San Antonio Current",
+     "published": "2026-12-18T16:26:54+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "san_antonio"
+     ],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "The Gunter Hotel Names Daria Kossowska Director of Outlets",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHRWTDJSYTJIMlo2TXVvMmtxODhQQTJRTFNRbmctWkU3WTU3VDgzMXVCNy1pTnVzaHFIV1RZaE5VN3dVUHAwelVaNGp2TzNHX21NRnZWUmFEV0I2ZG5XOFJJbkJUaGlMNXhyemJHajZmdldVanM0eVJvUjBYSzVlMU1BV3BNYnZQ?oc=5",
@@ -463,6 +520,19 @@
      "brands": []
     },
     {
+     "title": "Texas Tourism Welcomes the Return of Sítio El Tropicano Resort in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzZjX0FxdXY1ZGc4d1RVWFNNYnZEQ1NoTzRZYnZVZGRsOXRoVXo5ck03R091cEVaSFVhMFJJd2dLSDM2SFpJM29hZC1nRy1pb0kxemhsb1d0aGZiMV9nODRwVmpTNTdWQUY1b2RUdVJWOGJRQjBlSzU2OG9RcHl2QVY4Tks0ZjRTaVZPY0x2WXUzZE00bnJoVm1EYVA1Q2tGYUdxNmROVFRPblhuX2xrOTY1REVfaXlEaks1Y3psRmctLW9H?oc=5",
+     "source": "Travel And Tour World",
+     "published": "2026-12-17T18:56:26+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "san_antonio"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
      "title": "1960s-era boutique hotel downtown opens with new name, Sítio El Tropicano, but same vibe",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVFDTWNxMmV1bHdRdkdPN1JWTzRBaGpGNW4zVTNtRlE5bXBEd3lrV0IxZ1kzRUh0ZGpQRjJQQVZxMEJWTjEwdlJjV0RMc3dIc2R4Rmlhb3RkcEZaczh0WVRxU0hvSGdad05nSUhUZHBBX1NudVBSeWEzRFlLTlFUNw?oc=5",
      "source": "San Antonio Report",
@@ -474,12 +544,14 @@
       "Openings and development"
      ],
      "brands": []
-    },
+    }
+   ],
+   "deals": [
     {
-     "title": "San Antonio’s River Walk Welcomes a 315-Room Urban Resort",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXpxX1VnbUFPaWlYcjdaQ2llR0ZETFZ0dDd4S2pyaGhYanhJcTBzWUxoVkFrRmM0X2laQmVXSy1ZQ1QtLWxGSWQ3RFloamR3TEctd01oSG5aQWUtaE9lWDZKYWtscmdmallQX0kzOHdISDNhaDNYa3JYeVpqS25wSVh1TjljZDNwNlBQYmQwX3ptT3VNakRTQzdvRy1wdGYwbXUxa2tR?oc=5",
-     "source": "FTN news",
-     "published": "2026-12-17T15:17:45+00:00",
+     "title": "San Antonio’s Gunter Hotel celebrates Christmas with a black-tie jazz extravaganza",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFU1TXBnVUpCRGJRMmwxM2dWU1NFS28zdFZhelJhSlljSW5iVTBNQjlacUJ3eE0tZzhoRHFCbTNkSlFMV3BvMWNqRlNCY3FfbHllek9JbUFTbHJfUmVheTZpbnNZSzVjdzhqdW1mcVI1UFVPZUtjeWlEbFdxaEJIRndJZnJONFRHbWVfT1o3bDNhaEZaRjdtQXBFUms2eVRDVWpTNVNoX2x4aEhRaHJ0SHRTNllUSEtIVG1yTWJyZ0ZqSUJw?oc=5",
+     "source": "San Antonio Current",
+     "published": "2026-12-18T16:26:54+00:00",
      "summary": "",
      "image": null,
      "markets": [
@@ -489,32 +561,16 @@
      "brands": []
     },
     {
-     "title": "Not cooking on Christmas Day? Restaurants open in San Antonio Dec. 25",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUFJCTFR5S2Fzb0pQMmdrY0stdTJpcEtxUXd3Mmxta2RvQjBFXzdMaGlRa2ZoY2N3RVhUTDExdGpLWEFnZF9zNFV6dGR2a0RVTXBlRFlYSXlCRW5BZmhLYkU2M0ktOUd0Y3JKUWhET2N0ZURuN00zanNHVEF1RkhJTnlGWnJKM25RMjFSRUtiLXZNVk5hdkhNYkh2U0M4SC1IdVdqcW1ONlM3LUJpT2RxLTNjeXNxRmp1ZGhRMkhQQnJqN0VoaFpkbTZTV1BwRG9xY3RERnQ5UTFOaE94XzhST3NESkVuQUk?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-16T17:47:47+00:00",
+     "title": "Sítio El Tropicano reopens as urban resort on San Antonio River Walk",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOFM5VVg3LVUzVk1CbURranVRUll2SVJjQUZLQlpvZHdmRWNRQkltOEQ0MWhmYUlqczdBbFRxVVZoMThleFNieTQwWnF2UHNIR2JKWjBDS19xN2N2ZEZwaEZvcWt6WEM5emdJdk9YMnNvT2RlUkl0M1daTl9uQ09yTllpc2xiNkdOSDhwUTY1VmdKelNza1c4Nmp6R0dYdw?oc=5",
+     "source": "https://www.thetraveler.org/",
+     "published": "2026-12-17T19:48:06+00:00",
      "summary": "",
      "image": null,
      "markets": [
       "san_antonio"
      ],
      "topics": [
-      "Experiences"
-     ],
-     "brands": []
-    },
-    {
-     "title": "Acclaimed Houston chef sets opening date for first San Antonio restaurant",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmNlVEMxai1pSkhSSjNNNC1nX2RwRkdSaHBSeFRYNFlVS0JtdGcxbFNyckRiS19hVnhCc3FEeE9LZmVwOGdPN1dlczJLTTdLQTFaRnFBSEtNa2psZ1ZrRkpiMWxrRVpRdkFENEd4eUl3YVV6cjBQdXFMdHZ6Tml0UHZRMHBDdw?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-16T17:07:12+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "san_antonio"
-     ],
-     "topics": [
-      "Experiences",
       "Openings and development"
      ],
      "brands": []
@@ -533,23 +589,11 @@
       "Openings and development"
      ],
      "brands": []
-    },
-    {
-     "title": "Shawn Muscat appointed General Manager at Hard Rock Hotel Malta",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORW1hM24xNGtBb0JNU1JWSjBTUzhUTW9UTlNhMzR1U1pqS3VId1VQQTNyb2U3V2FnWmlyZmxweGVGLW40bEh2Qng1cWZGRHRMZktuYWE3MnlNOVBEMEtUY19ORjRtRU92OXJyNE5hV2l6M2hId0lidHY0QWdvNVY5ejQ2dGE0WVR6am9HX3M2UEY?oc=5",
-     "source": "MaltaCEOs.mt",
-     "published": "2026-12-16T10:20:23+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
     }
    ],
-   "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 68,
+    "score": 61,
     "coverage_pct": 70,
     "parts": [
      {
@@ -562,7 +606,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 69,
-      "raw": 6.063785208687608
+      "raw": 6.042632833682381
      },
      {
       "part": "luxury",
@@ -573,8 +617,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 100,
-      "raw": 9
+      "score": 67,
+      "raw": 6
      },
      {
       "part": "search",
@@ -647,24 +691,24 @@
    "bls_label": "New York-Newark-Jersey City MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 10082.8,
+     "period": "2026-11-01",
+     "value_k": 10112.1,
      "yoy_pct": 0.3,
      "series": "SMU36356200000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 893.5,
-     "yoy_pct": -2.3,
+     "period": "2026-11-01",
+     "value_k": 889.9,
+     "yoy_pct": -1.5,
      "series": "SMU36356207000000001"
     }
    },
    "live_events": {
-    "total_90d": 6662,
+    "total_90d": 6646,
     "split_90d": {
-     "concert": 1040,
-     "sports": 232,
-     "theater": 5390
+     "concert": 1036,
+     "sports": 229,
+     "theater": 5381
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -684,13 +728,6 @@
       "url": "https://seatgeek.com/new-york-knicks-tickets/12-23-2026-new-york-new-york-madison-square-garden/nba/18494865"
      },
      {
-      "title": "Cleveland Browns at New York Giants",
-      "date": "2026-12-20",
-      "venue": "MetLife Stadium",
-      "type": "nfl",
-      "url": "https://seatgeek.com/new-york-giants-tickets/12-20-2026-east-rutherford-new-jersey-metlife-stadium/nfl/18016504"
-     },
-     {
       "title": "Brooklyn Nets at New York Knicks",
       "date": "2026-12-27",
       "venue": "Madison Square Garden",
@@ -705,6 +742,13 @@
       "url": "https://seatgeek.com/duke-blue-devils-mens-basketball-tickets/ncaa-basketball/2026-12-21-7-pm/18211928"
      },
      {
+      "title": "Cleveland Browns at New York Giants",
+      "date": "2026-12-20",
+      "venue": "MetLife Stadium",
+      "type": "nfl",
+      "url": "https://seatgeek.com/new-york-giants-tickets/12-20-2026-east-rutherford-new-jersey-metlife-stadium/nfl/18016504"
+     },
+     {
       "title": "San Antonio Spurs at Brooklyn Nets",
       "date": "2026-12-23",
       "venue": "Barclays Center",
@@ -712,18 +756,18 @@
       "url": "https://seatgeek.com/brooklyn-nets-tickets/12-23-2026-brooklyn-new-york-barclays-center/nba/18494716"
      },
      {
-      "title": "New Jersey Devils at New York Rangers",
-      "date": "2026-12-22",
-      "venue": "Madison Square Garden",
-      "type": "nhl",
-      "url": "https://seatgeek.com/new-york-rangers-tickets/12-22-2026-new-york-new-york-madison-square-garden/nhl/18377630"
-     },
-     {
       "title": "New England Patriots at New York Jets",
       "date": "2026-12-27",
       "venue": "MetLife Stadium",
       "type": "nfl",
       "url": "https://seatgeek.com/new-york-jets-tickets/12-27-2026-east-rutherford-new-jersey-metlife-stadium/nfl/18014024"
+     },
+     {
+      "title": "New Jersey Devils at New York Rangers",
+      "date": "2026-12-22",
+      "venue": "Madison Square Garden",
+      "type": "nhl",
+      "url": "https://seatgeek.com/new-york-rangers-tickets/12-22-2026-new-york-new-york-madison-square-garden/nhl/18377630"
      }
     ],
     "history": [
@@ -746,11 +790,45 @@
      [
       "2026-12-18",
       6662
+     ],
+     [
+      "2026-12-19",
+      6646
      ]
     ]
    },
    "performance": [],
    "news": [
+    {
+     "title": "This Is West Palm Beach, Florida’s Most Exciting New Hotel, With a Rooftop Pool and an Outpost of a Beloved NYC Restaurant",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3JRMnNXc184WGttVWx4dkxJOWwyWTNxTlVRdHJoWTJYUmRkN2hBaUtPci1rUkJTcktKRFE5QkN0QlcyaEZ5MGZuQXdZT1JIZ1FKd2FTXzVJVDBUdDk1cC1pUGdxWkw1WXpUX3l3T0ZidTlTdWhlNTFXejBpVWhZaGxyQVpnbl9qYlpreUp6Ynh5UWFmZWFJOE50N1g?oc=5",
+     "source": "Travel + Leisure",
+     "published": "2026-12-18T20:40:48+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "jupiter",
+      "new_york"
+     ],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
+     "title": "New York’s Pastis Brings Downtown Decadence To The Nora Hotel In West Palm Beach",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONk5nTHVoSlZjQm96M01tZk5qTHpyUzVicUpSenN0UnhhMXlrUDNTZVplVU9ad2I0Zkx0WXdaVlpUMi1vR0JHY3NvdVdORzFyckNOY3lvaXFaR0twcFU3bVBxcjBDeldWOHk2LWNjS3R0bmIxbHNwb1dYOHBFMThMa3BLc2NVTzBoaFpacWh2ZjN3LWxBU0lyMm5hQW04YjhLNDE0N2haLW5QVkt5Unc?oc=5",
+     "source": "Maxim",
+     "published": "2026-12-18T12:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "jupiter",
+      "new_york"
+     ],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "New York Hotel The Carlyle to Make Japan Debut in Kyobashi Redevelopment, Tokyo Tatemono",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXN6bDZXOGh1cS1MZkp6bmRpdGpCOFdHRF9JRGgxQ2VlV2gtdmYzcnRDYm55RDRVbzFwVUFadU1xVWNvakNQcjF5OWZpTHFKTVRSLV9kQ3NfSm1XYUV5ekhoanpLczlQcmZ3Nkd6VDRlT0xjMkVqWTl6bTdJQmM0SA?oc=5",
@@ -804,29 +882,19 @@
      "brands": []
     },
     {
-     "title": "New York’s storied Carlyle to open a Dubai hotel branch in 2029",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlxYTY1OW85dHpnUzdKVUxncUpmaHd3U0xyMjZZRGxiT2JpdXBpaXlaZDFNMlFPVjdfZEVYVGxsa1BoOWxNM0dOaGJaVFBHbFNOakdrUVR5ckVEcDFEalY3X0dXQ2JKbTFrNFZmZ1FvSHQwRnlTcjIxcnh1NFpFUFZEMVJDNDJPeWJlQTFMLTRDZXhsOGtsMTRPUQ?oc=5",
-     "source": "The Circuit",
-     "published": "2026-12-16T17:31:40+00:00",
+     "title": "NYC’s New Restaurant Openings - New York",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFlFTWlLVV9MY3p6UGlPd3ZNbHd1YkkxVlpqd2J1Vmgtc3VNMVQtZTJxRktqZEVmX05WOWpvcVJqc25kLVozQ1l6UDZDTTBRaXdhTGNzSk9QaWl1bUhHenQ2STRnTS10TUhzR2tTMFJrOE05V1NCcTNLQVpESlUycQ?oc=5",
+     "source": "The Infatuation",
+     "published": "2026-12-17T08:00:00+00:00",
      "summary": "",
      "image": null,
      "markets": [
       "new_york"
      ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "NYC Hotel Housekeepers More Than Double Their Salaries",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3BVaDI0SjMtNkhIUGF2Snh5eEs3bXhMRWpfX2o0OTRrN1RkUlpDaldHb2owaEdyUXJNaGtnRlExaE9ZY2ZpeFV0LVVmMGxOWU13amxwWVlHTENuZ3k5bFo0VVljN29IQ1lPR0dPQlN6bzVDamQ4TUN4ZDZqMGdra3pONmpkOG9H?oc=5",
-     "source": "Cleaning & Maintenance Management",
-     "published": "2026-12-16T14:43:19+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "new_york"
+     "topics": [
+      "Experiences",
+      "Openings and development"
      ],
-     "topics": [],
      "brands": []
     },
     {
@@ -834,19 +902,6 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2JOWVFlcVJ2N2VaZVA2VTMyQzB6eU1KWDA4c01VSkw4VWktaUhybmF6WDJRYW9hQ1hicjM3bzA3Q000eFExOTRVdmRneFo5TzlJSGlYbFpBeER0NVhQZ0VYaDNPeC0zd1N3Y2pObkpXb3pqTXM0VkZ0emdkdUNjSFN2RnBjRlZCU1FjSGNHME5YZU0?oc=5",
      "source": "CN Traveller",
      "published": "2026-12-16T11:51:18+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "new_york"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Dubai lands one of New York’s most famous luxury hotels",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWltbERRSXE3ZG1fT05VbzRYbjVTNmJpdXZZLXlHWWRpdm1MdGptV0hhcjVRMm5sR0QydlBSb1I5cDRzUUtDME1HeEEwa1diZVRPSVl2SHRSTlRESXQxMDFLRUhRVDhTNnRVOWtKT2xRSnlZRzdUbGRrRnlqcUpLWlpmazVzbFkxWWJnbVFta2FCQ2Z0V0dVM1RvTUcxQWZVa3EwN0xOQXo0SHl1cnVQRHNDODJGZw?oc=5",
-     "source": "Arabian Business",
-     "published": "2026-12-16T04:42:27+00:00",
      "summary": "",
      "image": null,
      "markets": [
@@ -905,7 +960,7 @@
    ],
    "hurricane_watch": false,
    "experiences": {
-    "score": 88,
+    "score": 91,
     "coverage_pct": 70,
     "parts": [
      {
@@ -918,7 +973,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 100,
-      "raw": 8.804325112562537
+      "raw": 8.801920904041582
      },
      {
       "part": "luxury",
@@ -929,8 +984,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 56,
-      "raw": 5
+      "score": 67,
+      "raw": 6
      },
      {
       "part": "search",
@@ -992,24 +1047,24 @@
    "bls_label": "Washington-Arlington-Alexandria MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 3309.4,
+     "period": "2026-11-01",
+     "value_k": 3319.1,
      "yoy_pct": -0.7,
      "series": "SMU11479000000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 315.7,
-     "yoy_pct": -1.3,
+     "period": "2026-11-01",
+     "value_k": 313.6,
+     "yoy_pct": -0.9,
      "series": "SMU11479007000000001"
     }
    },
    "live_events": {
-    "total_90d": 1477,
+    "total_90d": 1459,
     "split_90d": {
-     "concert": 483,
+     "concert": 484,
      "sports": 184,
-     "theater": 810
+     "theater": 791
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -1036,18 +1091,18 @@
       "url": "https://seatgeek.com/washington-wizards-tickets/12-23-2026-washington-district-of-columbia-capital-one-arena/nba/18494650"
      },
      {
-      "title": "New York Knicks at Washington Wizards",
-      "date": "2026-12-18",
+      "title": "Portland Trail Blazers at Washington Wizards",
+      "date": "2026-12-26",
       "venue": "Capital One Arena",
       "type": "nba",
-      "url": "https://seatgeek.com/washington-wizards-tickets/12-18-2026-washington-district-of-columbia-capital-one-arena/nba/18494645"
+      "url": "https://seatgeek.com/washington-wizards-tickets/12-26-2026-washington-district-of-columbia-capital-one-arena/nba/18494652"
      },
      {
-      "title": "Toronto Raptors at Washington Wizards",
-      "date": "2026-12-22",
+      "title": "Columbus Blue Jackets at Washington Capitals",
+      "date": "2026-12-26",
       "venue": "Capital One Arena",
-      "type": "nba",
-      "url": "https://seatgeek.com/washington-wizards-tickets/12-22-2026-washington-district-of-columbia-capital-one-arena/nba/18494646"
+      "type": "nhl",
+      "url": "https://seatgeek.com/washington-capitals-tickets/12-26-2026-washington-district-of-columbia-capital-one-arena/nhl/18378854"
      },
      {
       "title": "San Antonio Spurs at Washington Wizards",
@@ -1057,18 +1112,18 @@
       "url": "https://seatgeek.com/washington-wizards-tickets/1-1-2027-washington-district-of-columbia-capital-one-arena/nba/18494653"
      },
      {
-      "title": "St. Louis Blues at Washington Capitals",
-      "date": "2026-12-19",
+      "title": "Toronto Raptors at Washington Wizards",
+      "date": "2026-12-22",
       "venue": "Capital One Arena",
-      "type": "nhl",
-      "url": "https://seatgeek.com/washington-capitals-tickets/12-19-2026-washington-district-of-columbia-capital-one-arena/nhl/18378853"
+      "type": "nba",
+      "url": "https://seatgeek.com/washington-wizards-tickets/12-22-2026-washington-district-of-columbia-capital-one-arena/nba/18494646"
      },
      {
-      "title": "Columbus Blue Jackets at Washington Capitals",
-      "date": "2026-12-26",
+      "title": "Edmonton Oilers at Washington Capitals",
+      "date": "2026-12-28",
       "venue": "Capital One Arena",
       "type": "nhl",
-      "url": "https://seatgeek.com/washington-capitals-tickets/12-26-2026-washington-district-of-columbia-capital-one-arena/nhl/18378854"
+      "url": "https://seatgeek.com/washington-capitals-tickets/12-28-2026-washington-district-of-columbia-capital-one-arena/nhl/18378857"
      }
     ],
     "history": [
@@ -1091,15 +1146,114 @@
      [
       "2026-12-18",
       1477
+     ],
+     [
+      "2026-12-19",
+      1459
      ]
     ]
    },
    "performance": [],
-   "news": [],
+   "news": [
+    {
+     "title": "$1M state grant awarded to turn deteriorated Roanoke plant into boutique hotel",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVkNMRE1oOWR6LUlMalJtM05BSWNaalhQc3ViNVF1YlVNejAzRXBURnVLWlphbEd0VkFia29uS0t5b29QUWJhd1JmUzcybGtPbjFKY3d1R3ZjbHp0VHZ3Q0xiaXcwcElpSll2SlR2YWtJWmlQRzhCV2NuemJwc1BlU1ZZTDRmRjNocGpyRWlSVVBrX2EzNHFTUHlBNVZJVHlSYUFyS0xrOFhHTjhnY2dyNTlFUkhOUnpHdDJSX2dybGZJQU43VklSNm05RDVDb3VDdUZJelBMTU5DcjJMWTlXR1lfa082ejF5?oc=5",
+     "source": "WJLA",
+     "published": "2026-12-19T04:38:01+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Driftwood Hospitality Management Adds Four Hotels in Texas and Florida",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHJlWVlaNWQwWm1iTExCTmxKOFdOazBhRTVSN21ac040QXNVZ1M1eTdQZzc4cXFySU82dDBCMjBBd3E5bWpqX1RfUk1kUEo1YmtFR2REcWttRWhKRGQ0MUMzZXlCNG54bEhkWXFNaEgyejliTnZDaFBxcXN0Nm9WRzFOd21ZWWRvRThyZkl4MXBWNEttU0F5SDk4ZUd1b3dLWXFlVDNuZw?oc=5",
+     "source": "Hotel Online",
+     "published": "2026-12-19T03:28:11+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "The Harland To Open New Boutique Hotel Near Disneyland In Summer 2027",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmVFQ3pTZ0xmZ1BYTW9Kak1TWnZNeFVCTjRBY3Q1cGFyOUI3UG05SUR1bF9VSUREWjFmeEdxUGR0alEyWDkzRms1NWVfWW1wWlFNcUV3WGN1MEpmc21ydFVkU28zUU1LTnRLeDZBR3Q5YWFOWXkxU3ZmY3hnY1JSbG5SU1hLTzRLb0FlRUVkaGRZbC1KNXQxZlJ1cXhIR3hnZm5mWlJXbGRsWkk2N1otZWZ4NUZkaHc?oc=5",
+     "source": "Whatnow",
+     "published": "2026-12-18T23:31:11+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Fayetteville airport gains nonstop service to Washington, D.C.: 'A time hack'",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzhJbEliWDB0dFc2blhuTXp6OENQS2NFRm44MEkzM0I1WlJhTVlHN2V6Uk5IRndnQ0Vrc0NpYWVNS0pmZmliVXdSeVRKYko5WkE0T2Z5Y1N2ZnpNQTdtWnFlV3NTdW5JY1VEUEhmLV9xRmppdTMzeWpoQV96ZWQyb3Z6U0lBeTlpcVFqcVE3c1RxT3kySTBGcTlzc09yd0UyV29Pcg?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-18T23:02:50+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "washington_dc"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Hilton Plans Major Luxury Hotel Expansion With New Experiences in 2027",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2ZCMkxYM1RvOUdUMEN6QkhGVEY3TS13ZlQ3aHV5cm5ucWtJNjNWSmw0NkZWRVZBeWpjRW9QY2ttTkhYZjJhSXRFdGtwOHVYcnRVZWthY29rRi1mWlZqR2VVYmwybm1xNkJnRHU0LUtkTV9GT1FSSEc4dTgtbnJkS3FrajZPQzM4UzNKYlJRdmZIalU?oc=5",
+     "source": "Asian Hospitality",
+     "published": "2026-12-18T20:06:21+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": [
+      "hilton"
+     ]
+    },
+    {
+     "title": "Lanham Hotel Shooting Suspect, 47, Arrested, Faces Murder Charges 11 Days Later",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFpvYlROUFBrWWlXeE9USUE0OFFLSEdYeWR0eUxBZHpSZk1RTlhKeTgyUW03MGw1Zm1VMzBEWjY0VzU2cVA3MGRXeUZrRThmM2M4NFBCNWQ1amRMVWhqTVJwc2tOdTlBVy01Z3V0dEhGQTFrdmc3NU1XazVkNmp2eE4xbkw3NXNtNTdTZGtzQld5QUk4d19wbnZfdjNFem1qSFhDSTh5eEFYdw?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-18T13:26:54+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "The Potomac Hotel, Autograph Collection appoints new MD",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkRTOVFFMndWYl9iclAxQ2lnT3dYV0hncjNYdnRERHpidzgwMk9Ma1ZySEt3RDBJdWpkYlFzd2NHNDVGYWFCUS1YamQyQzhwTzNKSUVlemQwZGE2U0xHRDZjejNaYnBYSFBzMnowbVFWRUw1eE9JaXdPTVBsRU1ZVTVTTFI2WmdndDRFSHhFekhrYzNtVFJqdkhaN0FlV3c?oc=5",
+     "source": "Hospitality Interiors",
+     "published": "2026-12-18T09:00:42+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Man arrested in connection with deadly Lanham hotel shooting",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnU3Ym9ORTNtN0ZBd3ljNjBiZWxSQzh1elM0YlVLX0FuV0VYUU5XY0ZDNTdWa2dNVmhkM2RfbXByS1pDbDhsTlZjQnFXMVZfS1NyWEpvcllyaVFxcV9FZGZGS2syYnN5STlIOE5VUzFQdlo1UHZxVmJQTFlteWVmWEVGbTlNU2IyaTNxVzg4RjZlX3F5N0Q1aEFocm5LeGZTV1JlVktBUXVlUmhoa0FNUHBGRHVfdGJMdE85cWpUd3pvaWxHd2NJelVybU9xZlnSAdQBQVVfeXFMT19mLUpQWXpsVVlBeENMZzhFV0RSaXp1OTBfakVBTjFpb3NDdGptdXVtNmZFSkRudnI3eThHajdaX243NEZ5VWZ5SjVoaDdtaURFQkpfS2dWcmtTRV9ndkNKSGs4YmJIUzNXY0g5VnkzUm1ORjlNdmpxXy1hU1k0QXF6a2M2WDBmODBkTzJrVUZmZi1BMFRybW8xYnRIQmZMYUhBM0NUQXc4c3ZsQjNWSkdweWdrekNSZkYtazRhRGVsa2VWbDNhMU12WDZpWGxLX3RwdkU?oc=5",
+     "source": "DC News Now",
+     "published": "2026-12-18T03:44:50+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    }
+   ],
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 38,
+    "score": 42,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1112,7 +1266,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 83,
-      "raw": 7.298445101508147
+      "raw": 7.286191714702382
      },
      {
       "part": "luxury",
@@ -1123,8 +1277,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 0,
-      "raw": 0
+      "score": 22,
+      "raw": 2
      },
      {
       "part": "search",
@@ -1181,28 +1335,35 @@
    "bls_label": "Miami-Fort Lauderdale-West Palm Beach MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 2984.1,
-     "yoy_pct": 0.5,
+     "period": "2026-11-01",
+     "value_k": 2999.9,
+     "yoy_pct": 0.4,
      "series": "SMU12331000000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 341.4,
-     "yoy_pct": 0.7,
+     "period": "2026-11-01",
+     "value_k": 345.7,
+     "yoy_pct": 0.5,
      "series": "SMU12331007000000001"
     }
    },
    "live_events": {
-    "total_90d": 438,
+    "total_90d": 445,
     "split_90d": {
-     "concert": 172,
-     "sports": 72,
-     "theater": 194
+     "concert": 181,
+     "sports": 71,
+     "theater": 193
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
     "top_30d": [
+     {
+      "title": "Charlotte Hornets at Miami Heat",
+      "date": "2026-12-27",
+      "venue": "Kaseya Center",
+      "type": "nba",
+      "url": "https://seatgeek.com/miami-heat-tickets/12-27-2026-miami-florida-kaseya-center/nba/18495163"
+     },
      {
       "title": "Chicago Bulls at Miami Heat",
       "date": "2026-12-23",
@@ -1218,13 +1379,6 @@
       "url": "https://seatgeek.com/miami-heat-tickets/12-20-2026-miami-florida-kaseya-center/nba/18495158"
      },
      {
-      "title": "Charlotte Hornets at Miami Heat",
-      "date": "2026-12-27",
-      "venue": "Kaseya Center",
-      "type": "nba",
-      "url": "https://seatgeek.com/miami-heat-tickets/12-27-2026-miami-florida-kaseya-center/nba/18495163"
-     },
-     {
       "title": "Chicago Bulls at Miami Heat",
       "date": "2026-12-21",
       "venue": "Kaseya Center",
@@ -1232,18 +1386,11 @@
       "url": "https://seatgeek.com/miami-heat-tickets/12-21-2026-miami-florida-kaseya-center/nba/18495160"
      },
      {
-      "title": "Los Angeles Clippers at Miami Heat",
-      "date": "2026-12-18",
+      "title": "Golden State Warriors at Miami Heat",
+      "date": "2027-01-17",
       "venue": "Kaseya Center",
       "type": "nba",
-      "url": "https://seatgeek.com/miami-heat-tickets/12-18-2026-miami-florida-kaseya-center/nba/18495155"
-     },
-     {
-      "title": "Ryan Castro",
-      "date": "2026-12-19",
-      "venue": "Kaseya Center",
-      "type": "concert",
-      "url": "https://seatgeek.com/ryan-castro-tickets/miami-florida-kaseya-center-2026-12-19-8-30-pm/concert/18624624"
+      "url": "https://seatgeek.com/miami-heat-tickets/1-17-2027-miami-florida-kaseya-center/nba/18495171"
      },
      {
       "title": "Memphis Grizzlies at Miami Heat",
@@ -1251,6 +1398,13 @@
       "venue": "Kaseya Center",
       "type": "nba",
       "url": "https://seatgeek.com/miami-heat-tickets/1-5-2027-miami-florida-kaseya-center/nba/18495164"
+     },
+     {
+      "title": "Ryan Castro",
+      "date": "2026-12-19",
+      "venue": "Kaseya Center",
+      "type": "concert",
+      "url": "https://seatgeek.com/ryan-castro-tickets/miami-florida-kaseya-center-2026-12-19-8-30-pm/concert/18624624"
      },
      {
       "title": "New Orleans Pelicans at Miami Heat",
@@ -1280,11 +1434,109 @@
      [
       "2026-12-18",
       438
+     ],
+     [
+      "2026-12-19",
+      445
      ]
     ]
    },
    "performance": [],
    "news": [
+    {
+     "title": "Playboy completes Miami Beach hotel acquisition and amends credit agreement",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1UxSWxTVUdmYzJUYmhqMlJMMFNTbmFUZ0tGdnpoLUxMSzRaNXJzMm5qd29la2x0R2JOaG1tN29sV3F5dm9XYlRZNWpGMWotTVZrc0N2eFBoa2k3TmZyMlkwU1B4U204dURHZzZqWWtjRDdpaGw3U2w4VnJmTHJlUHhSc2lFWXNJeU5IeVV0LVdxOE1TYi1pcWNlYVNrdzFQallDbEdyR2s4VUVVTnA1OEdGQXJYVWpkSHJsNXpySk11bkhZbFA0TTlQTQ?oc=5",
+     "source": "Investing.com",
+     "published": "2026-12-18T22:54:39+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Playboy Amends Credit Agreement to Support $12.5 Million Miami Hotel Acquisition",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUG5LdTlzNzVYZVgyTFk0eW04bEJ6Q0FsYVI2N2J2UVp6UkxYOW4yYXAwR0Y2OExDaGVWNFJXdG10WlNxT3J2bkhiTG9BVmZfNk5LSUVLd2lFZ0NBcG9CaEl5NU5SMnRwRmdUSlhyWUk2TXE1LWJ3RTkxaXJXRTVDVUR3TEYtZGU2ZnBhRGhiTmhDbE1iX0UybjJsSjFYeHdMNmtLQnBXMUppY1RDeXRtYlFldzBWSVBaNVdaRzhoX1FIZW5wRzBsbjdUVkIwZ1lPNVYwNG9OLVk?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-18T22:20:01+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Miami Beach hotel overturns road closures imposed without county approval",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWdsdll3cmhBRk16UlZLbDBiQVdXVTdkUU5TYnV6Ujg2Rk5rSV9BaF9KanY2VFhiUnhjekZhSUE5NkhDRWZ6QW5uZ0FKU2poVGFxcURaYk9zRUNTNW1uTS1fNmVLdm1vMXdYY0FYLUtkT0JDdzVIZ0hVT0tob0QtZDhYXzJTcUl6TS04V3hyTVpORW9iakJFXzBycHdRSElyTXc?oc=5",
+     "source": "FlipItMoney",
+     "published": "2026-12-18T21:47:07+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "This Is West Palm Beach, Florida’s Most Exciting New Hotel, With a Rooftop Pool and an Outpost of a Beloved NYC Restaurant",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3JRMnNXc184WGttVWx4dkxJOWwyWTNxTlVRdHJoWTJYUmRkN2hBaUtPci1rUkJTcktKRFE5QkN0QlcyaEZ5MGZuQXdZT1JIZ1FKd2FTXzVJVDBUdDk1cC1pUGdxWkw1WXpUX3l3T0ZidTlTdWhlNTFXejBpVWhZaGxyQVpnbl9qYlpreUp6Ynh5UWFmZWFJOE50N1g?oc=5",
+     "source": "Travel + Leisure",
+     "published": "2026-12-18T20:40:48+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "jupiter",
+      "new_york"
+     ],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
+     "title": "A Miami Beach hotel challenged road closures introduced during the pandemic, arguing they disrupted acces",
+     "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPaUd1SGdqTWZDU09UaExFOFdxRjlEYldMYUpDTDgtTEJpMV9wbUg5WHJjUmNBVzI4WHdENUs1cFk5R1owNVd5ZmloQVVGZHhtRmJrMnlTVlFBS3c1WTMwYTFNU1FJOXpuVmN6NWczV21ZMzdySGRTZUNDWUQtRzV0U1ZsaG9OTVB4WEtUU3l3UEJaSEhVeElfZVBSbzF0aUI2dXV4Z3hxTkZiYTk1bmNSa3lSb09kVWkwTXVORExRXzcyTTRZc3RjSVVuYkVRR21Yei1VLXNfNkdMWGVuN3FXOFVYam1OcWxDS3hRNkVkUjB4aldFY1daeERhNTJrR0N4UlRLeUkzb3VGbnZwNFM4blVSSVgwZENsNzJCemt1WnlKZWhCUlgyRl9FdmRvN2g4emRzMDRyaXFjWkxFQVExTjdyUzItTElZb3hfNjlXeVZtSUtSLXo2dlpudzh5MTEyZFROUlhVaFZiZDN4MDlWSmtpLVFrUVhQeDNUM2FxVlpuZDhIN1lVenc5Y2FkZW5zblHSAZcDQVVfeXFMTVJaUU1FbmdLQTR3NW11U3hQaDdHSjBGamYzUmF3UmN1TXJPTnE0czBHaVcyWUtBUWpieXp5NXFrc19IWGJKZ1VDb2RvV1dOS05MTGZOa2lfZTRLZXBCT1hmYWFGYzRvQ0FOalNwbEtiZU9zZ0VxRjVkNHlMUjhobmhFYTEwclpNTklFVkRoSFlTQnFyVVVzZEpLdEtwdDFFaG40SHNfUDUtcGt4Q3c4aGdkS2NUWWpDc0VCS1pPV2MxeEdIYXdnZHBWY05sYktIMlhJUzVQYTJUYy1hZ3p1ZmpMR1BRMWNkVkJFQmZPdURrdndfZHVBNmVzNkZ4dEpid0RFMVRjT3ZvNi1MSjhfQ2hfRENyUjRaZHduUjFrU1NqTDhnN1hWdW5CUTZNSnZseVM0cDdhU0JKS0dINXZoV2xGT3IwbWs4ZW8zWkk3M2JFYktUd3JsZjFSTXQ3bnR5aVVXWnpUWXRMc01XZ29CRlllTnNIcmZodWtKR1pXZjNlSlBWQnNkRkl5SXVPOWZtWENKVlhpQjA?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-18T20:29:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Miami Beach boutique hotel slated for foreclosure auction",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmhCbkJybkVVX3Y5bUVHX0tzQTZiRlVWWm1sTWNsRjFTY3BEQTVVc2pCb0dSbE5wSnc2cEU1OTlxVExwVFBJWFBvMUNvby02ejhUbE5RRkRpWUR6VVk1ekh1Q1ZzcFV5TUU2emVfcDVRd3h6SjNmYUVBVnFndzBUVkRSYkxuemNqMHltSnBqYXNUMTZyRFEtTGJrek1hcHo1SE9Menhfb3YzYXBfTGtyZmZn?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-18T18:29:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Was Trump 'furious' after G20 leaders left his Miami resort 1-star reviews on Tripadvisor? Here's the truth",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xWnltSVU3MlZFSlNXVEdvaktHNkZ5SjdnUmdNRVcxT3poN0ZPS3BKRFZQeEJvSUpBWk9pSXBWUHZ0cUF5Z2lDQTd0S0N1LWlIa1RYTUhqemNxNUI4dFNSMzZ5UkRnVVM1VzBJ?oc=5",
+     "source": "Snopes",
+     "published": "2026-12-18T12:01:14+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "Martini-focused Zebra Club opens at Miami Beach hotel",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHNRRlJVa3R3WC1rTE9idHRhenJZMm1QZ2wwSllPZVM2RUtpX2xscGxNaDZMVU00ZUgzenJvdFNXQmYtdjdJS2Y4MDRpWjRON01Ib1cyM2dXU0lhVUNCNFlwZzRXSkJvTGtnV3pjZWFoemJoUk5RcDRESnM0SE9HSzEtZGI5WDZkb01KTVpKRXU2cm1XVWFQTTlGSWRCdw?oc=5",
@@ -1299,107 +1551,27 @@
       "Openings and development"
      ],
      "brands": []
-    },
-    {
-     "title": "All I Want for Christmas Is a Hotel Confirmation Email—These 5 Deals Up to 30% Off Are Calling My Name",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHh6U0ZESVYwR0NjSkdXNUcwdnNwbDNINDFyNFlPRXpfbklQRmZGeHQ5Q3VRZmNSXzYzYUc4UjFObVNBN0lDYmtDVW5vaDU0YzdrRFpFNkFHYlUxMW5weURKVzEyRXl0eFRUMU1XeWdyM2xRcDF1S3k2UEJMaDczRmw4Q0t3Yk1JejE3U202YkQ2Z052eEk3cg?oc=5",
-     "source": "Travel + Leisure",
-     "published": "2026-12-18T08:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "E11even names managing director for new downtown Miami hotel",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMmVwV0Z1Tk4ycnBJbUx3QzFkamh4WnBydmoxNFBrWkRUNnlReTNvSzdtV192cERsZEJ0dV9vOWJkSGFCaUE1Tm1SQVF3T1hIcVljTllfcnVJbzA5bWVSTkZhSld5b0phaTZ3NHhIWFdVRFN4SDhPYmhkSWs0d0NFckxWN0pOejB3UnZydzJOeWlmcTBVNjFpMmQ5VEtXQWpaelVjTXJFWFQ?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-17T19:39:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "miami"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "In 1940, an Art Deco Hotel Helped Define Miami’s Mid-Beach—86 Years Later, It’s Turning to a 1953 Cadillac to Write Its Next Chapter",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWTJrNGlQLUdFbWhBR3RHZm92aEYxVjFEZkdfdmtxazdLQUxza3NkWVY0VlE0b055NzdiX1AtYkh4TTYxMmFFRi1heEFGbE5WNDNHN3lNZUx6T05VNUkycmd4dTNwVUdqWHZfdllFZ1hmYURrRG13SWZmWHhfdldKNUpUYkVPSG90QWpZUlYzNGhXUQ?oc=5",
-     "source": "Parade Magazine",
-     "published": "2026-12-17T15:10:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "miami"
-     ],
-     "topics": [
-      "Experiences"
-     ],
-     "brands": []
-    },
-    {
-     "title": "Hotel & Resort Design South",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRTJVVFF5Z1d3dHBnZUxKR3JIOGJRa0xrVTZWRHhZVHRwbGlfMm1kT3RfNWZZVjlvc28xOWZDcGVuRHVaZnFjYVp6R1JnVHJ0N3dtUU1RSDQ1N3NkRHVYZ1NvNTRfS0Q3dGtIMVhrOU5XZEtEd2lBV1NB?oc=5",
-     "source": "Hospitality Net",
-     "published": "2026-12-17T14:25:32+00:00",
-     "summary": "Hotel & Resort Design South Hospitality Net",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Miami Beach Holiday Festival of Lights",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnh4bHVpQ3NKdzVsTnY2Y09taGRVNDFSTzlMUWpRS1cxckd5ZXJ1Vi1oNU9Jb0YyWlN6VDFUYnluZkpoVjdhTFJUWHozeEZwcExnYnA1aUNTWG5wNy1IUGRycGZCbTBGOFA0VVBJU0czaG01Q0JTVDJrOXZxb3FkNVI0YThLU0VjdnNJ?oc=5",
-     "source": "Time Out Worldwide",
-     "published": "2026-12-17T03:39:27+00:00",
-     "summary": "Miami Beach Holiday Festival of Lights Time Out Worldwide",
-     "image": null,
-     "markets": [
-      "miami"
-     ],
-     "topics": [
-      "Experiences"
-     ],
-     "brands": []
-    },
-    {
-     "title": "Six Miami Beach Hotels and Clubs That Took Art Week Beyond the Fair",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0hxMXVzcnlBRE0wWG9SNUg4Ykd0U0ZGc0JzYXVpRU5hTFRYU05MNXJ3b1MyNU1ydDBMM1NrTkZLLXRieDFaUjMwZ0E4TFBmUEhTSDZFSGVWT0ZoT0pHeWhZc2VGQ05HV3VqU0VhZnVGTGJ4aVFYZy1oZmZscFpRV0tyZWcycjFXMTQzeDVlMA?oc=5",
-     "source": "Resident™ Magazine",
-     "published": "2026-12-16T19:41:06+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "miami"
-     ],
-     "topics": [
-      "Experiences"
-     ],
-     "brands": []
-    },
-    {
-     "title": "“I’d Be Mortified”: Trump’s Luxury Golf Resort Mercilessly Mocked After World Leader Gives Peek Inside",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DdlIteF9XajFpOTkwSmhwV1dOYnQxRW5zWm52SXlvZVZmZXVIWkJmQ0YtdFlrWTlZNkFNRHFsS3l4bnZSNmNMUWFoWXI3X0dvVlhseVNESDFyUTJzRHZ5S3lIR25KeVhNRWpKeEU4SGtqQUJsYmlSSmtSN3U?oc=5",
-     "source": "Bored Panda",
-     "published": "2026-12-16T19:00:32+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [
-      "Experiences"
-     ],
-     "brands": []
     }
    ],
    "deals": [
     {
-     "title": "E11even names managing director for new downtown Miami hotel",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMmVwV0Z1Tk4ycnBJbUx3QzFkamh4WnBydmoxNFBrWkRUNnlReTNvSzdtV192cERsZEJ0dV9vOWJkSGFCaUE1Tm1SQVF3T1hIcVljTllfcnVJbzA5bWVSTkZhSld5b0phaTZ3NHhIWFdVRFN4SDhPYmhkSWs0d0NFckxWN0pOejB3UnZydzJOeWlmcTBVNjFpMmQ5VEtXQWpaelVjTXJFWFQ?oc=5",
+     "title": "A Miami Beach hotel challenged road closures introduced during the pandemic, arguing they disrupted acces",
+     "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNUlpRTUVuZ0tBNHc1bXVTeFBoN0dKMEZqZjNSYXdSY3VNck9OcTRzMEdpVzJZS0FRamJ5enk1cWtzX0hYYkpnVUNvZG9XV05LTkxMZk5raV9lNEtlcEJPWGZhYUZjNG9DQU5qU3BsS2JlT3NnRXFGNWQ0eUxSOGhuaEVhMTByWk1OSUVWRGhIWVNCcXJVVXNkSkt0S3B0MUVobjRIc19QNS1wa3hDdzhoZ2RLY1RZakNzRUJLWk9XYzF4R0hhd2dkcFZjTmxiS0gyWElTNVBhMlRjLWFnenVmakxHUFExY2RWQkVCZk91RGt2d19kdUE2ZXM2Rnh0SmJ3REUxVGNPdm82LUxKOF9DaF9EQ3JSNFpkd25SMWtTU2pMOGc3WFZ1bkJRNk1Kdmx5UzRwN2FTQkpLR0g1dmhXbEZPcjBtazhlbzNaSTczYkViS1R3cmxmMVJNdDdudHlpVVdaelRZdExzTVdnb0JGWWVOc0hyZmh1a0pHWldmM2VKUFZCc2RGSXlJdU85Zm1YQ0pWWGlCMNIBlwNBVV95cUxNUlpRTUVuZ0tBNHc1bXVTeFBoN0dKMEZqZjNSYXdSY3VNck9OcTRzMEdpVzJZS0FRamJ5enk1cWtzX0hYYkpnVUNvZG9XV05LTkxMZk5raV9lNEtlcEJPWGZhYUZjNG9DQU5qU3BsS2JlT3NnRXFGNWQ0eUxSOGhuaEVhMTByWk1OSUVWRGhIWVNCcXJVVXNkSkt0S3B0MUVobjRIc19QNS1wa3hDdzhoZ2RLY1RZakNzRUJLWk9XYzF4R0hhd2dkcFZjTmxiS0gyWElTNVBhMlRjLWFnenVmakxHUFExY2RWQkVCZk91RGt2d19kdUE2ZXM2Rnh0SmJ3REUxVGNPdm82LUxKOF9DaF9EQ3JSNFpkd25SMWtTU2pMOGc3WFZ1bkJRNk1Kdmx5UzRwN2FTQkpLR0g1dmhXbEZPcjBtazhlbzNaSTczYkViS1R3cmxmMVJNdDdudHlpVVdaelRZdExzTVdnb0JGWWVOc0hyZmh1a0pHWldmM2VKUFZCc2RGSXlJdU85Zm1YQ0pWWGlCMA?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-18T20:29:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Miami Beach boutique hotel slated for foreclosure auction",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmhCbkJybkVVX3Y5bUVHX0tzQTZiRlVWWm1sTWNsRjFTY3BEQTVVc2pCb0dSbE5wSnc2cEU1OTlxVExwVFBJWFBvMUNvby02ejhUbE5RRkRpWUR6VVk1ekh1Q1ZzcFV5TUU2emVfcDVRd3h6SjNmYUVBVnFndzBUVkRSYkxuemNqMHltSnBqYXNUMTZyRFEtTGJrek1hcHo1SE9Menhfb3YzYXBfTGtyZmZn?oc=5",
      "source": "The Business Journals",
-     "published": "2026-12-17T19:39:00+00:00",
+     "published": "2026-12-18T18:29:00+00:00",
      "summary": "",
      "image": null,
      "markets": [
@@ -1439,19 +1611,6 @@
      "brands": []
     },
     {
-     "title": "Miami New Year’s Eve 2026: Fireworks, Parties, Dinners and Free Events",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4aUlWdnktX0U0T1JwSkt4cl9PaERBWTdOWmN0dlhCNEw3YXl1aWdDSTdCc1A4SzdCVXBlbVZvenJGRWotY2FGMnZLMkgxZTB5YXl0VThJMGNjdw?oc=5",
-     "source": "The Miami Guide",
-     "published": "2026-12-13T22:30:45+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "miami"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
      "title": "This Iconic Miami Hotel Is an Art Deco Escape in the Middle of South Beach’s Buzz",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObUxiUjFPUWVDYWZXN0RWVXZTQXB1X19ERUVDUU85UjFYZ1ZFUkIzUVVqbWctRzVmbzFjZER0WmMwN3ExaFBaSi1VUjBSMURCcnVsTEc2Tk9qSlgwbWh3Qm0zcmY0SlhvR2FubW9DbHdiWnFva25XMkp3LXhQa0J4Y1BtbHo5Zw?oc=5",
      "source": "veranda.com",
@@ -1469,7 +1628,7 @@
    ],
    "hurricane_watch": true,
    "experiences": {
-    "score": 60,
+    "score": 53,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1482,7 +1641,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 69,
-      "raw": 6.0844994130751715
+      "raw": 6.100318952020064
      },
      {
       "part": "luxury",
@@ -1493,8 +1652,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 100,
-      "raw": 9
+      "score": 67,
+      "raw": 6
      },
      {
       "part": "search",
@@ -1556,28 +1715,35 @@
    "bls_label": "West Palm Beach-Boca Raton-Boynton Beach division",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 708.9,
-     "yoy_pct": 1.0,
+     "period": "2026-11-01",
+     "value_k": 712.6,
+     "yoy_pct": 0.6,
      "series": "SMU12484240000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 93.8,
-     "yoy_pct": 1.4,
+     "period": "2026-11-01",
+     "value_k": 96.7,
+     "yoy_pct": 2.0,
      "series": "SMU12484247000000001"
     }
    },
    "live_events": {
-    "total_90d": 322,
+    "total_90d": 324,
     "split_90d": {
      "concert": 58,
-     "sports": 75,
+     "sports": 77,
      "theater": 189
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
     "top_30d": [
+     {
+      "title": "Giggly Squad - West Palm Beach",
+      "date": "2027-01-16",
+      "venue": "Kravis Center Dreyfoos Hall",
+      "type": "entertainment",
+      "url": "https://seatgeek.com/giggly-squad-tickets/entertainment/2027-01-16-8-30-pm/18686249"
+     },
      {
       "title": "TGL - Jupiter Links Golf Club vs. Los Angeles Golf Club",
       "date": "2026-12-27",
@@ -1590,42 +1756,21 @@
       "date": "2026-12-26",
       "venue": "Kravis Center Dreyfoos Hall",
       "type": "theater",
+      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-26-11-am/18185993"
+     },
+     {
+      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
+      "date": "2026-12-26",
+      "venue": "Kravis Center Dreyfoos Hall",
+      "type": "theater",
       "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-26-3-pm/18185996"
      },
      {
       "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "venue": "Kravis Center Dreyfoos Hall",
       "type": "theater",
-      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-23-7-30-pm/18185991"
-     },
-     {
-      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
-      "date": "2026-12-23",
-      "venue": "Kravis Center Dreyfoos Hall",
-      "type": "theater",
-      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-23-2-pm/18185989"
-     },
-     {
-      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
-      "date": "2026-12-22",
-      "venue": "Kravis Center Dreyfoos Hall",
-      "type": "theater",
-      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-22-7-30-pm/18185987"
-     },
-     {
-      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
-      "date": "2026-12-27",
-      "venue": "Kravis Center Dreyfoos Hall",
-      "type": "theater",
-      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-27-11-am/18186002"
-     },
-     {
-      "title": "WTGL - Playoff Finals Match 2",
-      "date": "2026-12-23",
-      "venue": "SoFi Center",
-      "type": "golf",
-      "url": "https://seatgeek.com/wtgl-tickets/golf/2026-12-23-7-pm/19012712"
+      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-26-7-pm/18692559"
      },
      {
       "title": "Yo-Yo Ma and Solon Gordon",
@@ -1633,6 +1778,20 @@
       "venue": "Kravis Center Dreyfoos Hall",
       "type": "orchestral",
       "url": "https://seatgeek.com/yo-yo-ma-tickets/orchestral/2027-01-11-7-30-pm/18604847"
+     },
+     {
+      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
+      "date": "2026-12-26",
+      "venue": "Kravis Center Dreyfoos Hall",
+      "type": "theater",
+      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-26-3-pm/18692557"
+     },
+     {
+      "title": "Dr. Seuss How the Grinch Stole Christmas - West Palm Beach",
+      "date": "2026-12-26",
+      "venue": "Kravis Center Dreyfoos Hall",
+      "type": "theater",
+      "url": "https://seatgeek.com/dr-seuss-how-the-grinch-stole-christmas-tickets/theater/2026-12-26-7-pm/18185999"
      }
     ],
     "history": [
@@ -1655,16 +1814,63 @@
      [
       "2026-12-18",
       322
+     ],
+     [
+      "2026-12-19",
+      324
      ]
     ]
    },
    "performance": [],
    "news": [
     {
+     "title": "A Miami Beach hotel challenged road closures introduced during the pandemic, arguing they disrupted acces",
+     "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPaUd1SGdqTWZDU09UaExFOFdxRjlEYldMYUpDTDgtTEJpMV9wbUg5WHJjUmNBVzI4WHdENUs1cFk5R1owNVd5ZmloQVVGZHhtRmJrMnlTVlFBS3c1WTMwYTFNU1FJOXpuVmN6NWczV21ZMzdySGRTZUNDWUQtRzV0U1ZsaG9OTVB4WEtUU3l3UEJaSEhVeElfZVBSbzF0aUI2dXV4Z3hxTkZiYTk1bmNSa3lSb09kVWkwTXVORExRXzcyTTRZc3RjSVVuYkVRR21Yei1VLXNfNkdMWGVuN3FXOFVYam1OcWxDS3hRNkVkUjB4aldFY1daeERhNTJrR0N4UlRLeUkzb3VGbnZwNFM4blVSSVgwZENsNzJCemt1WnlKZWhCUlgyRl9FdmRvN2g4emRzMDRyaXFjWkxFQVExTjdyUzItTElZb3hfNjlXeVZtSUtSLXo2dlpudzh5MTEyZFROUlhVaFZiZDN4MDlWSmtpLVFrUVhQeDNUM2FxVlpuZDhIN1lVenc5Y2FkZW5zblHSAZcDQVVfeXFMTVJaUU1FbmdLQTR3NW11U3hQaDdHSjBGamYzUmF3UmN1TXJPTnE0czBHaVcyWUtBUWpieXp5NXFrc19IWGJKZ1VDb2RvV1dOS05MTGZOa2lfZTRLZXBCT1hmYWFGYzRvQ0FOalNwbEtiZU9zZ0VxRjVkNHlMUjhobmhFYTEwclpNTklFVkRoSFlTQnFyVVVzZEpLdEtwdDFFaG40SHNfUDUtcGt4Q3c4aGdkS2NUWWpDc0VCS1pPV2MxeEdIYXdnZHBWY05sYktIMlhJUzVQYTJUYy1hZ3p1ZmpMR1BRMWNkVkJFQmZPdURrdndfZHVBNmVzNkZ4dEpid0RFMVRjT3ZvNi1MSjhfQ2hfRENyUjRaZHduUjFrU1NqTDhnN1hWdW5CUTZNSnZseVM0cDdhU0JKS0dINXZoV2xGT3IwbWs4ZW8zWkk3M2JFYktUd3JsZjFSTXQ3bnR5aVVXWnpUWXRMc01XZ29CRlllTnNIcmZodWtKR1pXZjNlSlBWQnNkRkl5SXVPOWZtWENKVlhpQjA?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-18T20:29:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "miami"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Beloved Jupiter barbecue restaurant wins 'Florida's Best BBQ' in poll",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb0RVb0ZMREs3Y1FXQWVrM0RhYzRVYk1rM0dtaEhpSlBTN3V3dlh2Zkx4ZkVFWUI0V0dFTG9QV1JzbHpnUC10NFpGMklRQjV0ZzdXajhjc2lvaWFYVS1QZXFOdlhUeGVreDFvaWZQQkNNVzhYMThlNnhNcF9teFNZSDlNUFNYTklnTGRVS2h0T1FlMG1pakwxMWhZd2t1bmoxOTZ5VWV5VUhuSXc?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-18T11:02:53+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "jupiter"
+     ],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
+     "title": "Developer obtains $190M loan to build West Palm Beach apartments",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHI5ZHd5VTJCZTJYakJlWWkyVXJIM2tQVlJEQlV2THdXVjBlX2JyUWg2ekREOXI0V1QtRVl1RU5NR29jTEd6LXdVUS1pVFJOZkY4TnFCdktEVWlMVUxtOXphNE9DXzRsYXBGR3poUU05QnpYZGQ4YVJPcl9QZ211VDVMYTdpM1VZYmVia2NDNDQyQmJqT0Y4TGNZNkYtOEswX211Z3NfMWl3YWgtTEltaGtB?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-18T05:28:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "jupiter"
+     ],
+     "topics": [
+      "Financing"
+     ],
+     "brands": []
+    },
+    {
      "title": "'I Couldn't Pay My Hotel Bill' - Brandel Chamblee Remembers His Career-Saving 15-Foot Putt",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWZaQjZxR25VLVVNd1pONkw0cjMyQWl5Q2FPams1LXJIRkp4TVRWZ28yR3JLV2FuaWI4RWlrNjJvXzFJZTRMX0FBZE5DWEFSRUUzb1hjdDdudzEtZ0s4Y1M4aGVrQm02SkM0ckVMZnlxcjhCTWtUeWVJYWJHU09DMjJrcW54dS1WOWhBY0owUjFwaThXdzRITTRJOEJGZUJTMEpNY3VBYU85Mjdnc0hYUThvRFhwaTM0RUxwbk9WZTY5d2tGWC14TF9wcGxzTmNiOXRHXzNIYzU5eXpzN01xTjh1c1ZwMEUzZHRN?oc=5",
      "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T20:14:38+00:00",
+     "published": "2026-12-17T20:36:05+00:00",
      "summary": "",
      "image": null,
      "markets": [],
@@ -1726,23 +1932,12 @@
      ],
      "topics": [],
      "brands": []
-    },
-    {
-     "title": "Florida hotel employee airlifted after chemical explosion in laundry room",
-     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQT2wtLWJfeWV0Ylp4RGM5cDhoZF8wMDNnTGFYWExocXhBX3FKcVdjQVRZMWJyaEw5UGticXFOLXNEUlVOSE9wVTZkMlA0ZzROTGpaQng4QzZYT1RmMHgxbGxtdTlGcUh2cGNkWDdQaUNUbzFXd0pELVZBeG1uUU5UZGVEaDZYa3BsQTlWVE9OM2NFUVhPeFE1U0JkRndrODNhdXVBOHNWbmM1YlRmaTgtTU5nOXgtRXJTRHdxODE0dzZ4VjZWQlJ2S0lTRFg4TjVVUFF1cXJhRkR4Z2k2YW1Ha0RUNDlyT095S1YxNEgwMm1ic1ZGbEtrNzcwYTROSXdCUnVGNXgxOUtiXzdRRGFQZkVBRzVKMDNERVU4Tm5UOE52VmVzYXdXVWpWRHdBMnZMTk9VZll1aTQwbmtoam9YU1NDcXFESkQ2YTZfY0xzLThVaGNf?oc=5",
-     "source": "cw34.com",
-     "published": "2026-12-12T03:40:23+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
     }
    ],
    "deals": [],
    "hurricane_watch": true,
    "experiences": {
-    "score": 71,
+    "score": 73,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1755,7 +1950,7 @@
       "part": "live_events",
       "weight": 25,
       "score": 66,
-      "raw": 5.777652323222656
+      "raw": 5.783825182329737
      },
      {
       "part": "luxury",
@@ -1766,8 +1961,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 22,
-      "raw": 2
+      "score": 33,
+      "raw": 3
      },
      {
       "part": "search",
@@ -1870,15 +2065,43 @@
      [
       "2026-12-18",
       1
+     ],
+     [
+      "2026-12-19",
+      1
      ]
     ]
    },
    "performance": [],
    "news": [
     {
+     "title": "Fuzzy Spa Shoes Are a Real Problem and I Am Solving It",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FdHhieXVtWWZGc0YxbUl3SC1DSGN4THpXMkE5S21UQi12eDFSZkh4aFY2T1c2a3FuTzVWNXFWQUxnWkEyOHNyaFdFX1hvSkJqX3JUU2V4X1RYdWNZU2VxUjJWemp1VC1XZFE?oc=5",
+     "source": "Totally The Bomb",
+     "published": "2026-12-19T02:51:48+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
+     "title": "SKI REPORT: All NM and Colorado ski resorts open starting this weekend more snow expected starting Monday-Wednesday",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZUVlY2JSbDI2SUcyMGN1ODJBZUszOFBOQlBuZzJiSkVQQ0hVTHFNUzIzWGtma0owUGUtUC10Rm9yR2JEYjVyYTVtXzBzaWRMQXdjdXNPNGhMMUlMQmtKTVNSc18wSndraUdYOVFsNWh3THlYd3FvUXhqYVRobGZ4YWhISmx0YnJqZEI5ekQzMGRYMWNrMlRNY0NVaUEzM21Ja0lVQUkydXY3YUJRVXhLTDExdXhqYUNEckNSdFh3Y1pocjlSWXRXVGRhZ20xWFFu?oc=5",
+     "source": "96.3 KKOB",
+     "published": "2026-12-18T17:44:36+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
      "title": "For The Best Ski Trips, Skip A Hotel—A Chalet May Be A Better Choice",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRzFHZkN1c3R0WFJpTGZuM294NXI1RC1mS0ZXZWtLYXdNYzFTQzJyMHdFbktaNF81YWNHTUtqeXllRU9KcjRJSHlBWHkwLWtwRXlWQm5mUWpvTFoyb2lCNmhBWHIyelZfNGVlcDY3MS1oYzVSbGdUOVFCVnFjV0J5eVh0ZGgxemkyYldCUllmY09WLXkxUjlpUjg2RXVSV3MyWGlsdTlFUG9SODh1S0ZERE91dUxZSU5jZlk2S3VUR1c?oc=5",
-     "source": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHFpalpWdUtGN0NNWGxYVlV3eThCdkpmaXRjcGlyLTFfZG1BOHpTMnBJNGtWbkx1aUtJY0tVUHZBRHN3RzZGdFBmRGdwc2ZHUzlUX1lHWHpJNnFnV1BQMEdPQXBXV3E5c2pJSFhUcElPSGdEejN0U0Y0UWlLS1BPWFg1alBjLWR5?oc=5",
+     "source": "Yahoo",
      "published": "2026-12-16T16:22:12+00:00",
      "summary": "",
      "image": null,
@@ -1901,7 +2124,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 17,
+    "score": 19,
     "coverage_pct": 70,
     "parts": [
      {
@@ -1925,8 +2148,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 0,
-      "raw": 0
+      "score": 11,
+      "raw": 1
      },
      {
       "part": "search",
@@ -1993,24 +2216,24 @@
    "bls_label": "Huntsville MSA",
    "jobs": {
     "total": {
-     "period": "2026-10-01",
-     "value_k": 300.0,
-     "yoy_pct": 2.9,
+     "period": "2026-11-01",
+     "value_k": 302.0,
+     "yoy_pct": 3.1,
      "series": "SMU01266200000000001"
     },
     "leisure": {
-     "period": "2026-10-01",
-     "value_k": 27.6,
-     "yoy_pct": 6.6,
+     "period": "2026-11-01",
+     "value_k": 27.7,
+     "yoy_pct": 7.8,
      "series": "SMU01266207000000001"
     }
    },
    "live_events": {
-    "total_90d": 131,
+    "total_90d": 132,
     "split_90d": {
      "concert": 19,
      "sports": 41,
-     "theater": 71
+     "theater": 72
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -2044,6 +2267,13 @@
       "url": "https://seatgeek.com/huntsville-havoc-tickets/minor-league-hockey/2026-12-29-7-pm/18549909"
      },
      {
+      "title": "Harlem Globetrotters",
+      "date": "2027-01-17",
+      "venue": "Propst Arena at the Von Braun Center",
+      "type": "basketball",
+      "url": "https://seatgeek.com/harlem-globetrotters-tickets/basketball/2027-01-17-3-pm/18626928"
+     },
+     {
       "title": "Athens Rock Lobsters at Huntsville Havoc",
       "date": "2027-01-03",
       "venue": "Propst Arena at the Von Braun Center",
@@ -2063,13 +2293,6 @@
       "venue": "Mark C. Smith Concert Hall at Von Braun Center",
       "type": "classical",
       "url": "https://seatgeek.com/orchestra-noir-tickets/classical/2027-01-09-8-pm/18777371"
-     },
-     {
-      "title": "Steve Byrne",
-      "date": "2026-12-26",
-      "venue": "Stand up Live - AL",
-      "type": "comedy",
-      "url": "https://seatgeek.com/steve-byrne-tickets/comedy/2026-12-26-6-30-pm/18777852"
      }
     ],
     "history": [
@@ -2092,14 +2315,33 @@
      [
       "2026-12-18",
       131
+     ],
+     [
+      "2026-12-19",
+      132
      ]
     ]
    },
    "performance": [],
    "news": [
     {
+     "title": "Huntsville International Airport experienced record number of November, July passengers",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzByOWxTVW1kc3lYSDRQOUxsT2o0R0ZMTVlISk5yN0NkZVBzSl9TRWtQTGlCWF9TUk9XVlpSWjVMTFgxTVFFeS1TUzNjT29OMnNhajBJRHdhWExRa3ZraDhVS3hXeVlRTVIxVU4yLU8wZVVXejRWeUdOcGFZRFRIUHZwSndYTlBmV21MdkoxMGRmUnp1RU03UWFJY2t1amNCdjJpcHRTUVY?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-18T18:01:10+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "huntsville"
+     ],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
+    {
      "title": "Alabama Restaurant & Hospitality Association honors industry members, including Baldwin County winners",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNG96T2w3ajljZ0QtcUZ3MTZIZ3B4Nlg5T3RIOUdRSldGRDU0UkhEakRDOUFGUDVuaEVjbTc0bF9iZ01hV0YteDVtdGV3bnROdm1YeUNZSFgtZjg0dkFQQzJNX2k5aUNmSnJzSjhBLXBJcFh6S2xVTjlic0xldmhoOTgwaktKUzlCOUdLQU1wTHowYUtrQ3JqNk02TnVIb3Vub29nYjQ0dG9vbll0XzBNRWZnUEhvZmswQTBHa0dNeHE0clc4Wm9SbGF0T21CSEx5X2c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUxhT3Z5aGJCX0Z4Q1RuR3FvenY4d2hDM3ZlUEpRWWpqV29tcnRHVXE2b1YzWG56MTFNSVFJclRWMUxkMkgzVlNJTkNwNm1TSFVCbVJfSUFVY3oxNDV0WUI1Q2Roa1gycDhWTGFJdVlLMWRobDFUSGttU085U1VpU3VfRjQwUXltNjFCMXVfV1djRFRnV0xFbVdxNlV1WVEtVjZ2RzNNRHJNQlNoM0cwMXdxN21kcWhRX0hVY1c3ZkZNZUJsZzE5VUkzN25yZw?oc=5",
      "source": "Gulf Coast Media",
      "published": "2026-12-17T17:34:58+00:00",
      "summary": "",
@@ -2114,7 +2356,7 @@
    "deals": [],
    "hurricane_watch": false,
    "experiences": {
-    "score": 30,
+    "score": 33,
     "coverage_pct": 70,
     "parts": [
      {
@@ -2126,8 +2368,8 @@
      {
       "part": "live_events",
       "weight": 25,
-      "score": 55,
-      "raw": 4.882801922586371
+      "score": 56,
+      "raw": 4.890349128221754
      },
      {
       "part": "luxury",
@@ -2138,8 +2380,8 @@
      {
       "part": "new_experiences",
       "weight": 15,
-      "score": 11,
-      "raw": 1
+      "score": 22,
+      "raw": 2
      },
      {
       "part": "search",
@@ -2225,22 +2467,60 @@
      [
       "2026-12-18",
       0
+     ],
+     [
+      "2026-12-19",
+      0
      ]
     ]
    },
    "performance": [],
    "news": [
     {
-     "title": "Grand Hyatt Debuts in Los Cabos with a Landmark Luxury All-Inclusive Resort",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX20yRnQ4NU9HRXRXckdzeVozRnBMdTlfc2xWRjdUaDVnS3ZteVJ1Q2lvOUNrWXUyN1ZieVNoMmlVM0VDai1rc1pYcFV1ZUtKV0owQVR5OEk0bGVYakJkSExsbE54T2ExWTdZX0k0a3RVWlNsYWVpVklZTk91eWtVZlplZmlIWTdoXzl2cE0xR3hNc0pRRk9XeDhRSkVjdkRRclRiN3VSZFBLUU9iaVhFYnhPZUUwWVUzMksyNW4zcEVRcDhDdEhr?oc=5",
-     "source": "Hospitality Net",
-     "published": "2026-12-18T10:47:57+00:00",
+     "title": "Grand Hyatt Los Cabos Resort, Golf & Spa Opens in Mexico as Brand Makes Its Debut in Los Cabos",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpEZS1ZRGdUeG5vV3FJRnp0U2lKVmczSS1xdWxEdm4tX2FfOUJlNmxzaFo3bC1XUGJwdUxuME92bU0tSmFDZV9CQ0l0Q2dqaVB5R1RZUmVJNWEtVWdpTk9Xd3V6MzlnMkozOE9aLUJYTUpCaEZOM0V3ZEtUMXY3b09R?oc=5",
+     "source": "Hotelier Buzz",
+     "published": "2026-12-19T06:27:12+00:00",
      "summary": "",
      "image": null,
      "markets": [
       "los_cabos"
      ],
      "topics": [
+      "Experiences",
+      "Openings and development"
+     ],
+     "brands": [
+      "hyatt"
+     ]
+    },
+    {
+     "title": "Grand Hyatt Just Opened Its First Ever All-Inclusive Resort In Los Cabos",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDA1UW9FdzJHeDJOVXl4Zy12a0tRd3NsWU54Y0tBRkxFZDM1WFdWTEJKTmV6UHc5eGhIVHA4X2tqMWd3WUEydEE2TExKRnFtb285S2prOFNuMkpia1dHbjZNdGx6WVNhZjhReWwxcXlqZjZrcmRUY2t0MXJwM2hFUmtuemtGVUVoM0owU2o0SEFEQ2ZQOWZzTFpxbXA?oc=5",
+     "source": "Cabo Sun",
+     "published": "2026-12-18T14:21:18+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "los_cabos"
+     ],
+     "topics": [],
+     "brands": [
+      "hyatt"
+     ]
+    },
+    {
+     "title": "New Opening: Grand Hyatt Los Cabos Resort, Golf & Spa",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWh0U3RacEFjd2R1QUFIaWdURDMydUlBOXZIRUEzNFJHLVZqRC1JMWF5VDg5aVJMT0poSDhLa2RsVWgzMUIxRlM5d1hrVGw2NG55WTVUdHhSWm41RHhRUlZfTFNkUFAxdXpTS244UkM4UlpxYjlsSmZCY0pmbGdqRFM0cUF6S3RfUXJmdmd1VjdmSUd4N0trUHQ2bHpHOGFsckdGZHRaRXRkZFkw?oc=5",
+     "source": "Travel Market Report",
+     "published": "2026-12-18T13:57:29+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "los_cabos"
+     ],
+     "topics": [
+      "Experiences",
       "Openings and development"
      ],
      "brands": [
@@ -2250,7 +2530,7 @@
     {
      "title": "Grand Hyatt Makes Los Cabos Debut with New All-Inclusive Resort",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51T2kwcVBYaUhrN0p0RVo1YmZuRzRhOVRQQnlsVWljSF8xOTA1WDVfNm5JRC1uTi1PV2JyYmVsY3RRWm8xRUQyQjhOYU9ncDNOZXd6dVEzOGM2SWMzQlpaVUJWaV9qazZnS0E?oc=5",
-     "source": "safariindia.com",
+     "source": "https://safariindia.com/",
      "published": "2026-12-18T07:25:28+00:00",
      "summary": "",
      "image": null,
@@ -2323,60 +2603,9 @@
       "Sales and deals"
      ],
      "brands": []
-    },
-    {
-     "title": "Grand Hyatt Brand Debuts in Los Cabos With Luxury, All-Inclusive Resort",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUFWMzE5Q0xqeXotekJTa1RSTEZwdjdGV2JubC15eFVkUFBJOW9mVUNqZlZTU1p5MFhyaE9CSlktSWxzR05MVEpYZlFiemlFVF8xZmpQMjJrMmFiM2dCbGtfNlBmWDdUUmgxeHAxT0lubGtNRU5vbm5BTXdKRWlUMW9hcmNXdUNGalFHb2hWREdyaEpXdDJ0blBtd1BIbUhBQmhOUU5talgtc2t3Rlh6M3FITDFuSkRGak5kWmVWVQ?oc=5",
-     "source": "Travel Pulse",
-     "published": "2026-12-17T18:51:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "los_cabos"
-     ],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": [
-      "hyatt"
-     ]
-    },
-    {
-     "title": "Grand Hyatt Opens All-Inclusive Los Cabos Resort",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LeWJLVGZyMkRBUjRDdE5ETVl6cTJwck1lcXgwQUNDQm04Vy1WQjE4Z3JjWlpfbTVocU1iMXFHa1JZR0k1eXBsQnJXUE5INExOdmZmTE1OU1FicHZ1cTd5dUZB?oc=5",
-     "source": "Hotel News Resource",
-     "published": "2026-12-17T18:06:04+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "los_cabos"
-     ],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": [
-      "hyatt"
-     ]
     }
    ],
    "deals": [
-    {
-     "title": "Grand Hyatt Opens All-Inclusive Los Cabos Resort",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LeWJLVGZyMkRBUjRDdE5ETVl6cTJwck1lcXgwQUNDQm04Vy1WQjE4Z3JjWlpfbTVocU1iMXFHa1JZR0k1eXBsQnJXUE5INExOdmZmTE1OU1FicHZ1cTd5dUZB?oc=5",
-     "source": "Hotel News Resource",
-     "published": "2026-12-17T18:06:04+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "los_cabos"
-     ],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": [
-      "hyatt"
-     ]
-    },
     {
      "title": "Grand Hyatt Debuts in Los Cabos with a Landmark Luxury All-Inclusive Resort",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmNlejl2R0dLdGlvSmlhdTRRc1FLN3U2Y2NWblgxeFlwdFc5SUZyQXpLRHVGUGV5cWtZMlp1RjI0NUM0dzRvWmx0UlRENkJubFhxWFF3eTE3bmo0SHh5cHlmeTF3NnhKeklwSC1POVczY1ZBaEExU3pzUUk2R0lJSWVBV052UXFfbGVreEhocFpjOExlN1owbFYwQWx4dw?oc=5",
@@ -2508,6 +2737,10 @@
      [
       "2026-12-18",
       0
+     ],
+     [
+      "2026-12-19",
+      0
      ]
     ]
    },
@@ -2574,11 +2807,11 @@
    "id": "scottsdale",
    "name": "Scottsdale, AZ",
    "live_events": {
-    "total_90d": 1477,
+    "total_90d": 1460,
     "split_90d": {
-     "concert": 371,
-     "sports": 241,
-     "theater": 865
+     "concert": 370,
+     "sports": 242,
+     "theater": 848
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -2591,11 +2824,11 @@
       "url": "https://seatgeek.com/cactus-bowl-tickets/ncaa-football/2026-12-26-5-30-pm/18355325"
      },
      {
-      "title": "Indiana Pacers at Phoenix Suns",
-      "date": "2026-12-23",
+      "title": "Matt Rife",
+      "date": "2026-12-26",
       "venue": "Mortgage Matchup Center",
-      "type": "nba",
-      "url": "https://seatgeek.com/phoenix-suns-tickets/12-23-2026-phoenix-arizona-mortgage-matchup-center/nba/18495383"
+      "type": "comedy",
+      "url": "https://seatgeek.com/matt-rife-tickets/comedy/2026-12-26-8-pm/17895304"
      },
      {
       "title": "Philadelphia 76ers at Phoenix Suns",
@@ -2605,18 +2838,11 @@
       "url": "https://seatgeek.com/phoenix-suns-tickets/12-30-2026-phoenix-arizona-mortgage-matchup-center/nba/18495387"
      },
      {
-      "title": "Golden State Warriors at Phoenix Suns",
-      "date": "2026-12-28",
+      "title": "Indiana Pacers at Phoenix Suns",
+      "date": "2026-12-23",
       "venue": "Mortgage Matchup Center",
       "type": "nba",
-      "url": "https://seatgeek.com/phoenix-suns-tickets/12-28-2026-phoenix-arizona-mortgage-matchup-center/nba/18495386"
-     },
-     {
-      "title": "Matt Rife",
-      "date": "2026-12-26",
-      "venue": "Mortgage Matchup Center",
-      "type": "comedy",
-      "url": "https://seatgeek.com/matt-rife-tickets/comedy/2026-12-26-8-pm/17895304"
+      "url": "https://seatgeek.com/phoenix-suns-tickets/12-23-2026-phoenix-arizona-mortgage-matchup-center/nba/18495383"
      },
      {
       "title": "Matt Rife",
@@ -2626,6 +2852,13 @@
       "url": "https://seatgeek.com/matt-rife-tickets/comedy/2026-12-27-8-pm/18235585"
      },
      {
+      "title": "Golden State Warriors at Phoenix Suns",
+      "date": "2026-12-28",
+      "venue": "Mortgage Matchup Center",
+      "type": "nba",
+      "url": "https://seatgeek.com/phoenix-suns-tickets/12-28-2026-phoenix-arizona-mortgage-matchup-center/nba/18495386"
+     },
+     {
       "title": "New York Knicks at Phoenix Suns",
       "date": "2026-12-31",
       "venue": "Mortgage Matchup Center",
@@ -2633,11 +2866,11 @@
       "url": "https://seatgeek.com/phoenix-suns-tickets/12-31-2026-phoenix-arizona-mortgage-matchup-center/nba/18495390"
      },
      {
-      "title": "Hall of Fame Series Phoenix: SMU vs UNLV, Arizona vs Arkansas",
-      "date": "2026-12-19",
+      "title": "Boston Celtics at Phoenix Suns",
+      "date": "2027-01-04",
       "venue": "Mortgage Matchup Center",
-      "type": "ncaa_basketball",
-      "url": "https://seatgeek.com/hall-of-fame-series-tickets/ncaa-basketball/2026-12-19-1-30-pm/18288381"
+      "type": "nba",
+      "url": "https://seatgeek.com/phoenix-suns-tickets/1-4-2027-phoenix-arizona-mortgage-matchup-center/nba/18495394"
      }
     ],
     "history": [
@@ -2660,10 +2893,40 @@
      [
       "2026-12-18",
       1477
+     ],
+     [
+      "2026-12-19",
+      1460
      ]
     ]
    },
    "news": [
+    {
+     "title": "Scottsdale DoubleTree Becomes Ranch House Resort in 2027",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcE5ic3JBWVNoaGVNZ0ZMU21TUTZRa1dJb2wtOE9zQ3p0b0xETThjTXJINkJhajZlUXZjdjh5WTJuT28ybE4zOVVyR0l0ckVZVjloWUhldjA3bmNNWWstSjlqVWk5MV9WbWgxWng5dmo2ak01Tlp3NDdLTjFQRUlvblAzQmsySGJqS2FXMTdkUlV0R2hJMDdpUmcyNA?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-18T23:14:43+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "scottsdale"
+     ],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "News | Hotels spark holiday spirit with intricate light displays, activities",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTlRNk9rWWI0ZFdXMUthZS1hTkJzbUd0eG1GdWdEVFVudzhFMVNiX1p4NkZtb0VPS0hpSklqTy15MjFWc1dhQ0swdklCR01rdGo2MnFTdGVlUHB3Zm8zbjVXQjdOZ2xlMkI4NDJsa0RsWTVCWWhOTEdXRTBvRHdqTmxwQ1d1dW8zUy0yQ3RHaFUweDUxQXVyaHRRUDNzQkxzMXVocS1WZVdCc2o3Sm9B?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-18T14:41:27+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences"
+     ],
+     "brands": []
+    },
     {
      "title": "DoubleTree Resort by Hilton Expands Scottsdale Hospitality Appeal",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2o4YkloR2F4NVVnb2Z1ZEVTd3BjM2UxX0I5amNScDZqQzctWkRzMGtsWmVpYmsxOFlPUWZxV19DcV9wTlh1T216V1htWGZfY1VlRlV6TkI1aG8yeFF1dXBaNE5rVzVYNkRwQzk5aVhSVHR3Q0h3bTNhOElwM29raFpTdnlBbW5FeVQ5RFA5aWw3X3ppY0VvVC0xcWQxT2xzbm5pQ3pQOFltNkZpSjhSUTlzS1VzRk1iUExr?oc=5",
@@ -2704,49 +2967,9 @@
       "Openings and development"
      ],
      "brands": []
-    },
-    {
-     "title": "NH Collection Murcia Santa Elena Golf Resort Opens in Spain",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tbHMyaEt4aFotTWtxNVAwT1pqenhYRy1kdFk2ZHpHVkNkekdUSy1ManBCY3hudHBPS2NjcVZxQWRGVjFPMTJtYUJsbUVWM1ctamNqRUhhSzNFRjBkdkswelZ3?oc=5",
-     "source": "Hotel News Resource",
-     "published": "2026-12-17T17:38:54+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [
-      "Experiences",
-      "Openings and development"
-     ],
-     "brands": []
-    },
-    {
-     "title": "Christmas Away From Home: Four Resorts That Turn the Holidays Into a Family Adventure",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQay1BOEszSDB2Rk8zUjZGX2N3ejZhbFVQNldiUXVyMGVxU1I5ZHlfRXlQUmEzOVhTNXFPM2p2eDFDNzh5aWdMTy1QemltMUJBa1lIVy0xU2ttX1gycm52VlM5Qm1hc1FENGJ6WlVCU2RqbUVBejN2X0RtRE12dHhKbWFWdmFOWEVGQ2szQjN4SkxnMkhRdDU2MHFrSzBGZlE0SEsxWnF3YVlLS0RFajBzaFVacjVmdWhMN3pBUFhkeWdtNWY2aGs5N2pEQnItdkRMb0lPRXFlRWE0Q0pXdWI4SWVtdXI0WGFQWkxmUzVjeFhjVE9EVl9YaXZmNlhoYVdGTHRtSEtpZmVjZw?oc=5",
-     "source": "Tioga Publishing",
-     "published": "2026-12-17T16:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
     }
    ],
    "deals": [
-    {
-     "title": "DoubleTree Resort by Hilton Hotel Paradise Valley - Scottsdale to Relaunch as Ranch House Scottsdale",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOWg5V0IzWm1hTHc4cjRNeVY1QnV5MzN4cFp3d3J1OTJyUWIyWThOSGFZZXc4aG1pSXc0RWRFUHFsSDN5RlNxdFZ3dDlPUGRNWV90bkdFV3F1WmRxb0o0VzNrekFaaVVzdmw2T01vdkxRckpualhndTlsVC1haUdOaUdsUDBYTFlCSEdid2ZlSkhfQlpTd1BULXlpQUdHTkhwVGJLb2pRNTRJVmhGVzRISG9PVm95UjExNy1Qejk4QnM5dw?oc=5",
-     "source": "Breaking Travel News",
-     "published": "2026-12-18T01:05:35+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "scottsdale"
-     ],
-     "topics": [],
-     "brands": [
-      "hilton"
-     ]
-    },
     {
      "title": "DoubleTree Resort by Hilton Expands Scottsdale Hospitality Appeal",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2o4YkloR2F4NVVnb2Z1ZEVTd3BjM2UxX0I5amNScDZqQzctWkRzMGtsWmVpYmsxOFlPUWZxV19DcV9wTlh1T216V1htWGZfY1VlRlV6TkI1aG8yeFF1dXBaNE5rVzVYNkRwQzk5aVhSVHR3Q0h3bTNhOElwM29raFpTdnlBbW5FeVQ5RFA5aWw3X3ppY0VvVC0xcWQxT2xzbm5pQ3pQOFltNkZpSjhSUTlzS1VzRk1iUExr?oc=5",
@@ -2776,6 +2999,21 @@
       "Openings and development"
      ],
      "brands": []
+    },
+    {
+     "title": "DoubleTree Resort by Hilton Hotel Paradise Valley - Scottsdale to Relaunch as Ranch House Scottsdale Resort Following Sweeping Transformation",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCVDM3dnR6X3lYZE12MmcwcFl2U2dSSnZDN2ZTektOcEtMZ1lQYUVMZFRsVUwyb3V2WEx6MWNJaXhtaVNrRUhNVHZtRzJhQWNNZEdfZ1FYX0E?oc=5",
+     "source": "Webull",
+     "published": "2026-12-16T08:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "scottsdale"
+     ],
+     "topics": [],
+     "brands": [
+      "hilton"
+     ]
     }
    ]
   },
@@ -2783,11 +3021,11 @@
    "id": "nashville",
    "name": "Nashville, TN",
    "live_events": {
-    "total_90d": 808,
+    "total_90d": 789,
     "split_90d": {
-     "concert": 363,
-     "sports": 149,
-     "theater": 296
+     "concert": 358,
+     "sports": 146,
+     "theater": 285
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -2869,10 +3107,54 @@
      [
       "2026-12-18",
       808
+     ],
+     [
+      "2026-12-19",
+      789
      ]
     ]
    },
    "news": [
+    {
+     "title": "Southwest Value Partners Lands $430M Loan for Massive Nashville Hotel",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2wtaldHRVRxQ3ZMTXB6TVVqeHR0N3ZtTlE0cDg2SS1McUlMRnhJMHFqbjBkVjgwejhVMnlVZ2tSZWVrR09ndnkzQndGazQ3aGw4VzVBakN6TUpNd243ak1QU2Z6a2NwcW93NVU2YzFoVllmQmJDWERKZ2xIcFVnUTBxUkt6emNIaG5RVTJmWUFNay1kTTlUZllkNFF4Mm9FanNEMGFldw?oc=5",
+     "source": "Connect CRE",
+     "published": "2026-12-18T16:28:04+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "nashville"
+     ],
+     "topics": [
+      "Financing"
+     ],
+     "brands": []
+    },
+    {
+     "title": "MTSU campus set for summer 2027 hotel construction start",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVnpudWFrYVpJaEZtR2dFSTdTbEpMbS0wdVdZWkg1bENWWlpHRUtVRFRMd1B1VWJWZi1tckFNU25Lb2tTU3Vtd0FDTWRPT3Zockx6Ni1EY0ljQ00zR2ZacDYwOTlDRzAtVXdBcXVrdk5tQXpyVnhhR3BJd3FTUkNxNzJUYXZHdmd0bnFxaElGbGRHeGk3VmtlSFVKeUpfOU5CTjNsVk1xMmRTWnpyeUtnSkFCNF9XVDhBdFBVa2txVlBwMS12MnotN0p3WDFqTmtIcXJNZThqX3VLaWw3XzJQZEhLWnplSmlqdDlPTHhn?oc=5",
+     "source": "Nashville Post",
+     "published": "2026-12-18T13:45:56+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [
+      "Experiences",
+      "Openings and development"
+     ],
+     "brands": []
+    },
+    {
+     "title": "Dolly Parton’s Songteller Hotel Appoints New F&B Director",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12d18zRVp1VnRQSHpPcmxtODAxRDBfbkh2WGtDM1pMOHNpNFB6ZS1sZ08tMDBacjVsTHVlSjlPRnJzM211VjJnbUItblNadmxZNXhmZ1g1Nld5QThFVm9kNHJIaVpFUEN5NVNDMEFXNkZDdGVoUkE?oc=5",
+     "source": "https://safariindia.com/",
+     "published": "2026-12-18T07:27:53+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "Christmas Brunch at Four Seasons Hotel Nashville",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDI4UUc0ZHBHN3l6VHJsVHNoZjMtZEY3YVBsa0hIUjVoUmI3M0NsSWZhUl9zMVA5bklySmk4SEtqd3ktelhIZUZqQWJJSkxrY2J3Tk5YZTBkNF9xbTlXemNkMGJQWWZRRUU0NVROa3lUSHE4ZTJhREtiN2R4d2c3cHdzTEZra1JN?oc=5",
@@ -2889,57 +3171,31 @@
      ]
     },
     {
-     "title": "Midweek Corporate Travel Shifts to Downtown Nashville as Companies Prioritize Budget ROI",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTi11cFNvUzdLWkpkeEMzTGRFLVZMRVM4LWVvU3lhVXlnMGk0ckhXNVRMbUtFa21ITE54U1pvSXg3bjZYQ1E4YU5CZmNYcm9UQUZ2WXhyT2JWcGZmSTktYk4tZ3B1b0ZhZ1pyX0lCMVhHUlVKcTI0LTdKdmlYN0NJRFUyVXJzZlFsWHZpZjBIMjBfWDZlZURZVUdBazVUdEFueGpmZlFyUF96MW5fR25Bc2lSSVpwRVNjTmRuSW5nVTY5ZnRleWJ6NW1KQmRjaFZk?oc=5",
-     "source": "EIN Presswire",
-     "published": "2026-12-17T17:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "nashville"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Make Your 2027 Event Unforgettable at Hutton Hotel",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01WjlpV1FTbk4wUVk0SHJoNUQxT19Rb2NhdFZfWTBZX3JlNDh2ck5yRkVkTmdlcFRoYWJNb2h2RXVROXFZVmI3TkZCT250akZuUDhZZ2tGaUhkWDMxNGVGSU9TT0NXZnM3MTQ0NzVhUFZoYWttamh5eVJ6UEo?oc=5",
-     "source": "StyleBlueprint",
-     "published": "2026-12-17T15:00:00+00:00",
+     "title": "You Can Now Book a Stay at Dolly Parton's SongTeller Hotel and the Rooms Are As Gorgeous as You'd Expect",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1BDNzF6Yjl4QUljMVEtNUw0d0ZDeDdLakF0Tk1zM0REUDZhZUFVcUFmWVNFWENoeTZPYkxka1piRXVtcXRQWm51MENOOTZnd1RQbHN6Y01rQTlSbHJDRnI4aDNlcXJmT2RiZjdIYWJmM3JxWDV2OV9hTzQ3NEFhZ2t1UFNXTW5FbndmdER3?oc=5",
+     "source": "Parade Magazine",
+     "published": "2026-12-17T17:22:21+00:00",
      "summary": "",
      "image": null,
      "markets": [],
      "topics": [],
-     "brands": []
-    },
-    {
-     "title": "20 hotels in the US that deck their halls with Christmas decorations",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHZFS2RFNXN1eXRIV2c2RkF1U29ZOHc0TnpTb2RIRzMxV0xCb2xkYmpJNy01c0l2Q1pMWnE3NlZIQVJKcGhrQkZLRzduMlB6cnB0WldYalBvdmVxcVNxbUZIalJfSXl0WWFiaXd1S29KYWhJSTNBakVwTF9rZDdSSFpfMXlFcXdSaEh1aHMxX2dWdzZhRWJtdXNzbDY2UzF1MGJFLThjcw?oc=5",
-     "source": "Business Insider",
-     "published": "2026-12-17T10:55:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Boka Restaurant Group Planning New Phase for Thompson Nashville Hotel",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFVfZ0VpTGNvZ0ZBR3ZhWUhvTFNHVU1KOVRzZGxKMllVODNreW1ZVEZjaVBiN2JBQmtEX0plVUxOWC1NVV9HMXBBMnpUTXFqX1Y3UkZjT2FNQ3hoVnBHY1RWb2tMQTdoQnB3SXVnNWpkNTNVeXItZ0tNbk45R0poX0U2SGcyV25CazhVeDhwcC02SW8wRk9PWEhRUXhLV1BNeWFEcnVUWHdhM0NhZWZ2OTFR?oc=5",
-     "source": "Whatnow",
-     "published": "2026-12-16T23:11:48+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "nashville"
-     ],
-     "topics": [
-      "Experiences"
-     ],
      "brands": []
     }
    ],
    "deals": [
+    {
+     "title": "Tidal Forms Hospitality Partnership With Tennessee Titans for $400M Luxury Mixed-Use Project in Nashville",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2txNkhqMUVLSDV2N2RNODFXYUdKczdPMFlDdUZhVmNBRmFXcTRwRTczS3Zvc0lUcmt2WlM1UTBPRTVhQmxKdW90NFNiSUJEdUJZTzk1UFFhTUZMQnV0X2tlY3IyZGNzVkdtcy1xbGpTY3BmZlNKNGkwNkdtdkdzXzF1VjNYc2x3elkta2kzZUxMRHZzc2ViQVRoRDlPMFpfQ1lTZ0U4QlVGYjlOM2lEa01oLU5LMWtmcjRON09tbmxMUGtFUnRkTnExWWRwc1U?oc=5",
+     "source": "REBusinessOnline",
+     "published": "2026-12-18T12:45:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "nashville"
+     ],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "Nashville Yards developer lands $430 million construction loan for huge hotel",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd09SaVljUEYyYVZWX1YyYXZDMXo4NmctVkNuZ3F3YjNuODJ3T2xzQzRqOUdfWUJ6TllxM24xUXR2MU9RZ2pTaFphQ1NSeFVQSGZBZUhqeVljUmVXTmZLcXMtUW5kSmVBUjk1amNWMUdWOVExU3BsSjBHdWF1SU5Ud0pfOG5fZFhvVWRoUGpJdGtnNmlVRllVd2ptcGdfSWlFRGJhUm5vQQ?oc=5",
@@ -2955,19 +3211,6 @@
       "Openings and development"
      ],
      "brands": []
-    },
-    {
-     "title": "Not July 4. Not CMA Fest. An October weekend broke records for hotel stays in Nashville.",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRG1kdWpxa0NyczAtcDdhTVNtZkpCWmxNQUJwWUpZYnA5VXBuR0NaY3VBcW5pT0t3NzNqTmUxN1YxYWd3NFVuR0tid0s1NkIyVTlhUjg1dllRSzdjQzFOdnE1OEU1ZkRPYmtkT1kxRFBxWUc5Ump0dnlfQVZiVzE1ZWt0UjdxZnVVdU12V1Y2SndUYVJDamVVUmE5YzRnUGtmUFllZGtOUUxTWDU3cXp3Q09rdl8?oc=5",
-     "source": "WZTV",
-     "published": "2026-12-09T08:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "nashville"
-     ],
-     "topics": [],
-     "brands": []
     }
    ]
   },
@@ -2975,11 +3218,11 @@
    "id": "charleston",
    "name": "Charleston, SC",
    "live_events": {
-    "total_90d": 274,
+    "total_90d": 275,
     "split_90d": {
-     "concert": 89,
-     "sports": 61,
-     "theater": 124
+     "concert": 96,
+     "sports": 59,
+     "theater": 120
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
@@ -2990,13 +3233,6 @@
       "venue": "TD Arena",
       "type": "ncaa_basketball",
       "url": "https://seatgeek.com/college-of-charleston-cougars-mens-basketball-tickets/ncaa-basketball/2026-12-22-7-pm/18602943"
-     },
-     {
-      "title": "Northern Colorado Bears at College of Charleston Cougars Mens Basketball",
-      "date": "2026-12-18",
-      "venue": "TD Arena",
-      "type": "ncaa_basketball",
-      "url": "https://seatgeek.com/college-of-charleston-cougars-mens-basketball-tickets/ncaa-basketball/2026-12-18-7-pm/18602944"
      },
      {
       "title": "North Carolina A&T Aggies at College of Charleston Cougars Mens Basketball",
@@ -3020,6 +3256,13 @@
       "url": "https://seatgeek.com/leslie-odom-jr-tickets/charleston-south-carolina-charleston-gaillard-center-1-2026-12-20-7-pm/concert/18405169"
      },
      {
+      "title": "Jacksonville Icemen at South Carolina Stingrays",
+      "date": "2026-12-26",
+      "venue": "North Charleston Coliseum",
+      "type": "minor_league_hockey",
+      "url": "https://seatgeek.com/south-carolina-stingrays-tickets/minor-league-hockey/2026-12-26-6-05-pm/18242958"
+     },
+     {
       "title": "A Christmas Story - Charleston",
       "date": "2026-12-20",
       "venue": "Dock Street Theatre",
@@ -3034,11 +3277,11 @@
       "url": "https://seatgeek.com/a-christmas-story-tickets/theater/2026-12-21-2-pm/17944245"
      },
      {
-      "title": "Jacksonville Icemen at South Carolina Stingrays",
-      "date": "2026-12-26",
-      "venue": "North Charleston Coliseum",
-      "type": "minor_league_hockey",
-      "url": "https://seatgeek.com/south-carolina-stingrays-tickets/minor-league-hockey/2026-12-26-6-05-pm/18242958"
+      "title": "The Nutcracker - Charleston",
+      "date": "2026-12-20",
+      "venue": "Sottile Theatre",
+      "type": "dance",
+      "url": "https://seatgeek.com/the-nutcracker-tickets/dance/2026-12-20-6-pm/18779918"
      }
     ],
     "history": [
@@ -3061,10 +3304,51 @@
      [
       "2026-12-18",
       274
+     ],
+     [
+      "2026-12-19",
+      275
      ]
     ]
    },
    "news": [
+    {
+     "title": "Hyatt Honors Owners, Operators and Developers at 2026 Americas Owners Conference",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGs4MGFya2lqNlU1blhEa3Z5ZzU3S2xGU3cwcGZBeGtFR3VCb2Noc0tRUmw2a202NWhVVXQ2d0EzaXpyV01zSEJXYzdnN1JoSmswUkMzVlhQSi1sc2ZEOElSbmZDam9UOTY4TWtoS19QU0E3ZGd0dWFSYW9NVFVfZVFkQlNZVnVpMWV1NVNqQVRfTE0zaTBmeDhXVkdpT2xJMk5lalpRX01fUEc4T1U5bGRXbw?oc=5",
+     "source": "Hotel Online",
+     "published": "2026-12-18T23:28:51+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": [
+      "hyatt"
+     ]
+    },
+    {
+     "title": "5 Southern hotels that take \"deck the halls\" very seriously",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelFrS2dXV0gxZTVtOHRra1gzMzRSb3BWYkU2T3hhaHRza0JfTXhnZGNRbXZZczBEWi16R0piWWNwTXJscjdhc3hJZTVWS3VkUVlfS3J0aU0wcy1tRlA3bExMUi1pUUhjY1JXQnR3VlNmc2xGY0lVZWViQXhnYllTcS1WSjlFYnVWa1Q2dnJzc3pkM2wtalY0SkJ6bUhjb1ZZZHdKcVhCNVlpc1ZMZE13NUpDTTdhc0dMRWc?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-18T15:43:31+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Shoplifting reported at hotel on Charleston Court, King NC",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzlSYldua19TcnhJRlZzd1Fud21yWVJweDFIejhHN1NOcUg5Y1RpbktmdnVKUWNURDhEMFhPNnhCRzM1ME93RmNwZFNzZTI4dUdRbWIzNm0yWUZzaE04N0ZkdmZyenMteUFVRXhzaE5VUzZlZ3dybEdJVVlZR3JRMWNrMG1nOTBTVGNvaFd1UmdFc1NkMlYyVk1ybWQ5NG9WNWNfYWlpZzVvdkJPZDBuYlU3S1JoZw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T21:13:16+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [
+      "charleston"
+     ],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "After 6 years, stalled hotel project revived for Greenville's West End",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmphTzJsYnZhSlRzUUVLWHJkbkV1LTFQUVFQMDRQLXI3Z2xZNU8wRDBTRnZBT3BmSVM0a29KMGNmbHVUUGU0RXd2MmlkQ01tdjZQWHBTbHZhS0l1X0tZRzJZcVpISXVrWTh0RVF1dFhxX2dPdFEyTGdtQ0VGUmRMU0RR?oc=5",
@@ -3077,52 +3361,19 @@
      "brands": []
     },
     {
-     "title": "Richland County Sheriff’s Department investigating homicide at Columbia hotel. What we know.",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZEtteVV5ZDlzSHJJUVJhWjBMeDJIQjYybjNWdDgxUTByMGp6ZW5vdnJwS1RjZmRndDQ3TDZVSFZ2ekdrR0FHc0VzM0lTRlZnSkpYMFNrV0dWOS1lajdTTWJjTGhMNGIyUUJFU0lQaTcwYWZyeEwtQVUycC1LX1ZWWmdib204RlNTSzVNM0V1Y0RyMjZSd3ZTWHRVMFJycllTeWd6YjFyX0k5MVZheU90VGdFNV9lWUVzWHFGNWpFTVg5OGtNT0RjX0ltSVhNa3FYeUt4bXVOeEQ4blU?oc=5",
-     "source": "Post and Courier",
-     "published": "2026-12-17T15:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Going Solo: Women travelers find freedom, confidence and connection",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcXJyT1JBelFpYXRHNFV4WjBuZWpKbmZTcFVCUGtBSUEySVRMQkFIcjg5U3BHaVJMRUJSbHpSb0NIdUlRUHRIZVh5RWZpQnFjQm5heFpZWnkwQ2lxUEluUDdYT2VGS3RRLTVvOU5JY1lKWU5OelpCb3JUQ0hEckpGUldXbm5WdzVHRS14N2pWaDBGaXBMdlVlRkVjb0VHMEprNEF2TS1HVF9VaHVFSXhmVDJLS1F1eElyWTl4RFZPVm1xMXFjTGs3VHRYd2RZN3A3aWs2dWxwVmxoZE5s?oc=5",
-     "source": "Greenville Online",
-     "published": "2026-12-17T03:32:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "Newport Hospitality Group Launches Renovation of Residence Inn Blacksburg-University",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3JEQS1WQW44Vy15TnlCT21NREF5WXo4VkNKeUVzUUFMOXgyZmlJNGQzS0tscHJlRFRabXBRZ3pjanluY01ZWDB4V0JtRE05RkV1eUxnUDRzSnN5eFN2TzZyUjlQX1NSOTJKREl2UTB2aXB6SS1ndTNhSDY2TThWN2YwbXZwV3VVUnpBX2h1anhqcUQ4Xy1abjlVaDZDUl9VZFdweGE2NVpvaEsxUDlGWWZmajFjTTE2c3c?oc=5",
-     "source": "Hotel Online",
-     "published": "2026-12-16T23:19:45+00:00",
+     "title": "Marriott Isla Verde Beach Resort Debuts in San Juan",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUVWY0tBMTFLUUtDclRRSmJPMFZCZWRVZFhJQXhUU1BSamtpTkI2NDQzNXBIRUYwRlp6VEJIXzBSTV9BeHpac3ZzS2VxeE9lVjVCREdYZHk5WjFNbXdQWGhmNXBERUdWSVVpcDdaT0thSm5TRlVmU2tXSTZIdG1idEFRS2hadjFvSlFqLVFKYUNyTHZ2TDN6LTlmUHdvbEYyWjExbzA2OHhVUFlCelh3?oc=5",
+     "source": "Travel Market Report",
+     "published": "2026-12-17T15:26:50+00:00",
      "summary": "",
      "image": null,
      "markets": [],
      "topics": [
       "Openings and development"
      ],
-     "brands": []
-    },
-    {
-     "title": "Terrain Hotel Breaks Ground in Downtown Dundee",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjRfVmoySjQxWGc3bjl5bjFFSm00aHJTRDExZnlSNFpFMFd0aHNoOFQxVjF3LWYwdHB5WkxncUFrSVN2cm9XUVlmM2s2UTVBR25qZlRNTkc3UG1CYnZmelpPM0VNMXM5T25CUFVXUXY0WUpuSGxNeDQ4SFJZbWltMlNoMERHQndLQTBz?oc=5",
-     "source": "Whatnow",
-     "published": "2026-12-16T23:04:43+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [
-      "Openings and development"
-     ],
-     "brands": []
+     "brands": [
+      "marriott"
+     ]
     }
    ],
    "deals": []
@@ -3131,21 +3382,21 @@
    "id": "aspen",
    "name": "Aspen, CO",
    "live_events": {
-    "total_90d": 81,
+    "total_90d": 84,
     "split_90d": {
-     "concert": 54,
+     "concert": 58,
      "sports": 4,
-     "theater": 23
+     "theater": 22
     },
     "vs_1w_pct": null,
     "vs_4w_pct": null,
     "top_30d": [
      {
-      "title": "Diplo",
-      "date": "2026-12-18",
+      "title": "Cloonee",
+      "date": "2026-12-26",
       "venue": "Belly Up Aspen",
       "type": "concert",
-      "url": "https://seatgeek.com/diplo-tickets/aspen-colorado-belly-up-aspen-2026-12-18-10-pm/concert/18743432"
+      "url": "https://seatgeek.com/cloonee-tickets/aspen-colorado-belly-up-aspen-2026-12-26-9-30-pm/concert/18743433"
      },
      {
       "title": "LCD Soundsystem",
@@ -3160,13 +3411,6 @@
       "venue": "Belly Up Aspen",
       "type": "concert",
       "url": "https://seatgeek.com/lcd-soundsystem-tickets/aspen-colorado-belly-up-aspen-2027-01-02-9-30-pm/concert/18743443"
-     },
-     {
-      "title": "Cloonee",
-      "date": "2026-12-26",
-      "venue": "Belly Up Aspen",
-      "type": "concert",
-      "url": "https://seatgeek.com/cloonee-tickets/aspen-colorado-belly-up-aspen-2026-12-26-9-30-pm/concert/18743433"
      },
      {
       "title": "LCD Soundsystem",
@@ -3195,6 +3439,13 @@
       "venue": "Belly Up Aspen",
       "type": "concert",
       "url": "https://seatgeek.com/sofi-tukker-tickets/aspen-colorado-belly-up-aspen-2026-12-29-9-30-pm/concert/18743442"
+     },
+     {
+      "title": "LCD Soundsystem",
+      "date": "2026-12-31",
+      "venue": "Belly Up Aspen",
+      "type": "concert",
+      "url": "https://seatgeek.com/lcd-soundsystem-tickets/aspen-colorado-belly-up-aspen-2026-12-31-10-30-pm/concert/18666376"
      }
     ],
     "history": [
@@ -3217,10 +3468,58 @@
      [
       "2026-12-18",
       81
+     ],
+     [
+      "2026-12-19",
+      84
      ]
     ]
    },
    "news": [
+    {
+     "title": "Manchester police investigate gunfire at Slater Street hotel",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcG9mUjhaRGtpN0hLT1FUVkFSWElDbmYwOGJ2bHVhNGdhdmZZX1BVV1hYSmg0dW1TWUd3cGR3Z1FmOFpCQURfQUVNWVRGamlxWWtZMUJTTGV2N2U2WXNfOHRzZzlwWkhwLUlucmVWU0RtSHFEZkdCa2dOeVQzZkp4V250M2VHallBMS1odndtMngtS0tZ0gGoAUFVX3lxTE1idHA0QkZ5eVU0T18tcjNGM2M4WmdhRnJmZ3pBbmNsSS1mSGhRcXIyYkxUaEhzajAzdThMVnpPcy1EYWJLeTZkc1dhb3kyLU5kS2dFc0Fxazg0ZktydjBVSDl3SlprU1hmVlZLRjBnWWhyd3NLLUVmTHcxcGJkY25fQUNYUFp6dHJuTjFpU01oMTJoY0VQVUY0eFJJb2JLMFp3YjU4QWc4WQ?oc=5",
+     "source": "WFSB",
+     "published": "2026-12-18T19:21:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Denver Offers Free Sundance Shuttles With Select Hotel Bookings",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHVPZkozUXFlWHlaYWNPZlJGbmhmYkF1TkZ4WXNMSnJLMTQ4NG42NnVucDc4TEF0aHVxRlh4YTJKLUJSU2pFZ1JVbWRuY2NRV0QxWjljdFlHazBjZTNHcHFvRC1QQjZzSTBkVWFYaUtpWjc2dnR1NkZGWWJfenF4VFN0amI?oc=5",
+     "source": "deeparrival.com",
+     "published": "2026-12-18T19:08:41+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Shots Fired At Vehicle Outside Manchester Hotel: Police",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN240V3BHRjEtSGxteEpHVlRNZGJMOFVZaDctT2ZTaUt0V3Q4V21nbm0xZnZmWlpPSXNHQjBhVGJLWk9nVVF4U2l2dnh6YWp1YlE3YVp2M3BQNWxOMlV5bVl5N1ptQjhyVE81U2lfaTNRRzYwYzhOYUZRakI0b2J2S3ZxWEpwZlU0OHhncmUzUzJ0X0NuSEZN0gGsAUFVX3lxTE8tWk50YWI2cURrSDRwMmM3R1RaeU5OeTcwRDV2QUVQUmxrUkYtU1JscndIQXpGUUh5TG8tdmxpRUM3ZVo3MlhuZG1rbFo2QTMyTVJHSTNFNXNXOGxzWW5aQTVoRFpBdHBnT2Q5aHNObHpJVC1qUFlPcjdXb0lmdnFuZGkxbDR0a3BUaVUyY3hTenF5OEJTZ0QwMnBac25VWEd2ZWhFbHBxX3pZVXA?oc=5",
+     "source": "Patch",
+     "published": "2026-12-18T15:46:35+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
+    {
+     "title": "Manchester police investigating hotel parking lot shooting",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPODRGWTY1LXpnaUJ4SWFEQ2t2RFhQWG5VcEFmQzJ6bG9zZTA3dDhGUW84QnpNWVNYaXYzNjJmOVVFMzJLMGRNNXMzQzlnU0s4SjBhRThHSHI0RlFLSEdHQTZCNi05dm0yVkxFOGJTZDhnNkw4YUtCMVM2aHNwSW9QU0o1OGdwbFNjSFNuT1J5Qlk5Q2pBRGhweTU3b3h4YnotdjZoYnpiR2dldHA2UW9mWGhkVVB0X2JQd2tfZFM0czBLTENMQ21LUjBkUHE4Z3cyYUNaeERNLU5neERBQlczZnM0WW16NHBHQjh5UVgyWGhmZkNS?oc=5",
+     "source": "fox61.com",
+     "published": "2026-12-18T15:32:00+00:00",
+     "summary": "",
+     "image": null,
+     "markets": [],
+     "topics": [],
+     "brands": []
+    },
     {
      "title": "Hotel Jerome announces new Bad Harriet takeover this winter",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1VfbGVuUU81UUxQNkJZZzFiWjJTV0lfTkRSVWJLaEh5RmlPUFd4d2djS0t2LTNQU0lkOUZfb0tFendZa0FTSGZ1Snc2M3gwbjJhSDlZQXI0bl9RekMwYkx4WW11ZXhTU1hrekFqSS04QmoyZlFjMHRkNXRvREVKdXJnMXhkOUFhX09DVTFseS1udGVDS09B?oc=5",
@@ -3230,58 +3529,6 @@
      "image": null,
      "markets": [],
      "topics": [],
-     "brands": []
-    },
-    {
-     "title": "The Chainsmokers: Palm Tree Music Festival - Aspen 2027",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXVhT29BRWdHb3hpTzhEVXNucXVYWXpKMWpnaE94clV1Qng1bFhKSVRMZnpqMTRuTmFUclhRSmxSRVJ1SUxTX0ZVRjFQdVNkUzZNbjNVS0g2X1M2YlhvcTdOZGlOcktMaG4zU2QtZjBIQXBVSWZxQUdjNVd0MTNQcDV1bzExOHM5b1k1eXlBWjFYVGtTT0RoN0JfcnZURGMxbFRrcVhDZEZYWTJtLXN6Uko2MmxXUkszR3RMVWo1OUdNYjQwRlVJ?oc=5",
-     "source": "The Grand Junction Daily Sentinel",
-     "published": "2026-12-17T16:43:32+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "aspen"
-     ],
-     "topics": [
-      "Experiences"
-     ],
-     "brands": []
-    },
-    {
-     "title": "What’s the Best Way to Get from Denver Airport to Aspen?",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYU9oU011T0loTXgtT0YxM1VzN3FLbS1IMWdlZ1BkY1g1dHROcVg3Uy1lTExrMWM2UlQ4QmhFR0k1TkFod2pQaDJ4bjh1SDRIUE5pcUhDMVdOWUUydWhfN1J6LUR1UkxHN0VDNkFHbVE4cnFZZDYwc0NHaHVYUndiN2dfVWxfX2hGcjM4cFh1dUhqRGJJS21GVzdHR21nQQ?oc=5",
-     "source": "AspenTimes.com",
-     "published": "2026-12-17T13:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [
-      "aspen"
-     ],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "PHOTOS: See AC Hotel's festive decor in The Press Room and Juniper",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMXk1aElxQlZRYjVGcDVFaHkwUXg2UmFYRnQ5ZnNRZkRQMG4zeFFKUHVaWDZSdzZiMVJvQkdxS0dLQVp0OExGLVE0ZGVWaTc5S2phR0Q4enRja25tRGk4aFB6RTNvWVhkMFZyODZGWjBzVEs3VjNmM3ZvaXNTOHBQbmVKYU1xU3A5bEpxTTFWVmZ0aE50VmRicHh0ZWpWcTJpNW9lV3JMZzEyczRVeVdlVHJleUs1MVFEVDZfZ24xU1hjVmpBckRZcTNXYnFtUWZOMmFWU2tyOHExNjloNktvTzEwWQ?oc=5",
-     "source": "Greenville Online",
-     "published": "2026-12-17T10:08:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [],
-     "brands": []
-    },
-    {
-     "title": "5 Greenville bars and restaurants decked out for Christmas",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRHl3UzZDWFpycm5EQWRvejFkNnVPUlpxbzBYOGxuQVdILUFDbXB3OFlrRW1FbHZ4R1o4UWhPU1Z3OFkxa0tzY2hoaVd2bVhGcnd6UnBEb2ZSWmNVdGI0UXQtVjNSVVpCNkEwTE5kZWlSM0VXUk1YMEgwb05mQ1VjZ2Z2NzZScDgyREVGMnEzN0hSRVlhSWlnZWxIOGlkY3JKbnRBdUwxanZpQ2tvUDF0M1VDbWVlRE9UcWdSTngxQkR1UmlYUnlUNkprSnk4WmQ0Mmc?oc=5",
-     "source": "Greenville Online",
-     "published": "2026-12-17T10:08:00+00:00",
-     "summary": "",
-     "image": null,
-     "markets": [],
-     "topics": [
-      "Experiences"
-     ],
      "brands": []
     }
    ],
