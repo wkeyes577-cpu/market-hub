@@ -1,152 +1,152 @@
 {
- "date": "2026-12-19",
- "generated": "2026-12-19T11:59:15+00:00",
- "generator": "ranked headlines (AI brief pending)",
- "bullets": [
-  {
-   "category": "Hospitality real estate",
-   "headline": "New York investor buys Hyatt Regency to become largest owner of San Francisco hotels",
-   "why": "",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXBBLWVib3ltUGl6M1FSSHRUR2RMMGpRLTJTeFlzcm5LVW0ydUY2aWdCT3JraWRxMXAtTWlVaUtoTmRxbWFrZnowRmpPaF93bmFtQ0EwVjJVRERzOGsxelduVEFNWlJnX19IeTNkY1hZQWtyaFhxVHVYbkVPdTl4UkhUaGtMRFA2Yjh2WERtWGZzRkNqaXh4TGZPQ04wZlR0OUxOcXJzX29VbWxCdmRTcA?oc=5",
-   "image": null,
-   "candidate_id": 1
+  "date": "2026-12-19",
+  "generated": "2026-12-19T12:11:08Z",
+  "generator": "claude",
+  "bulletins": {
+    "world": [
+      {
+        "text": "Trump says he would like to fire Fed governor Lisa Cook, raising questions over Fed independence.",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+        "source": "The Washington Post"
+      },
+      {
+        "text": "Oil prices rise as Iran targets ship-to-ship transfers in the Strait of Hormuz.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUF4Q1RkaWlvSXZnU2FiZ3lKcmU4OXJiZE9XMllvSFJzTGo1MEt0NDhXUFhUSzZpUHRNY2ZiTmlvaU03LTBreGVJeWdNVzZZQXFWaThqc0ZmTGxveFVXd1ZsbmhqQ21HeTdxRVoyUElMb0E4SHVZZWt2Z3JrNURlX0RWNEpKTEJLaUNYYnl2T2hpenNRQUh5Y2pR?oc=5",
+        "source": "WANA News Agency"
+      },
+      {
+        "text": "Bank of England wrongfoots markets; investors weigh UK stocks for 2027.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNBZWJ6dDBuN2dGZjlIc3d3cWVEZ05oQ25QM2FUcUdqVXUzUXZnZFg3SC0yWWRMRDB0dEE4OUgzTmtfLXF0YThnc1R3?oc=5",
+        "source": "Morningstar"
+      }
+    ],
+    "hosp": [
+      {
+        "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+      },
+      {
+        "text": "Los Cabos hotel occupancy at its lowest in 4 years.",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWZNRkZwRXRPaG1SMUFpaTdZd2NXbWV1aVB5U3ptVU9rcGpXTTM4OHJ4VGh2cTVvUVBCR1dkeGJjajdOMEROR1FZbzhwcy1OcXpmazVSSUd4RXNJRUpRRkprVFNOd1p4Nmp2eDM4cUJYSlNIYW1Rc0NHSGpmb2hhNTJNY1RPZU9abG84QlFOZk5fc04yWWFnXzUzSnc?oc=5",
+        "source": "Cabo Sun"
+      },
+      {
+        "text": "Grand Hyatt opens its first Los Cabos resort, adding luxury supply to a core market.",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpEZS1ZRGdUeG5vV3FJRnp0U2lKVmczSS1xdWxEdm4tX2FfOUJlNmxzaFo3bC1XUGJwdUxuME92bU0tSmFDZV9CQ0l0Q2dqaVB5R1RZUmVJNWEtVWdpTk9Xd3V6MzlnMkozOE9aLUJYTUpCaEZOM0V3ZEtUMXY3b09R?oc=5",
+        "source": "Hotelier Buzz"
+      }
+    ],
+    "cre": [
+      {
+        "text": "San Antonio office complex gets new owner seven months after foreclosure auction",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXRSY3hqZ0UzeEtuUGdhMzQxQzdpSGZua3BfRURHNzY2dTJCTXJ1MlpDeVdUalFDemRrNTZveVhublFtdjJTVGxGeTRCakktRk4xR1ZsN1k5Z3FIWlA2emg1NUdVYmxjZmhoQnIwQ1RIbmEyMGZuc1dDODBGZ1VjcWljSjM3V2FCSWI5aTNXMW9OUjBleXV0RUN3NjltT0JfQUJ5YmxHNnU1VjV5WGhBUw?oc=5",
+        "source": "San Antonio Express-News"
+      },
+      {
+        "text": "Banks tightening CRE lending standards: 8.8 net %, up 20.1 pts from last quarter."
+      },
+      {
+        "text": "Brookfield Asset Management targets $40 billion in commercial real estate.",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkFGQ3dMQ1ZLbUxjRk5VTHBGeVp4N0Q0UFJxeGFWckFmbmx1Q3AxalVPT3JiR3pBUU1PZk1aUUFmTUh0eGhaTnNjMV9reEo4bnVfYllaUDU2Zmp1QThIc3c4RE1xUWFuM09WVkdpdFMzN2NrX200SkgtWHotMkc5aE0xTnZmTmJIYm1EM3RRTU9iMk1OemRDcWNMMzNoVlVDdHZWMF9GYVlJUkdGZkxKSmZNdXMzbnZUWWFfRS0zR19HaTVhY0dGeTZpazJDcC1nbWZFNEdzMXBBUTBaR2cyemJoRVB5UlI3Zmd0MlBZOVhGdlZUbEHSAfsBQVVfeXFMTzhfV0hVeE0teDdLYzBzcTdDc19DcTd4ZzZ6VWh3ZjQ3ZEhRMkpnNmpNNWZ0QXVmLU1kNHgzLThzM0E2NjVJNUNIdmR3SUduY3EzRjhYd1JIYWZlZC1DY3RKbVR1SzBEOURrMXoySGRWTmdqeFgzQWJ2bWFqMWhMNlN1ZkxCaEc0Z0ZHQXp5YW9tVnVGU2s5b3RSMDk4N1I5d1Q4dF9rYjV0ai1tWVF3d2Y1YzdfLUQ5NVJ2MmZDcktuQUlqQmxOTDlLZ19RMXJKMnhMSUZxNm5QbDJpQmFzZEpqWWozSmYxNkRMRmNpSWNmdERCWEtacTd3Qkk?oc=5",
+        "source": "Simply Wall St"
+      }
+    ],
+    "economy": [
+      {
+        "text": "10-year Treasury yield: 4.99%, up 6 bp this week."
+      },
+      {
+        "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
+      },
+      {
+        "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+      }
+    ],
+    "emerging": [
+      {
+        "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+      }
+    ],
+    "experiences": [
+      {
+        "text": "Highest experiences scores: New York 91, Jupiter 73, San Antonio 61."
+      },
+      {
+        "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+      }
+    ]
   },
-  {
-   "category": "Hospitality real estate",
-   "headline": "Los Cabos Reaches Lowest Occupancy In 4 Years But Will Hotel Prices Drop?",
-   "why": "",
-   "source": "Cabo Sun",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWZNRkZwRXRPaG1SMUFpaTdZd2NXbWV1aVB5U3ptVU9rcGpXTTM4OHJ4VGh2cTVvUVBCR1dkeGJjajdOMEROR1FZbzhwcy1OcXpmazVSSUd4RXNJRUpRRkprVFNOd1p4Nmp2eDM4cUJYSlNIYW1Rc0NHSGpmb2hhNTJNY1RPZU9abG84QlFOZk5fc04yWWFnXzUzSnc?oc=5",
-   "image": null,
-   "candidate_id": 2
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "KBRA affirms PKHL mortgage trust ratings amid foreclosure",
-   "why": "",
-   "source": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0g3MVZXbjBsckNpdHRQVlQtN1h5UHZXZkNtZFZFQ2YxRzR6Tk5JeV8xQ2pWT3FCV3BITDA2cDVCYlBZeURIVWJWWEtKZUU3Nk8yS2psOGpfYWh4ck9vSjc2dDJrMzZPb0k3d1h6NHo1Z3hNc1puODhfRENxdTlLY21keGtYZHpINjUwd1R2R0FIMHdLLTh1MXFkbnd2ZlFud3hR?oc=5",
-   "image": null,
-   "candidate_id": 16
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Brookfield Asset Management (TSX:BAM) Targets $40 Billion In Commercial Real Estate",
-   "why": "",
-   "source": "Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkFGQ3dMQ1ZLbUxjRk5VTHBGeVp4N0Q0UFJxeGFWckFmbmx1Q3AxalVPT3JiR3pBUU1PZk1aUUFmTUh0eGhaTnNjMV9reEo4bnVfYllaUDU2Zmp1QThIc3c4RE1xUWFuM09WVkdpdFMzN2NrX200SkgtWHotMkc5aE0xTnZmTmJIYm1EM3RRTU9iMk1OemRDcWNMMzNoVlVDdHZWMF9GYVlJUkdGZkxKSmZNdXMzbnZUWWFfRS0zR19HaTVhY0dGeTZpazJDcC1nbWZFNEdzMXBBUTBaR2cyemJoRVB5UlI3Zmd0MlBZOVhGdlZUbEHSAfsBQVVfeXFMTzhfV0hVeE0teDdLYzBzcTdDc19DcTd4ZzZ6VWh3ZjQ3ZEhRMkpnNmpNNWZ0QXVmLU1kNHgzLThzM0E2NjVJNUNIdmR3SUduY3EzRjhYd1JIYWZlZC1DY3RKbVR1SzBEOURrMXoySGRWTmdqeFgzQWJ2bWFqMWhMNlN1ZkxCaEc0Z0ZHQXp5YW9tVnVGU2s5b3RSMDk4N1I5d1Q4dF9rYjV0ai1tWVF3d2Y1YzdfLUQ5NVJ2MmZDcktuQUlqQmxOTDlLZ19RMXJKMnhMSUZxNm5QbDJpQmFzZEpqWWozSmYxNkRMRmNpSWNmdERCWEtacTd3Qkk?oc=5",
-   "image": null,
-   "candidate_id": 17
-  },
-  {
-   "category": "U.S. news",
-   "headline": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-   "why": "",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1o0bmhCZTM1R3NlR0lwTmNaaDRiYmoxUmw1Yko3VkpxcjdReW12QkZEUG9tbU5UNGVYQzJaeXBwRjB5cmdPdU4yZk9hdklzRDd1eXJ0djQ3ejBQVFpfU1RJNXdKOXZuaDREckZ2R3RMZkZpTmE5LUoxX3g5ZHduSlpGSDQ5bDNZOFJJU3VyamNPZjV3V3RJa2lTM0NEUQ?oc=5",
-   "image": null,
-   "candidate_id": 28
-  },
-  {
-   "category": "U.S. news",
-   "headline": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "why": "",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xtOWpKekNWbFhKcGVGXzNhZ0V2a3dPMzdMTVV4dVJ6TGdWcDRVVFB0VlFMejhMSjM0eGFHYU5QVC1jbS1falNiX0xCUmlaT3RNX0hncTdqNnkzT1ZBTXFteUdvcWF1OHZYRzhzUDk4emxEbm16WkNVSnhzUktGVVpmNGtDNGJmamZTMzVR?oc=5",
-   "image": null,
-   "candidate_id": 29
-  },
-  {
-   "category": "Global news",
-   "headline": "Investor Focus: Bank of England Wrongfoots Markets, UK Stocks in 2027, and Why One Fund Manager Sold Nvidia",
-   "why": "",
-   "source": "Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNBZWJ6dDBuN2dGZjlIc3d3cWVEZ05oQ25QM2FUcUdqVXUzUXZnZFg3SC0yWWRMRDB0dEE4OUgzTmtfLXF0YThnc1R3?oc=5",
-   "image": null,
-   "candidate_id": 43
-  },
-  {
-   "category": "Global news",
-   "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "why": "",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-   "candidate_id": 44
-  }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 4.99%, up 6 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Brookfield Asset Management (TSX:BAM) Targets $40 Billion In Commercial Real Estate",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkFGQ3dMQ1ZLbUxjRk5VTHBGeVp4N0Q0UFJxeGFWckFmbmx1Q3AxalVPT3JiR3pBUU1PZk1aUUFmTUh0eGhaTnNjMV9reEo4bnVfYllaUDU2Zmp1QThIc3c4RE1xUWFuM09WVkdpdFMzN2NrX200SkgtWHotMkc5aE0xTnZmTmJIYm1EM3RRTU9iMk1OemRDcWNMMzNoVlVDdHZWMF9GYVlJUkdGZkxKSmZNdXMzbnZUWWFfRS0zR19HaTVhY0dGeTZpazJDcC1nbWZFNEdzMXBBUTBaR2cyemJoRVB5UlI3Zmd0MlBZOVhGdlZUbEHSAfsBQVVfeXFMTzhfV0hVeE0teDdLYzBzcTdDc19DcTd4ZzZ6VWh3ZjQ3ZEhRMkpnNmpNNWZ0QXVmLU1kNHgzLThzM0E2NjVJNUNIdmR3SUduY3EzRjhYd1JIYWZlZC1DY3RKbVR1SzBEOURrMXoySGRWTmdqeFgzQWJ2bWFqMWhMNlN1ZkxCaEc0Z0ZHQXp5YW9tVnVGU2s5b3RSMDk4N1I5d1Q4dF9rYjV0ai1tWVF3d2Y1YzdfLUQ5NVJ2MmZDcktuQUlqQmxOTDlLZ19RMXJKMnhMSUZxNm5QbDJpQmFzZEpqWWozSmYxNkRMRmNpSWNmdERCWEtacTd3Qkk?oc=5",
-    "source": "Simply Wall St"
-   },
-   {
-    "text": "San Antonio office complex gets new owner seven months after foreclosure auction",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXRSY3hqZ0UzeEtuUGdhMzQxQzdpSGZua3BfRURHNzY2dTJCTXJ1MlpDeVdUalFDemRrNTZveVhublFtdjJTVGxGeTRCakktRk4xR1ZsN1k5Z3FIWlA2emg1NUdVYmxjZmhoQnIwQ1RIbmEyMGZuc1dDODBGZ1VjcWljSjM3V2FCSWI5aTNXMW9OUjBleXV0RUN3NjltT0JfQUJ5YmxHNnU1VjV5WGhBUw?oc=5",
-    "source": "San Antonio Express-News"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 91, Jupiter 73, San Antonio 61."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "New York investor buys Hyatt Regency to become largest owner of San Francisco hotels",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXBBLWVib3ltUGl6M1FSSHRUR2RMMGpRLTJTeFlzcm5LVW0ydUY2aWdCT3JraWRxMXAtTWlVaUtoTmRxbWFrZnowRmpPaF93bmFtQ0EwVjJVRERzOGsxelduVEFNWlJnX19IeTNkY1hZQWtyaFhxVHVYbkVPdTl4UkhUaGtMRFA2Yjh2WERtWGZzRkNqaXh4TGZPQ04wZlR0OUxOcXJzX29VbWxCdmRTcA?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "Grand Hyatt Los Cabos Resort, Golf & Spa Opens in Mexico as Brand Makes Its Debut in Los Cabos",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpEZS1ZRGdUeG5vV3FJRnp0U2lKVmczSS1xdWxEdm4tX2FfOUJlNmxzaFo3bC1XUGJwdUxuME92bU0tSmFDZV9CQ0l0Q2dqaVB5R1RZUmVJNWEtVWdpTk9Xd3V6MzlnMkozOE9aLUJYTUpCaEZOM0V3ZEtUMXY3b09R?oc=5",
-    "source": "Hotelier Buzz"
-   }
-  ],
-  "world": [
-   {
-    "text": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xtOWpKekNWbFhKcGVGXzNhZ0V2a3dPMzdMTVV4dVJ6TGdWcDRVVFB0VlFMejhMSjM0eGFHYU5QVC1jbS1falNiX0xCUmlaT3RNX0hncTdqNnkzT1ZBTXFteUdvcWF1OHZYRzhzUDk4emxEbm16WkNVSnhzUktGVVpmNGtDNGJmamZTMzVR?oc=5",
-    "source": "The New York Times"
-   },
-   {
-    "text": "Dune apologises for costume designer's comments after China premiere cancelled",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "Investor Focus: Bank of England Wrongfoots Markets, UK Stocks in 2027, and Why One Fund Manager Sold Nvidia",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNBZWJ6dDBuN2dGZjlIc3d3cWVEZ05oQ25QM2FUcUdqVXUzUXZnZFg3SC0yWWRMRDB0dEE4OUgzTmtfLXF0YThnc1R3?oc=5",
-    "source": "Morningstar"
-   }
+  "bullets": [
+    {
+      "category": "Hospitality real estate",
+      "headline": "Grand Hyatt opens its first Los Cabos resort",
+      "why": "A new luxury brand entry adds upscale supply in Los Cabos, one of Hesperus Group's core Mexico markets.",
+      "source": "Hotelier Buzz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpEZS1ZRGdUeG5vV3FJRnp0U2lKVmczSS1xdWxEdm4tX2FfOUJlNmxzaFo3bC1XUGJwdUxuME92bU0tSmFDZV9CQ0l0Q2dqaVB5R1RZUmVJNWEtVWdpTk9Xd3V6MzlnMkozOE9aLUJYTUpCaEZOM0V3ZEtUMXY3b09R?oc=5",
+      "image": null,
+      "candidate_id": 3
+    },
+    {
+      "category": "Hospitality real estate",
+      "headline": "Playboy completes Miami Beach hotel acquisition, amends credit agreement",
+      "why": "A closed hotel deal in Miami Beach is a fresh pricing and financing signal for a core market.",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1UxSWxTVUdmYzJUYmhqMlJMMFNTbmFUZ0tGdnpoLUxMSzRaNXJzMm5qd29la2x0R2JOaG1tN29sV3F5dm9XYlRZNWpGMWotTVZrc0N2eFBoa2k3TmZyMlkwU1B4U204dURHZzZqWWtjRDdpaGw3U2w4VnJmTHJlUHhSc2lFWXNJeU5IeVV0LVdxOE1TYi1pcWNlYVNrdzFQallDbEdyR2s4VUVVTnA1OEdGQXJYVWpkSHJsNXpySk11bkhZbFA0TTlQTQ?oc=5",
+      "image": null,
+      "candidate_id": 13
+    },
+    {
+      "category": "Commercial real estate",
+      "headline": "Brookfield targets $40 billion in commercial real estate",
+      "why": "A large institutional push into commercial real estate points to more capital competing for assets, including hotels.",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkFGQ3dMQ1ZLbUxjRk5VTHBGeVp4N0Q0UFJxeGFWckFmbmx1Q3AxalVPT3JiR3pBUU1PZk1aUUFmTUh0eGhaTnNjMV9reEo4bnVfYllaUDU2Zmp1QThIc3c4RE1xUWFuM09WVkdpdFMzN2NrX200SkgtWHotMkc5aE0xTnZmTmJIYm1EM3RRTU9iMk1OemRDcWNMMzNoVlVDdHZWMF9GYVlJUkdGZkxKSmZNdXMzbnZUWWFfRS0zR19HaTVhY0dGeTZpazJDcC1nbWZFNEdzMXBBUTBaR2cyemJoRVB5UlI3Zmd0MlBZOVhGdlZUbEHSAfsBQVVfeXFMTzhfV0hVeE0teDdLYzBzcTdDc19DcTd4ZzZ6VWh3ZjQ3ZEhRMkpnNmpNNWZ0QXVmLU1kNHgzLThzM0E2NjVJNUNIdmR3SUduY3EzRjhYd1JIYWZlZC1DY3RKbVR1SzBEOURrMXoySGRWTmdqeFgzQWJ2bWFqMWhMNlN1ZkxCaEc0Z0ZHQXp5YW9tVnVGU2s5b3RSMDk4N1I5d1Q4dF9rYjV0ai1tWVF3d2Y1YzdfLUQ5NVJ2MmZDcktuQUlqQmxOTDlLZ19RMXJKMnhMSUZxNm5QbDJpQmFzZEpqWWozSmYxNkRMRmNpSWNmdERCWEtacTd3Qkk?oc=5",
+      "image": null,
+      "candidate_id": 17
+    },
+    {
+      "category": "Commercial real estate",
+      "headline": "Queens commercial property with long Northern Boulevard frontage trades",
+      "why": "A completed New York trade gives a read on local investor appetite in a core market.",
+      "source": "Connect CRE",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmM0QkRSdmkwaGpBWHltRVczSTFScVdhckJ5bnI0X2pTV3ROU0RvZnp1VVlILUhBbkY2S0g4T05aZndaTFM1eGlhOFZoLUVDcS1OVnItcVRQQVJDQTFtN1BUS0pHUG9YQmlqX0FLekVPQTlaMlR3a2U4eUdhM1JPTHE3WEdGQ2hEa05QemNJanlheDNHenN6QnJ1MHJDbDVncEk4YWExYTNtT21TclVEcDUwazRTQQ?oc=5",
+      "image": null,
+      "candidate_id": 26
+    },
+    {
+      "category": "U.S. news",
+      "headline": "Trump says he would like to fire Fed governor Lisa Cook",
+      "why": "Pressure on Fed independence can move rate expectations, with the 10-year Treasury already at 4.99%.",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+      "image": null,
+      "candidate_id": 31
+    },
+    {
+      "category": "U.S. news",
+      "headline": "Homebuyers face historically low housing affordability",
+      "why": "With 30-year mortgage rates at 7.15%, high borrowing costs continue to weigh on consumers and real estate values.",
+      "source": "The Hill",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDBObmlzbVhhSmpNbUVqdjFyMnh3VS1ya2dhcXJMLVlzQ2tYamI2dWEwVmp2ZWZyQ1BMeC1JbUVhU0JBS014dHkzb2IwalhEOWFURG1JLUs2SklXM1B6SnU1NGN4RHhXbG1DVFR3U2JIU1JocHpveWI0bDh4TmtRQzFvRG9rS2lvOGhMdFJLU1NJaHE4OFN5SkdmTVpUWnJQcXN6T2VWSE9Nck5hWGNr0gG0AUFVX3lxTFBid20zSGszclVhSHp0a0MyR0ZOV0dtOGxQS1JPTW1fbjBReDRsRjlEMF9LUWlFbXFxRGFRT05NcFNuYnh2bFhPMzgzZWFidkxUYzZKU1p6bDlDWW1fZ2ZSdWltRHgyVFlKZmZiQ3BxVXVmSHBfRlNETl9NX1JlMGFHWTZBWVBZcDJsR2JxRVl3WnpmNHdqV2gxT3hhTmtjVHBnemM3ZnhwZUxPajgwXzg1b2hFcQ?oc=5",
+      "image": null,
+      "candidate_id": 34
+    },
+    {
+      "category": "Global news",
+      "headline": "Oil prices rise as Iran targets Hormuz ship-to-ship transfers",
+      "why": "Higher oil prices feed into fuel, airfare and inflation, which is already running at 3.73% in the U.S.",
+      "source": "WANA News Agency",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUF4Q1RkaWlvSXZnU2FiZ3lKcmU4OXJiZE9XMllvSFJzTGo1MEt0NDhXUFhUSzZpUHRNY2ZiTmlvaU03LTBreGVJeWdNVzZZQXFWaThqc0ZmTGxveFVXd1ZsbmhqQ21HeTdxRVoyUElMb0E4SHVZZWt2Z3JrNURlX0RWNEpKTEJLaUNYYnl2T2hpenNRQUh5Y2pR?oc=5",
+      "image": null,
+      "candidate_id": 48
+    },
+    {
+      "category": "Global news",
+      "headline": "Tulum's barefoot-luxury tourism boom has gone bust",
+      "why": "A cooling Mexican luxury resort market is a warning sign for demand in Hesperus Group's Mexico projects.",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
+      "candidate_id": 53
+    }
   ]
- }
 }
