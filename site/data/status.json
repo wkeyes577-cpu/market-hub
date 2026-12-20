@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:59:15+00:00",
+ "updated": "2026-12-20T12:00:46+00:00",
  "sections": [
   {
    "section": "news",
@@ -16,8 +16,8 @@
     },
     {
      "source": "Hotel Management",
-     "ok": true,
-     "detail": "5 items"
+     "ok": false,
+     "detail": "403 Client Error: Forbidden for url: https://www.hotelmanagement.net/rss.xml"
     },
     {
      "source": "Lodging Magazine",
@@ -32,12 +32,12 @@
     {
      "source": "Google News: Austin, TX",
      "ok": true,
-     "detail": "59 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: Austin, TX",
      "ok": true,
-     "detail": "8 items"
+     "detail": "6 items"
     },
     {
      "source": "Google News: San Antonio, TX",
@@ -47,12 +47,12 @@
     {
      "source": "Deal news: San Antonio, TX",
      "ok": true,
-     "detail": "17 items"
+     "detail": "16 items"
     },
     {
      "source": "Google News: New York, NY",
      "ok": true,
-     "detail": "55 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: New York, NY",
@@ -67,22 +67,22 @@
     {
      "source": "Deal news: Washington, DC",
      "ok": true,
-     "detail": "12 items"
+     "detail": "11 items"
     },
     {
      "source": "Google News: Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "57 items"
+     "detail": "59 items"
     },
     {
      "source": "Deal news: Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "16 items"
+     "detail": "19 items"
     },
     {
      "source": "Google News: Jupiter, FL",
      "ok": true,
-     "detail": "25 items"
+     "detail": "27 items"
     },
     {
      "source": "Deal news: Jupiter, FL",
@@ -92,12 +92,12 @@
     {
      "source": "Google News: Taos, NM",
      "ok": true,
-     "detail": "16 items"
+     "detail": "18 items"
     },
     {
      "source": "Deal news: Taos, NM",
      "ok": true,
-     "detail": "2 items"
+     "detail": "0 items"
     },
     {
      "source": "Google News: Huntsville, AL",
@@ -112,7 +112,7 @@
     {
      "source": "Google News: Los Cabos, Mexico",
      "ok": true,
-     "detail": "43 items"
+     "detail": "45 items"
     },
     {
      "source": "Deal news: Los Cabos, Mexico",
@@ -132,7 +132,7 @@
     {
      "source": "Google News: Scottsdale, AZ",
      "ok": true,
-     "detail": "44 items"
+     "detail": "49 items"
     },
     {
      "source": "Deal news: Scottsdale, AZ",
@@ -152,22 +152,22 @@
     {
      "source": "Google News: Charleston, SC",
      "ok": true,
-     "detail": "59 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: Charleston, SC",
      "ok": true,
-     "detail": "3 items"
+     "detail": "2 items"
     },
     {
      "source": "Google News: Aspen, CO",
      "ok": true,
-     "detail": "60 items"
+     "detail": "54 items"
     },
     {
      "source": "Deal news: Aspen, CO",
      "ok": true,
-     "detail": "4 items"
+     "detail": "3 items"
     },
     {
      "source": "Google News: Marriott International",
@@ -202,7 +202,7 @@
     {
      "source": "Google News: Accor",
      "ok": true,
-     "detail": "56 items"
+     "detail": "58 items"
     },
     {
      "source": "Google News: Four Seasons",
@@ -222,7 +222,7 @@
     {
      "source": "Google News: Montage",
      "ok": true,
-     "detail": "9 items"
+     "detail": "8 items"
     },
     {
      "source": "Google News: Aman",
@@ -232,7 +232,7 @@
     {
      "source": "Google News: 1 Hotels",
      "ok": true,
-     "detail": "23 items"
+     "detail": "18 items"
     }
    ]
   },
@@ -242,7 +242,7 @@
     {
      "source": "Google News: U.S.",
      "ok": true,
-     "detail": "57 items"
+     "detail": "60 items"
     },
     {
      "source": "NPR News",
@@ -267,17 +267,17 @@
     {
      "source": "BBC World",
      "ok": true,
-     "detail": "22 items"
+     "detail": "24 items"
     },
     {
      "source": "Google News: global markets",
      "ok": true,
-     "detail": "60 items"
+     "detail": "50 items"
     },
     {
      "source": "BBC Business",
      "ok": true,
-     "detail": "38 items"
+     "detail": "37 items"
     },
     {
      "source": "Google News: Mexico",
@@ -452,17 +452,17 @@
     {
      "source": "Google News: CRE deals",
      "ok": true,
-     "detail": "58 items"
+     "detail": "59 items"
     },
     {
      "source": "Google News: CRE lending",
      "ok": true,
-     "detail": "13 items"
+     "detail": "9 items"
     },
     {
      "source": "Google News: CRE sectors",
      "ok": true,
-     "detail": "57 items"
+     "detail": "50 items"
     }
    ]
   },
@@ -567,32 +567,32 @@
     {
      "source": "SeatGeek Austin, TX",
      "ok": true,
-     "detail": "660"
+     "detail": "659"
     },
     {
      "source": "SeatGeek San Antonio, TX",
      "ok": true,
-     "detail": "420"
+     "detail": "413"
     },
     {
      "source": "SeatGeek New York, NY",
      "ok": true,
-     "detail": "6646"
+     "detail": "6539"
     },
     {
      "source": "SeatGeek Washington, DC",
      "ok": true,
-     "detail": "1459"
+     "detail": "1427"
     },
     {
      "source": "SeatGeek Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "445"
+     "detail": "436"
     },
     {
      "source": "SeatGeek Jupiter, FL",
      "ok": true,
-     "detail": "324"
+     "detail": "337"
     },
     {
      "source": "SeatGeek Taos, NM",
@@ -602,7 +602,7 @@
     {
      "source": "SeatGeek Huntsville, AL",
      "ok": true,
-     "detail": "132"
+     "detail": "137"
     },
     {
      "source": "SeatGeek Los Cabos, Mexico",
@@ -617,22 +617,22 @@
     {
      "source": "SeatGeek Scottsdale, AZ",
      "ok": true,
-     "detail": "1460"
+     "detail": "1429"
     },
     {
      "source": "SeatGeek Nashville, TN",
      "ok": true,
-     "detail": "789"
+     "detail": "769"
     },
     {
      "source": "SeatGeek Charleston, SC",
      "ok": true,
-     "detail": "275"
+     "detail": "267"
     },
     {
      "source": "SeatGeek Aspen, CO",
      "ok": true,
-     "detail": "84"
+     "detail": "85"
     },
     {
      "source": "National Hurricane Center",
