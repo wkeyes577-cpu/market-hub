@@ -1,143 +1,152 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20T12:11:06Z",
-  "generator": "claude",
-  "bulletins": {
-    "world": [
-      {
-        "text": "Oil, U.S. GDP and inflation data are set to drive markets next week.",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmRXaHFiOXNGQ05OX1NoejRSNjNPWUNMMm9zRUFRNzJxb3Z2RkdUa0d2T1pVRDRqNVM0ZzRYbzRnR1A4QnByZVhyX0ZVRUNGNDYtc3NPSjRVQzBpNWMxV25Ubnd0Mlg3T2t1ZGs1ZEFKbGV1TUQ5cTZxVWlMZDJ5aWZrd2FxZ2hBRmM2dDdudmt3NktqZFVKSEZfOEEyTUF3bUVNT01VVGZWRVY5YzI4cE9vaFJFQUNNN1BsZ29hNTc5YS04T3lGS1JUakljc0UtM2swRW9ZREJFdWR0WmpvTDJjVdIB6gFBVV95cUxOWDhpNnhmc0Y5elRzS0IyME0wZWNkQzRPeUdnRXZUZDBlVmdRakdzZl9KSVI5Y25Tck00bHhZcVZhdDVCb1o4djg0Zi0tSHZjUTJLT2JoaHhUOWtQaUpISmVRd21zSjVWZ0hkSmNYblZuWWhQVUxoTXYxd0FOd2ZlZHRpSGx6eDRodS1NVUVOMWVsRThFeXY5eDk0OVdINWdqa2pEd2hZLWNkR3Z6WU80TzZ6eUdBS1p4bV8wVHJLdnRBSGJGN1hESFVwYjRNU1AwQTJrYVBMME9hZ0FtZzlsdmNGNFlveVR2WkE?oc=5",
-        "source": "BusinessLine"
-      },
-      {
-        "text": "A Kremlin insider says Putin sees Europe as a party to the war.",
-        "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWVJyLUlNV0ltcFpJUVUtVkJoczNuQjBuSld5a2xsR3V0bHIzQXF0RUVNZ0k5ZkF3clF1STY0T2g1MHYwTVN0WEEyZjNZSUEtWmhSOE1NYS1fMWJkdi00LV9EdmZJUnJpcEIyQThQOW5NX0RYemVzaURUczBnaUNkS0hIWmVnVVVPelJVeGJRZlU4VkJ6Ym9SSDJfQ3N0X0NjdkgwMExMbzFzU0ZXc0lSZHNXS1JhZVlTVXpTWjhqSlJXU1pPQ09LR29TWXg5VTk3bUd5MW9ZWm4tTTdSeTlUSTQ4UnRJTTNJTFZSWnNCcVNWOXEzdlVyeVFaSkxUNnRZM1FtV0ZDOWpCSWhoXzg2UWQ5bzAyVmQ4VTgxalZacFFDUkdISVE?oc=5",
-        "source": "Euromaidan Press"
-      }
-    ],
-    "hosp": [
-      {
-        "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-      },
-      {
-        "text": "A New York investor buys the Hyatt Regency to become San Francisco's largest hotel owner.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXBBLWVib3ltUGl6M1FSSHRUR2RMMGpRLTJTeFlzcm5LVW0ydUY2aWdCT3JraWRxMXAtTWlVaUtoTmRxbWFrZnowRmpPaF93bmFtQ0EwVjJVRERzOGsxelduVEFNWlJnX19IeTNkY1hZQWtyaFhxVHVYbkVPdTl4UkhUaGtMRFA2Yjh2WERtWGZzRkNqaXh4TGZPQ04wZlR0OUxOcXJzX29VbWxCdmRTcA?oc=5",
-        "source": "The Business Journals"
-      },
-      {
-        "text": "Luxury hotel pipeline (Q3 2026): 108 projects. Up 14% by projects and 19% by rooms year over year; record high."
-      }
-    ],
-    "cre": [
-      {
-        "text": "Blackstone launches a $244M foreclosure on Chelsea's Terminal Warehouse.",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM21EVlhhYXRhM2xlOVp4ZGo3RzRRUjFNNDZtUkRjbUwwektWSnItN01XM29GTkV1ekhnSUpqRHBxRGFRSDlPUnVBMWE1cTRtdjlURTBQcGdhbmRsNTU4SjFpOUhXYUZPVlJ3NXhkb0x3QU1lWXlhV2toYUE5U3FNVzZwNGdUdk95YW44QXJLXzlvdmhtblhLdVVLNFlybGlCV0dTTEIybndndDg?oc=5",
-        "source": "Yahoo Finance"
-      },
-      {
-        "text": "Banks tightening CRE lending standards: 8.8 net %, up 20.1 pts from last quarter."
-      },
-      {
-        "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-      }
-    ],
-    "economy": [
-      {
-        "text": "10-year Treasury yield: 4.99%, up 6 bp this week."
-      },
-      {
-        "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-      },
-      {
-        "text": "CPI, headline: 3.73%, up 0.02 pp from last month; unemployment 4.00%."
-      }
-    ],
-    "emerging": [
-      {
-        "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-      }
-    ],
-    "experiences": [
-      {
-        "text": "Highest experiences scores: New York 95, Jupiter 77, San Antonio 63."
-      },
-      {
-        "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-      }
-    ]
+ "date": "2026-12-21",
+ "generated": "2026-12-21T12:10:33+00:00",
+ "generator": "ranked headlines (AI brief pending)",
+ "bullets": [
+  {
+   "category": "Hospitality real estate",
+   "headline": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
+   "why": "",
+   "source": "La Revue des Hôtels",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
+   "image": null,
+   "candidate_id": 1
   },
-  "bullets": [
-    {
-      "category": "Hospitality real estate",
-      "headline": "Playboy buys Miami Beach's Freehand hotel for a private members' club",
-      "why": "A core-market hotel leaving the room supply for club use shows how Miami Beach assets are being repositioned toward high-end membership models.",
-      "source": "La Revue des Hôtels",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
-      "image": null,
-      "candidate_id": 2
-    },
-    {
-      "category": "Hospitality real estate",
-      "headline": "Grand Hyatt opens its first Los Cabos resort, luxury and all-inclusive",
-      "why": "New branded luxury supply in Los Cabos, a Hesperus core market, adds direct competition for upscale guests there.",
-      "source": "Travel Pulse",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUFWMzE5Q0xqeXotekJTa1RSTEZwdjdGV2JubC15eFVkUFBJOW9mVUNqZlZTU1p5MFhyaE9CSlktSWxzR05MVEpYZlFiemlFVF8xZmpQMjJrMmFiM2dCbGtfNlBmWDdUUmgxeHAxT0lubGtNRU5vbm5BTXdKRWlUMW9hcmNXdUNGalFHb2hWREdyaEpXdDJ0blBtd1BIbUhBQmhOUU5talgtc2t3Rlh6M3FITDFuSkRGak5kWmVWVQ?oc=5",
-      "image": null,
-      "candidate_id": 10
-    },
-    {
-      "category": "Commercial real estate",
-      "headline": "Blackstone launches $244M foreclosure on Chelsea's Terminal Warehouse",
-      "why": "A large lender foreclosure in Manhattan signals continued distress and possible buying openings in New York commercial property.",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM21EVlhhYXRhM2xlOVp4ZGo3RzRRUjFNNDZtUkRjbUwwektWSnItN01XM29GTkV1ekhnSUpqRHBxRGFRSDlPUnVBMWE1cTRtdjlURTBQcGdhbmRsNTU4SjFpOUhXYUZPVlJ3NXhkb0x3QU1lWXlhV2toYUE5U3FNVzZwNGdUdk95YW44QXJLXzlvdmhtblhLdVVLNFlybGlCV0dTTEIybndndDg?oc=5",
-      "image": null,
-      "candidate_id": 25
-    },
-    {
-      "category": "Commercial real estate",
-      "headline": "Office building near Cincinnati's CVG airport sells for $24M",
-      "why": "Office trades are still clearing in airport submarkets, a useful read on pricing while banks keep tightening CRE lending.",
-      "source": "WKRC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHBUcTA5YnZQSGdEV1NteVpsZGc1Wk14eEJkbGc2NTNjTHloeHNBb3J5OGRmem5xVkJSWTlUMHlibTl3emVVR1piUUFfcDR0aUoxYWZNSVR5VTNaQ0ZLR2VWVU5DZWRUaG5TeUE1c1E5NmpfdzkwM2lwamVvRThHdlNHazdZNldxdF9EajF2cWhtVC1malBNYkZXOEVua1k2TzMtd3RnRHpNaXBhWEw2ZmlLRWRpMTJjUkUyRw?oc=5",
-      "image": null,
-      "candidate_id": 19
-    },
-    {
-      "category": "U.S. news",
-      "headline": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
-      "why": "Higher delivery costs and job losses in New York would weigh on local spending and operating costs in a core market.",
-      "source": "NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5",
-      "image": null,
-      "candidate_id": 35
-    },
-    {
-      "category": "U.S. news",
-      "headline": "Senate ends its year without passing the defense bill",
-      "why": "Unfinished federal business carries into 2027, adding policy uncertainty for Washington DC and the broader economy.",
-      "source": "Politico",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JM29YU0w4X1NZQWJqaGJJXzA1azJIZ2ZPalZoRUw1SFVsVnF1aEhJNGdOYXE1aU1NN1Azc2JOX0hDaU4zc1VEN0QzTWZrSFVDakVsNnlhR2tvUFBrVjNPTUlwY0JNU1JkcVd2S3JCaTJTZ3dPOWdLUXl4Y2ZZZw?oc=5",
-      "image": null,
-      "candidate_id": 40
-    },
-    {
-      "category": "Global news",
-      "headline": "More U.S.-Iran fighting lifts oil prices and U.S. gas costs",
-      "why": "Higher fuel prices raise travel costs and can soften drive-to leisure demand, while the 10-year Treasury sits at 4.99%.",
-      "source": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
-      "image": null,
-      "candidate_id": 52
-    },
-    {
-      "category": "Global news",
-      "headline": "Visitors are leaving Tulum as Mexico's resort town slumps",
-      "why": "A demand slowdown in a Mexican resort town is an early warning for Mexico's other leisure markets, including Los Cabos and Puerto Escondido.",
-      "source": "Around Prague",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkpCSDB5Y0dwM3JoTUxyMDBqUE02emxwUTZIM21hckwwc0JBYTZXa1F6YlJBY2tZaTBSQW5lNmlzSjNlbzZNRnN5LUt1Qk5UaEVyektQZjQtWE5LV0VsQWNXWjhrWE9nUlRYQXZQWnZmMjVEaVYycXphOXVVRVYzMy1SYmdMNkt2UDE3UzhJM1I5aTZ5OTU4TkdiZFJHR3ZmRVVVd1FGOHpOV2l4WXVTaEFzNA?oc=5",
-      "image": null,
-      "candidate_id": 53
-    }
+  {
+   "category": "Hospitality real estate",
+   "headline": "All-inclusive, shaman’s ritual and all: the Grand Hyatt Los Cabos hotel opens in Mexico from 635 dollars",
+   "why": "",
+   "source": "La Revue des Hôtels",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakxkQWl3V09na1ZWZG1GTzBFcjZyY2NCLVpJc2hBemlWVElaSGtoQWlwNFNLVHBjdThkTUhqcHk5UGYyZUlxZ21felU5SFhiX0lwNTBpLTFyNm1HeFJJTUVtYWlLV05xYUVsRDVuRDlWYXI5YUxWbkJZWjJ6YU1NOVdwSTgtNzg?oc=5",
+   "image": null,
+   "candidate_id": 2
+  },
+  {
+   "category": "Commercial real estate",
+   "headline": "Retail real estate: From occupancy rates to maximizing commercial efficiency.",
+   "why": "",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1hFZnFjcFRTOUNzVE00MW1lenRoY05RNTlFMVlEOGNQSUlrX1BKS3BFOEF6UmcyYVM4R18ySWxpaU43eU55MjBtVTBwcHVkV3FLX1ZzeUJUa053UEpTTXVEc0t4V1JZcV9WcXZEZHNNcmFGM1pOQnZOSWFwVU9fOEQ1NlZVWVRpWEZYUkplUTM1eU83enJkTGt0Vmg?oc=5",
+   "image": null,
+   "candidate_id": 16
+  },
+  {
+   "category": "Commercial real estate",
+   "headline": "HUD should probe $2B Chelsea public housing rebuild, former state senator says",
+   "why": "",
+   "source": "Crain's New York Business",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzhOSnBpZml3bHkyVkF0MHF5MXd4Y25BSko1ZDR0UzhTRHJuRUdsd0p6MHJSQW1ITzNCcWFVX3BDLXNpRXhvdlZuYWlQTzJRUUc2MUV2Zmk3bXJ4YXU4UmdBTmpyLXJDaGlsTnpCdmh0Z1lPSnB5dmV4SG9acGFZakNpNHdTSi1nN3hzVTBfbmd3NXdSUDVjQ2V0N1FseFEt?oc=5",
+   "image": null,
+   "candidate_id": 17
+  },
+  {
+   "category": "U.S. news",
+   "headline": "Stocks post gains as investors weigh AI, inflation risks",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "image": null,
+   "candidate_id": 28
+  },
+  {
+   "category": "U.S. news",
+   "headline": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "why": "",
+   "source": "NPR",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "image": null,
+   "candidate_id": 29
+  },
+  {
+   "category": "Global news",
+   "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
+   "why": "",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjNwRHdvUnVNMkE5ZXBzUlBSb2hCSWRqTWYtMHI0NkZqc1pHYnZ3a0E1MjZHUzlKY01mOHNCWFJUNFYyQmhWd1VYRGJKaU12X0ZCaFJEOHM4WWVWa19KVkE1NkpYODNjUVZGY3Q4SDNFOG1pWFNZdTZfaVdoaTAwS2VhZm1jRjB0NVB6clVreUV1ZmM5RnowcUdiQVZkVm82R2tQY0VIdnBubks1djZJdUxFaTVFZ9IBuwFBVV95cUxPOElKaHVkS0gwNnB1VHJ6cDZCd3p0VWxjWE1ZdTBvMkZmMFBnYkxnWVZadzhjdEZJMldkNkZvM3dwNU1oR3RQdmNqdUlUMnRtTmxOSG5WUXp6dG44UFprSDdTVmQ5eEZrMVRNNGFnMjVRQWZWYXZxU2FNMW9CdEhfdlZqc0V1N1ByUnFvdEkyV09ZVDRmTzNUSm9RNy03a0RmSEhQd3pCbmFLQWJPbk1zbktnRXdBaUhwcnY0?oc=5",
+   "image": null,
+   "candidate_id": 43
+  },
+  {
+   "category": "Global news",
+   "headline": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "image": null,
+   "candidate_id": 44
+  }
+ ],
+ "bulletins": {
+  "economy": [
+   {
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+   },
+   {
+    "text": "10-year Treasury yield: 4.99%, up 6 bp this week."
+   },
+   {
+    "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "Partners Real Estate nabs multifamily team led by Heavy Hitter from CBRE",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0NYblFTbURBT2J6elRkdHgxRXhnOHhqRXYxbHJPbHpXLVZsdFBiTEY4NFVfMEF2S3UybjFORXk3RXhpTnplcUtwdmJMQnZaWG54azIyOWs5R2V2Qm9GbFFHUlRpZmJlTGlJdHlrZENTNTFiU0NpV25BRjY3bFcyNld4X1ZiNUZNSGlVaHZib1p0bFRqajBCWG5RTjJoNDJHUi1sdk1ZQ1U0Zw?oc=5",
+    "source": "The Business Journals"
+   },
+   {
+    "text": "Blackstone's BXMT Launches Foreclosure on $2 Billion Manhattan Office Project That Remains Nearly Empty",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZmdpTTJKc3AxVzlOZkdxYm9SQkd3MG1HWXNuR2syYXM3RVQ0MXAwaFQ3ZnN4YVVyQlE5d1AyRm96bU1GQlg5QTlPVnJHekZzTURDSzZKeGt2cnZYTThkRVdOZ3NrcEhQRTI1aFZCVno0Q0ZjNnc?oc=5",
+    "source": "finance.biggo.com"
+   },
+   {
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Highest experiences scores: New York 93, Jupiter 80, San Antonio 63."
+   },
+   {
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
+    "source": "La Revue des Hôtels"
+   },
+   {
+    "text": "Faena Commons Miami Beach, Florida: Collins Avenue",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPTEEyWjU4dnp2bDV1NXRNbVZqQ2xjS3FhT2paeEJxRjMwWVZIQUFyT0szbmdXY1BucGF4eThWMXJGYzBmamJ6UGxycFhxbnBSZkJNZ0tSMTc5T0tsX0xUWVV2T1AwOERj?oc=5",
+    "source": "e-architect"
+   }
+  ],
+  "world": [
+   {
+    "text": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+    "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+    "source": "NPR"
+   },
+   {
+    "text": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjNwRHdvUnVNMkE5ZXBzUlBSb2hCSWRqTWYtMHI0NkZqc1pHYnZ3a0E1MjZHUzlKY01mOHNCWFJUNFYyQmhWd1VYRGJKaU12X0ZCaFJEOHM4WWVWa19KVkE1NkpYODNjUVZGY3Q4SDNFOG1pWFNZdTZfaVdoaTAwS2VhZm1jRjB0NVB6clVreUV1ZmM5RnowcUdiQVZkVm82R2tQY0VIdnBubks1djZJdUxFaTVFZ9IBuwFBVV95cUxPOElKaHVkS0gwNnB1VHJ6cDZCd3p0VWxjWE1ZdTBvMkZmMFBnYkxnWVZadzhjdEZJMldkNkZvM3dwNU1oR3RQdmNqdUlUMnRtTmxOSG5WUXp6dG44UFprSDdTVmQ5eEZrMVRNNGFnMjVRQWZWYXZxU2FNMW9CdEhfdlZqc0V1N1ByUnFvdEkyV09ZVDRmTzNUSm9RNy03a0RmSEhQd3pCbmFLQWJPbk1zbktnRXdBaUhwcnY0?oc=5",
+    "source": "Crude Oil Prices Today | OilPrice.com"
+   }
   ]
+ }
 }
