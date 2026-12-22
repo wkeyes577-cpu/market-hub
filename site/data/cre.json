@@ -1024,222 +1024,222 @@
    "unit": "$",
    "freq": "Daily",
    "latest": {
-    "date": "2026-12-18",
-    "value": 95.96
+    "date": "2026-12-21",
+    "value": 95.44
    },
    "change": {
     "label": "1-week change",
-    "value": 1.16,
+    "value": 0.65,
     "unit": "%"
    },
    "history": [
     [
-     "2025-12-19",
-     88.59
+     "2025-12-22",
+     88.24
     ],
     [
-     "2025-12-29",
-     89.04
+     "2025-12-30",
+     89.22
     ],
     [
-     "2026-01-06",
-     89.37
+     "2026-01-07",
+     88.5
     ],
     [
-     "2026-01-13",
-     90.09
+     "2026-01-14",
+     90.87
     ],
     [
-     "2026-01-21",
-     91.26
+     "2026-01-22",
+     90.36
     ],
     [
-     "2026-01-28",
-     89.46
+     "2026-01-29",
+     90.71
     ],
     [
-     "2026-02-04",
-     90.95
+     "2026-02-05",
+     90.82
     ],
     [
-     "2026-02-11",
-     93.36
+     "2026-02-12",
+     93.25
     ],
     [
-     "2026-02-19",
-     94.17
+     "2026-02-20",
+     94.88
     ],
     [
-     "2026-02-26",
-     95.52
+     "2026-02-27",
+     95.69
     ],
     [
-     "2026-03-05",
-     94.58
+     "2026-03-06",
+     93.55
     ],
     [
-     "2026-03-12",
-     92.01
+     "2026-03-13",
+     92.16
     ],
     [
-     "2026-03-19",
-     91.59
+     "2026-03-20",
+     88.75
     ],
     [
-     "2026-03-26",
-     87.72
+     "2026-03-27",
+     87.0
     ],
     [
-     "2026-04-02",
-     90.23
+     "2026-04-06",
+     90.36
     ],
     [
-     "2026-04-10",
-     92.98
+     "2026-04-13",
+     93.33
     ],
     [
-     "2026-04-17",
-     96.68
+     "2026-04-20",
+     97.03
     ],
     [
-     "2026-04-24",
-     95.3
+     "2026-04-27",
+     94.78
     ],
     [
-     "2026-05-01",
-     96.06
+     "2026-05-04",
+     95.46
     ],
     [
-     "2026-05-08",
-     96.62
+     "2026-05-11",
+     96.69
     ],
     [
-     "2026-05-15",
-     93.91
+     "2026-05-18",
+     95.01
     ],
     [
-     "2026-05-22",
-     96.77
+     "2026-05-26",
+     97.22
     ],
     [
-     "2026-06-01",
-     94.09
+     "2026-06-02",
+     94.52
     ],
     [
-     "2026-06-08",
-     95.47
+     "2026-06-09",
+     97.67
     ],
     [
-     "2026-06-15",
-     97.82
+     "2026-06-16",
+     98.06
     ],
     [
-     "2026-06-23",
-     97.86
+     "2026-06-24",
+     97.01
     ],
     [
-     "2026-06-30",
-     96.43
+     "2026-07-01",
+     96.82
     ],
     [
-     "2026-07-08",
-     96.8
+     "2026-07-09",
+     97.09
     ],
     [
-     "2026-07-15",
-     97.86
+     "2026-07-16",
+     100.07
     ],
     [
-     "2026-07-22",
-     99.02
+     "2026-07-23",
+     98.69
     ],
     [
-     "2026-07-29",
-     100.66
+     "2026-07-30",
+     99.49
     ],
     [
-     "2026-08-05",
-     98.92
+     "2026-08-06",
+     98.04
     ],
     [
-     "2026-08-12",
-     97.31
+     "2026-08-13",
+     98.58
     ],
     [
-     "2026-08-19",
-     98.61
+     "2026-08-20",
+     98.6
     ],
     [
-     "2026-08-26",
-     98.61
+     "2026-08-27",
+     97.65
     ],
     [
-     "2026-09-02",
-     95.78
+     "2026-09-03",
+     96.66
     ],
     [
-     "2026-09-10",
-     94.12
+     "2026-09-11",
+     94.8
     ],
     [
-     "2026-09-17",
-     93.81
+     "2026-09-18",
+     92.91
     ],
     [
-     "2026-09-24",
-     91.17
+     "2026-09-25",
+     90.99
     ],
     [
-     "2026-10-01",
-     89.17
+     "2026-10-02",
+     89.5
     ],
     [
-     "2026-10-08",
-     89.35
+     "2026-10-09",
+     90.65
     ],
     [
-     "2026-10-15",
-     91.44
+     "2026-10-16",
+     91.76
     ],
     [
-     "2026-10-22",
-     92.65
+     "2026-10-23",
+     92.69
     ],
     [
-     "2026-10-29",
-     93.87
+     "2026-10-30",
+     93.94
     ],
     [
-     "2026-11-05",
-     96.23
+     "2026-11-06",
+     95.73
     ],
     [
-     "2026-11-12",
-     96.44
+     "2026-11-13",
+     96.47
     ],
     [
-     "2026-11-19",
-     93.47
+     "2026-11-20",
+     92.56
     ],
     [
-     "2026-11-27",
-     96.24
+     "2026-11-30",
+     95.15
     ],
     [
-     "2026-12-04",
-     96.64
+     "2026-12-07",
+     96.25
     ],
     [
-     "2026-12-11",
-     94.86
+     "2026-12-14",
+     94.82
     ],
     [
-     "2026-12-18",
-     95.96
+     "2026-12-21",
+     95.44
     ],
     [
-     "2026-12-18",
-     95.96
+     "2026-12-21",
+     95.44
     ]
    ],
    "check": {
@@ -1254,37 +1254,353 @@
    "label": "Top CRE stories",
    "items": [
     {
-     "title": "Partners Real Estate nabs multifamily team led by Heavy Hitter from CBRE",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0NYblFTbURBT2J6elRkdHgxRXhnOHhqRXYxbHJPbHpXLVZsdFBiTEY4NFVfMEF2S3UybjFORXk3RXhpTnplcUtwdmJMQnZaWG54azIyOWs5R2V2Qm9GbFFHUlRpZmJlTGlJdHlrZENTNTFiU0NpV25BRjY3bFcyNld4X1ZiNUZNSGlVaHZib1p0bFRqajBCWG5RTjJoNDJHUi1sdk1ZQ1U0Zw?oc=5",
+     "title": "Commercial real estate outlook optimistic for 2027",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-22T12:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Mangaluru: Bhandary Builders expands its commercial real estate portfolio with Iniha Business Centre",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02NmowYjlaSjc0c1V4UVFHX2k3aHZfcjZjei1BRGZNbE1hbjFxTmNZLWZMalp6ZmM0N3RhZ2N5SG5zMzI3WWVMMGV4d012OFZjQURaVEYyQmg0RXlfbTQtYzd6OHM?oc=5",
+     "source": "Daijiworld",
+     "published": "2026-12-22T11:24:10+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Trend Report Announces 2026 Best-in-Class Commercial Real Estate Award Winners",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDZkWVNBMUVWeFlRT0l3NmtvSUNjVWNDWm9zckRlX0pIMHlvTW54bzQ3VjJyajY0NHQ4dDRVZm5ReTVkWGhZLXJqTnN6a3pDNldEZHdhZVhoZEdSWlZPUG9WYk9tZ2s3N0Rwb1ZNRExQaE1mZ3hWRDRXX0RoYTJKMGc5U2RMNGFJaTZxQ3dqS3p1SDBhcklrTU9MQWJoOXZOVHdzZXc4SkZKZFNLWEZ5Zmtn?oc=5",
+     "source": "Real Estate Daily News",
+     "published": "2026-12-22T07:30:34+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "JLL Capital Markets Promotes Alex Staikos As Senior Director",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1NidlRLV25vV3U2MjR2TGlPU3R5aEQ2Y2k4cEw2LUJRcVc5cHZxNllzbUZrbWtjeVhDYkpDVmxNaDA1WlUtMGctenZ4RnVSTlFJRDVMSi0ySTI2RUh2ZHgyd2MzMTNwMzI5V2VNZWN3UGFPYXh1WnhPMS1rZ0RVS2stY2EyeXlCeDJZRXRQSzc4VTFrSV9OTi1UNTZTZDN4dXByN2FVZnhkYnZmQlJVemxR?oc=5",
+     "source": "Realty Plus Magazine",
+     "published": "2026-12-22T07:20:47+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Jeff Sica warns commercial real estate is the b...",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcm9nN3FHcndzOU1oNDA5YWNad055NTNmYUtxUEJDdjZXaXN2UTFyNF90dmRWMExpOUVLSy1Gb3FFSzQ0QmhIb3ZVS1Ntc3BFa2NMMkgwYUtGYXJNZDlpM2RIeUxlMmcwWV9RbWZCX2VKeGtPWGxDRm1Majd0TnNYNWxLMkVJZzVNZ3pIZ2xwQWF2WXo3?oc=5",
+     "source": "Pluang",
+     "published": "2026-12-22T04:24:48+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "The 10 Stories That Shaped Atlanta Commercial Real Estate In 2026",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0JKYXlRWEh2TkhyZU9uT25kV2dCM0JYcnhYbkVCR1lqcVRCMHQtb3htbjExWVpBb3V5RDY2UkVtZGZnWWFMenNzeGp1eUN6RVFYWWVHTUtxWUkxRTlVMVNWYVZKd054bXBlTzZ3VmdkVUZoNU9ZbERlUU51MUx6NUt4YTJka0NtU0hseW9CQmdWQnVlQUV2czV6OGJVOHJhbnpxQ3l3?oc=5",
+     "source": "Bisnow",
+     "published": "2026-12-22T01:57:27+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Minneapolis Office Vacancy Reaches 36.9% in Third Quarter 2026",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ja051dDlVZzZTRV9EWmhudmFzRVlsZWVLS3JNOU4zblpuWldWZHd1azNMMHJWWlJzWHAta1NxdHZEUGRvNl93MXlUVWEtcjU0aDhUSUdNd1M?oc=5",
+     "source": "www.tokenpost.com",
+     "published": "2026-12-22T01:46:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Newmark stock: ENCOR acquisition expands Canadian brokerage",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVZheWpuSHRManRfd0ZkdjFXTWc5emllWTdiYzVDS2NCTXFSTGlnbHhQTDB2eFVUSUpNODgzdEdVVU1jQzN4V2xoR1J2TjRxMzV3Yzl5T0FGd2ZOV2hhMkJLR2NGdDFDbGVMc2dwOTJhX3dod0M1UHk3akhwM043amd1cl9UZG5KMVRVdGpkRERtbUxCTndBQXlNQUFpZFUzc2NXaEJkOUpwTTE0MV95RGtDRkQ2VEp0?oc=5",
+     "source": "AD HOC NEWS",
+     "published": "2026-12-22T01:24:53+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Office market shows signs of recovery in 2026",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQem5WeEZoSlJ1LXFteTNqN1lONl8xOUlPUFBxdWxtZU1FTWxZZUNaYTlfN09tVFF1VzBINzNkTVZlb0hFMWtPc3dhZDI4bHdfTzVyVnVlR2U0SEhBZ0JOSEJfbnpMbTJGcUQ2TElsNGFKOXJyYndmOEs3THpUTm1FYWpYQ1JFU1Jv?oc=5",
+     "source": "Scotsman Guide",
+     "published": "2026-12-21T23:51:44+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "EMPORIO MALLS Strengthens Its Pan-India Brand Presence Across Commercial Real Estate, Retail Infrastructure and Financial Services",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbE1HNFZXN1dNT1pFSzh2WEhVdEoxSTJBNUxnTEFDMVNlLUlwZDkzMTZXVlVpQ2oxcmdvZ3A3TUxCR1FZWlFZTC0wTnJjRENiRjZnUUVpNWloelY4Q3B2czBuZlFvUFM0bGJDLVRLdUJ3ZmRYSEZVRV9fd1RLWUVoQmxaZVJXR1hTNkpiVmszcTZpbmlXSnl1S3N4Ml9HbW5vb1U0Z0NHRjVrZ0FSWERhbmw1cGVSTl8yVjBST3djOGkzNDh2RHl2b1k5X3hzR3Z1M080T3BpZUdhR0VURzJFbTQ1VEZVeFEzV25XMjZQWk0ybG9VeXJNY1pEMzA3YWF4Z21HeGdYbw?oc=5",
+     "source": "Press Trust of India",
+     "published": "2026-12-21T22:56:26+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Billionaire John Paulson Sells Midtown’s Princeton Club for $30M",
+     "link": "https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/",
+     "source": "Commercial Observer",
+     "published": "2026-12-21T22:11:13+00:00",
+     "summary": "John Paulson, a former hedge fund manager, has offloaded the former Princeton Club in Midtown Manhattan for $29.5 million, according to property records. Paulson, best known for profiting off the subprime mortgage collapse in 2007, sold the 10-story property at 15 West 43rd Stree",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Corina Cisneros, Reed Heath team up to bring commercial real estate to eXp agents across New England",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRDh1MUZOVnp0UzUxNGQwVE0zY0pEOFNqUUtsUHlxYm5yVVJUckxMNkxEbUY0WWNucV9XVktJWHJFUl9WXzNzazZNSkNxQUJpQm9ZV1JYbzVUMklDWTMtM2Z6cWF3UUZkRGN4ZVo4d1ByTmNTS082NF91eThURDBXbkJYbGwtRWYzV3hFZS1VcXdBODMwdzlxVEtRRjh4NFJISlg3WERlN09KNWZRTlN6YWpZUTBBXzlwNmxESlZ6NVhvZnNrb1lFc1ZfdUJ3bEd1V1lBRVRoclZTTDc2OWlla3pONEVYY2dWbndCNW5QZDNKWlVSVWJZRUVQX3BfbTJOZ1otM0R6amFVUQ?oc=5",
+     "source": "The Laconia Daily Sun",
+     "published": "2026-12-21T22:05:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Fort Worth Outpacing Dallas in Apartments",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmYwSF9xWXo0Q09SVWpHXzVVd1ZtdGdrN3pnUUQ2clo4dFNWZF9iRDJYNmlEdEdxQXVVLVRfWnpEQkdNMFNFRHhtYzlXZWUzLWFVUk9ZZHRmbmI1UkgwXzNXU01ONmdRUUc0VTNWSDZRX2lHTDRqVHFSaFZNMVJVUmRFMmtVTWo2NTlKVkEwOFA0ZDB2c2RBR2ZQRU1xQS1mdmR1X1VndG1WSW1IZVdTWGV4RHJkQQ?oc=5",
+     "source": "D Magazine",
+     "published": "2026-12-21T22:01:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca",
+     "link": "https://commercialobserver.com/2026/12/bh-group-pebb-enterprises-office-depot-hq-boca-raton/",
+     "source": "Commercial Observer",
+     "published": "2026-12-21T22:00:23+00:00",
+     "summary": "BH Group and Ian Weiner’s Pebb Enterprises obtained a $22.5 million loan to build two retail buildings as part of the redevelopment of Office Depot’s headquarters in Boca Raton, Fla. Barnett Capital provided the construction debt for the retail component, which will total about 2",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "City Realty Group Talks Rethinking Retail Spaces: How Commercial Real Estate Can Strengthen Local Business Districts",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeE1kR3puN0NISzBaQXpvV1pyd0NlWmxTX1NHeXpGajRzM3FIS0JpSVlRcHFsRDRUWFFmZjFZS1d0VnlTQTRZM25rTVdJY1FMMXBya1NJMFRpRTFrQS1RaWdTUnEwMG9vWVgweEJvelp6WUw1b3h1cUVxUm1zQ1VVOFJFMW9UZkZ3UDl1eFpNSHl6NjJNaUNRSTYwa3dBQ0ZqanBLd25VdGFrZmJsV01hazlfd2xyc2d0NVdmOG95eXA3bEtDUXRyTXNQb2lrWW5ULWMxcTcyVVI?oc=5",
+     "source": "Madison Graph",
+     "published": "2026-12-21T21:58:56+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  },
+  "deals": {
+   "label": "Deals and sales",
+   "items": [
+    {
+     "title": "Family sells Plainville golf course to homebuilder, then buys another on Cape Cod",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmVGdWZ4amctRER1ZkJ0Q1MtTFBENTZFdUIycHlIZjZkNW1ZRmhOWUhvSHFoaHpBX0drM29fLV9KRjVVN2xtdkNMX1FwdzB4MHdISUc1QWhaNDAzUzJPaUFGZUlUYkJrdmNNXzNENlBGX1BodWlUQV9BRlUwVFRsaEZ6RjhqbWM0dUMzbVM5cU00bUlWWS1VYmZEbw?oc=5",
      "source": "The Business Journals",
-     "published": "2026-12-21T12:00:00+00:00",
+     "published": "2026-12-22T10:58:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Arkade Enters Commercial Real Estate with Rs. 10 bn Office Project",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnZYVW52bVU1RGpZVFJ6VVRlQ1ZjOGJIWmt6aVRXUGVIdWo3OWNtY3JBMW11UEVzb2ZlamJPT3lrM0gxaDFHODNSZDZINDZnd0dpOVRnTl9oSWFvbXFhOTA0NGJOMmYtTmNaV1lKUTlBNk9ySmJnM2NaYkt4VTVQbVdzdXdwaW5TU1Bzb2tGS21wYWlicGNSVmNXRy1jVmxaNDBxbzZuU3hFMV9yZzRITzZYNk1mSDByTFJUQ2U3MzdocFpGeExmQjVTTHBvTWw3alhzbTZBdW8zdzFvbnpyWVl3?oc=5",
-     "source": "Construction World",
-     "published": "2026-12-21T11:46:55+00:00",
+     "title": "Apartment complex in western Henrico sells for 27% less than it did four years ago",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFg4bGhROFY0a0xTU3JXXzdTOS12Z29iS0NmZlBFd21BSWNLNThQRlZwMW1OaGJIYmNzbThQamZ0b2tWdVBIQWJzVkFwclNla050anVwNTRWaVZTTFBDcmNyOVNqUjEzT0ptWVhmZm01blNpb3BPbFpIal9vZEpXMlRiN09UenZZcUZYaVpCWnBmblJ3NW1tMjNSREFjcUdlbFVqeDMyUGJpMmdzWV9ReW9YMFFFR29EXzZyN0Zmaw?oc=5",
+     "source": "Richmond BizSense",
+     "published": "2026-12-22T07:02:22+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Why RioCan is betting on Canada’s other real estate shortage in 2027",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNWdqZnUwYzVlNjhZN2owSGZpUFNSa0ctOV9UaFRRYjFETTlxSmN6RTVYSElxR05STmsxcUxDVTR3WTF1ajZNbVBaeTdBYmk0ZmZrQnJzYlV2d1pkZXRJOS1IaUpqLTZHb2xvQzF4YUF5U2RpVV9FMVRoWTBsOUQ3NmZlaVRhRWd4Y0ZaaFpGaUtGRWZWcklaMklIeDJreEZYX2hYUnhXaWNaTXltM3lRYk9CODd1QQ?oc=5",
-     "source": "Financial Post",
-     "published": "2026-12-21T11:00:00+00:00",
+     "title": "ZHONGAN GROUP (00672.HK) Sells Hangzhou Commercial Property for RMB51.48 million",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTVF2QnVvaFdaZW1haWRsY1hFaTdKeW54M2p0bTJJME9DZmRhX09BZE9GcHU1YzRsNDhDRDBocUZGb3lSN1hpYnJTOVdwMTZGdVpvRWhvM253YmxDd012bTI0Zi1iSWw1Q0pqcTFVS1J0d0I5TXZGZ3VETHFTMVBtc2prOURtUQ?oc=5",
+     "source": "AAstocks",
+     "published": "2026-12-22T02:30:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Top stories of 2026: Spanberger nixes Tysons casino",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkZjdTFfR0k3SHlZaXB2S0NlbHdHbzJhNWQxTHZEQmJ3ZVgtb01kbVZUQWZoMFd5bnItUHpNQ0owdFRaWVJKaFlJSktjZ05EVmYwNXBaMjRUTWcwZ0pNejBlQzRNOHZXYXlGVE5Ca2lJb25UVTZKT01Ha3BfRnEzelBwYjFtNlZNOWlYX2E2cFFHX00?oc=5",
+     "title": "Nippon Building Fund To Acquire Remaining 10% of Yokohama ST Building for JPY 2.5 Billion",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNF9CeTlNQWhYWmtqWjg1MVFiN3RlM1NLdTBrN1ZGQS1TM3hhdTN0a3A5ZERucl9XamdRUzFHbTIyZW1OUWI3VW5ieFVGRzVjemtpSDZLdGVDRHpJZGczaGlrcmZsZm1semNyZ05ubXJLbmNZV21qdF9BT3VIVWlKMg?oc=5",
+     "source": "estie",
+     "published": "2026-12-22T01:47:58+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "West Sacramento developer buys 193 acres in Placer Vineyards project for $5 million",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUt4U2Yxa2dQa05od2pRNW91cXdDeFhFdUYzdEtkMUwyZDFEVGdNZWhfVEhEdlBaMHVWUTNSa0FNZ3FLT0N1cWNIeDVROEJ4M3MwdWlSdXFIUThNWWhSenRhdzdkdUNQUzc5UlhoM3F2ZjcwWGh2TkxudVNnYUcxRHRuSHc5SENla1AwR1lNYVpvUXdCZl9B?oc=5",
      "source": "The Business Journals",
-     "published": "2026-12-21T11:00:00+00:00",
+     "published": "2026-12-22T01:34:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Japan Metropolitan Fund To Acquire Tachikawa Office Building for JPY 1.74 Billion",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTZUZk41cnlPRmVld3YyYzhsbnZ6OUZaUzhWY2UxNkRORFJMSWVNUzlOaEZJZnhoWGhjTHRCMm52OGV3OUlYeU9pZnRXTDlCc3FQZExhSnlOR3JRR0pnS0lfX3VBYXdtU1d0X3pSUHVqMTV0aXlNOV8tMXdXYWEtYg?oc=5",
+     "source": "estie",
+     "published": "2026-12-22T01:17:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "NYC Firm Drops More Than $10M on Beachwood Office Building, Eyes More Deals",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1ZGcy1xZUctTEZfR1RwOE1KZjFnVVkwV1Nfd3V2eXNSbEIzMHlRQTRBM2lPRHZyM3JPOGw5QVdkM19ZZkNSRUM3ay1tREh1c0Z3cDFXQUpVNGM2cDVOQ2wwM1hxTlJDRUZvRjhVbkdPOXBGclZtNm9JYWNIbV9oUFZXZnBWMEhRRU1PeWtYcldtWGlNTUlTQlBOMnNpRm1fcHlCand3?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-22T00:01:56+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Cortland Sells Kendall Apartments For $134M: The South Florida Deal Sheet",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWGlaQnBHMVAtM3RxS2xqdXNqTXc4Z1BXNTdtMFNJWFNncFRYMmdIZ0RQRVFEWVNIeUk0b1lsQ2JqVU1LWjFkUEFCaXBza2RDbWU5S1ZYVXhSejYwM1BIbzhmbGtsMmVJSmxpY084T2lUQnFWOWpMWXFINDJCUGJBWTMzcUViVTlRVzJXNXEyR09RMjNFRG5Bbm9TOVlrU2dWS1ItQ0c3eHRyMTIxMHF1LVhsZlpUTzdxcUZkU1YydXVmMWY0SHp4MFpLZw?oc=5",
+     "source": "Bisnow",
+     "published": "2026-12-21T23:54:37+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Spencer’s TV & Appliance Affiliate Buys North Scottsdale Retail Center for $72M",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTk1DcEgySE5ZSlhUWlVwNjcwU2NkNTFlUllaMm1ybVVPbndvVHJkQjlYcUh0dURpTHhaZ1VQTnJYcU1uOTFzN1FheXNyQld1NGFHQklxUzZRX05aZDF2Y3pZTDNaZ0pQYzI1SlU2TC0wZ2Q3Qk1STTM2TUpCcEhPb1Q4MDVJdXNCY284MkRaY29DcllueGJRNlUyX2FOY2tfNmFqRkJyenA2NW5OcWtUbg?oc=5",
+     "source": "Connect CRE",
+     "published": "2026-12-21T23:24:45+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Marcus & Millichap Closes Two Commercial Real Asset Sales in Suburban Chicago",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWRJQXNTc3JQeUNvR1NoQTBISFN2QXhQb21MU3JGYmlFTmIzSmE0RjBmbUdMd01OZEwzYy1GQVNMV0hzbjl4MnNEdmY3aWZhN3BmT3RGWEVOenA0WHFEenFYSTZLLWhWZ1hNQUpBWS1QSzFNOEJyUFRQMXhxVXQ3X252b0dzcDFPVXh0cGdqb3F5NVpPWUlkLW9hY0ZRcnJDYXRFc28wdnIzS2hxUzBBaw?oc=5",
+     "source": "Connect CRE",
+     "published": "2026-12-21T23:24:45+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Cordano buys bar property near R Street in Sacramento",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczNzc0YzMkRycERsZ2dJYzRYU3ZzdGtmNXQxTVpTSUtVbjNXS3ZqNXdzYTJwcG9hcDZORFpIR1B3b1NTelpORkdVRlpzMXBQYmZDamZOcURMazIyUzBLNi1MNFVWd3Nzd2F1ektPSEJ6Um9lbUthLTBza0NUUzZ1NXI0UkExOUpvaUpsc041UGpXSXVjanpRN21OOTJQLXVrbmpJ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T22:55:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "JLL facilitated the sale of Harbison Center in Columbia, South Carolina",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYlE1cmJ4b3ROSHJXZmdiVzZmSmxyRHlMU3R1Y1c0MHgyeVdIcU1PY0ZuMVd5Rms4LVhkVUVlS2xqN29FM0lmR25NTjAxYVVtbU5DeGs4VGRfYUFiVU5hZ2lDaHR0ZHVXdnQ0cWJRNEM4eng0Xy10dEg2ekF6bHg5X1c2VU1SSVZSM1NR?oc=5",
+     "source": "JLL",
+     "published": "2026-12-21T22:47:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "JLL arranges $51.5M sale of three-building industrial portfolio",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmdYWDg0ckhOVTRzZlRuT1h4X2Q2eld6WjNPb0lWTUp2ZUpMT3hoS3VMZEhzc2FpU2ExeTF5NktwUVNyT3lCTUl4LUd2WTVLSGt2ck8zMm9rVUp6TGxqUVE2MTFuYXNXWEhrejZSVnBiVDhGRjV2M3VkVllnMVo2YXRFY0R6Uk9VdFVhZ1k3MVE2dDJpeFpGZjhnZktpMWs?oc=5",
+     "source": "JLL",
+     "published": "2026-12-21T22:47:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Glendale office tower sells for $57M, nearly $38M below what seller paid in 2013 - L.A. Business First",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFc5VXdDYlR1ZEVVUmdSNVdFSXA5MzVMcWZwQ3M4MEZGQUpZLVdXcjhHeWRLdi05WW5yRHB4YkozeE1qVGZlWFFveUtibXdGeVplNXp0dS1qTy1FSy1yeDZfQzRIc2tiUFJNamVYQm5vMmpMOHBhYUEtSmU0SXpXZS1pZW1BREwwR3JoeHAzZ2k4cDctZHRsdThYcHROMXZWRnE0MTdpSTVld2VpZGR3?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T22:37:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Local investor buys East Memphis office building for $9.5M",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOURQS3ZPbDEwcGNaZTJvQTBNWlVpWWhDb0pfU1FDNG5TS2dzbVlGQmpPYUVQUWJRYkhSeWhxengyMnRQdFdOQlo2MDJ6THRxamZCajlzTnVzQlY2MTVfM1JSZV94enhQaVJjZFR5YXR5UHEtOUkwQXFjRW9mNHZvdzByQXlBQWdZbjF5dWxMbDVmcmlzdkhDNl9sWnFQWVp0WTE2ZC00cEs?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T22:24:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    }
+   ]
+  },
+  "lending": {
+   "label": "Lending and distress",
+   "items": [
+    {
+     "title": "$32.25M bid tops foreclosure auction for RPI Greenville Mall property in Pitt County",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcE11QXctbHF1bnpVQ3I1THJMSUJudEFmUHhSMWVkVndwRXhYYTkxT01TdV9zVjd1WGdGYlVZcHZveHBHc190RnlTZHlIcHZYemx5U09Eb0RVakdQRm8wVVMwOGZ5b0FzN01jYlJhTkZwQTE3RUtrUGlvMGVoTURmanFwYnU3d2Y0bktiSVdQOC11bzNzemF4aVdZUk9jTVJ1VWtRYVg1cnp1cUhnREFGMXln?oc=5",
+     "source": "WCTI",
+     "published": "2026-12-22T05:19:13+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Paramus Park mall is up for sale amid foreclosure. What could be ahead",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW9oWHM2WW9td3JFaVYzZm1ERXNCMVU2aHBVa0E4NDh3NUgyZkxZVm11Z1B6cU05UG01VmlEUkRWZTZWTlZCcm9FSUUwY3VXejlGckhNWDIzbDNZcktocmlmUzJHaThoRTJ4U0p2bHEtVVFTVEkzT1g0OTdPNXVEZkVtWEtyaWd4OHZYanVVcm9mcHVoYUctc3RCVHZYbENiT1gzMnJQNl9JbjByU2c?oc=5",
+     "source": "Bergen Record",
+     "published": "2026-12-22T01:02:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Paramus Park Mall For Sale, $120M Foreclosure Looms",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LeG1DQlpzUHpOZVJLczg5TG9JX3ZxR0l4X25kOThTalpZZnZGZHVCa2lfc3FrTl9mQzF0NHZhdW42Ul9yckdOaENlcVJQT2Z3Q01mUW1BVkIyVDlSQU5ZTVo5a1lUeDVMbk9TSFV3OEhkLVowZG02dC1mM0p1SkU?oc=5",
+     "source": "DailyVoice.com",
+     "published": "2026-12-21T21:57:01+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Douglas Development's Woodies Building scheduled for foreclosure auction",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4MWxHV2xFRzJrZ19TSVRIMGtQaC16Ym15NEhkZmhHTE1VaG1UM2o3Ukc1S3l4alhxQ2FISG1iM2RpaURSYV9sWVVlbjRmNVhzeVBUamlha0Noa0xrT2g1ZWRqU3k4VF91d2xFMzhmZmVoM0VuR1MtTTNndjB3WnFDc3BIdTI0Y1pxeHMxTXdrZ1RGekFxTDRyMVQ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T20:23:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Miami Beach assisted living home set for foreclosure auction",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTE1BRUlBaDNOMER6aWdPLWtuVjRIZkxJRUdlZ1lFRVE4bzI3c2RxRWowREprazlMbzdocHlabk5YT21Nbl9MbUtPSE1JSWhpQVFwMjI5eDl3SExnWWVnLU9md1ZFQ0plVk1tODV6TFlJOFNtYnZ4dXJVbjUtTk1mYU5xQk9HLV80RUtoMzVUWl9wR1ZpU092aTJxYTBsS1duTjdVWFF3VnY1dw?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T20:10:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Nebraska multifamily syndicator dodges foreclosure auctions with sale of two DFW apartment properties",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYnF3M0Q4U0ZiNmNuMlFSc0Z1c1BGdHd3RzRXQkJUUGNOZGJ3REtQM2tpRG1QN3NSVmpxZ2FnX2xIMU5xRkhJVmNITkpVQ0FaTHFaMHZiUDRhSk5XS28tLW1aMDJtbmI4YnVkRWJWY2szOE1xZ2lyQkgyQzNIQm9UUklxYmhiZWF1UGFjd1ZSeVFzeHRsQzhqbV9mRHZEbFFCMVRzYVo0YVRjM1Y0VU1iNEZn?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-21T19:15:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Blackstone Mortgage Trust pursues $244 mn Terminal Warehouse foreclosure",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
+     "source": "Beinsure",
+     "published": "2026-12-21T16:15:33+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "2026 in Review: Edison tower site gets a new owner after year of uncertainty",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0gxWUVvazQwN1h4S2FMcEZBckNrcW5LeC1lS3NiN3JlVElSVXF1R01oNGg0OXFqS1d5TE5ncW96OFpPRFotYm5JeW40NUdRVWxNT045QnVqVF9URGFoZnJtZW1oQVBLZEhYTGhwOTJuQ0dHNDlkUWh5Vm5VOEcwQnRHRUtVZw?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T12:48:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
@@ -1299,241 +1615,6 @@
      "impact": 0
     },
     {
-     "title": "For NASA Glenn, development means demolition",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeldUSE5fQlBkRWF5RnNsNzZYMGNOcHhuWVNkRTNJWEk1aUhwNXJJcmhQTmZNVV85SkRLZHNudDNTVWc5NkJkQTFTOGNpR1RYUlduUW1PNG1yZmhFVzFMN1hNTnN1SHBEUlYxV1BzREhPTEE2aWRDTkc2M3RVVUNKM2NpYzlDajl0bERrWVVWbFAwUHVP?oc=5",
-     "source": "Crain's Cleveland Business",
-     "published": "2026-12-21T10:45:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Dan Gilbert has started pruning his Detroit portfolio — and there are more sales to come",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM01kRnp0LTZIb3lRQUNkQW9kSjh2YVQ2LXMxRTAzOWZhOFZvTmJmRTdlOHY3OEp6VFI2WjNFaGNuMmc1N0h3ME1GaXhaNHlvQXRMTE5DMUM4UlNRMVpLRUoyX1JpdGdQTnpJM1NGVG5pNnU2TW9jSDdBS1hZUXBrTk1oZWk4dk1FNlpFakVTdDNPazA?oc=5",
-     "source": "Crain's Detroit Business",
-     "published": "2026-12-21T10:45:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "HUD should probe $2B Chelsea public housing rebuild, former state senator says",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzhOSnBpZml3bHkyVkF0MHF5MXd4Y25BSko1ZDR0UzhTRHJuRUdsd0p6MHJSQW1ITzNCcWFVX3BDLXNpRXhvdlZuYWlQTzJRUUc2MUV2Zmk3bXJ4YXU4UmdBTmpyLXJDaGlsTnpCdmh0Z1lPSnB5dmV4SG9acGFZakNpNHdTSi1nN3hzVTBfbmd3NXdSUDVjQ2V0N1FseFEt?oc=5",
-     "source": "Crain's New York Business",
-     "published": "2026-12-21T10:30:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Harborplace’s troubled mortgage raises questions about proposed city investment",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdENZQjNWMnBWdnRiN2V4OUVaNW9LdVVwdGJGbkN3NWFEN2hLRGd4dkkybWRVNmFBM3F1cGpRNDVENEd1UVloUHdkUWVwTGY5QWdNOWNGMXJteXIweVZDc1dvRVlYd09tTzRfZ0hnelhPSDBNc01sUWZvNnM5RkdYSVVyQmZISmc?oc=5",
-     "source": "Baltimore Sun",
-     "published": "2026-12-21T10:03:55+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Ascendix Launches Listing Portal Accelerator for AscendixRE,",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFSbGhwQW5waW12V1BFcXM3cGt6aURUVEpFZk9XblNhZm9tY1JOM3RpX2NsbU5DRFhLZUNMMFAyLVV5TGp0empxVGYtM0FTRk5FZ3ExeTEwQlE0SjFWZElDNi14OXNKNkxjQmt3eXdXNzV3a2VUVm9pV2J3TEVtcEZ2NHNaN0hsMDJHd2ZWV3FnaUdLaUJhUzRCOA?oc=5",
-     "source": "openPR.com",
-     "published": "2026-12-21T09:45:37+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Koala and birdlife sanctuary calls for nature-loving buyer",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2RaVjlZY2pTV21vTmExWV9Hc2xGYm1ndVBVVmVhb3VoVk1YQktUbEZJTFBMVndjbTJsSkNISlRNMTVaQUtoS3pOc255ZEZTRnZVTUpXa0VKbEdnbnMwNldNbmd1XzUyc0NVLUNpdFl0U0pZVXd1bVd0dy10R0MxWTl2bm5DbU1FWXZGTExTWHZjMTZSWVI2bUpBNE9HZDduUWstNHBKbHptY3JDQjR3REFyb0s?oc=5",
-     "source": "CommercialRealEstate.com.au",
-     "published": "2026-12-21T08:13:33+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Inszone adds national real estate practice in Oklahoma deal",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWFfWFNfWDc2WnZIWF9TNmUxUEFEV0dmNW5sQ1F5Zm5fTEFpV3YxMUlBMWRMTnFSMmVhMnppZXROaXpNQ3pDeU1McHJmdHZaSXI4TU1CV0tkZVA5cXVrQ2lrYjEzZlJhdS1GREJ4WlczMHdya3pCWDdWc1V4OERqMDQ2WXQwclkwTnlXVG12clVEcUtObFNlU2R0d1ZGT2dfNS0zWFNWZ2ZfQkdqVjFZMUd6aElkMTVBbjNVaHJZeW1zdDJiXzJLMUNGOU5LcndCcFU0?oc=5",
-     "source": "Insurance Business",
-     "published": "2026-12-21T06:46:37+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Destination weddings surge as Australian couples ditch big receptions",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEJsZDZMQXY5SUlvV2Q1SnRyQi1xU2JrN1NKVXFoQmJyRFFraVFQUmZfQU5rSUVKTW5qOFJneGtYX3ptX21HQ2YwNmJhUVp6Y2hNZUpURG54Q2U3RXhUdkgtSVByWVczWEJ1MnlNRWg4V085aVQ2TWE2dnMzQW0zb01wUmt5VGZoeW5ZS296WmxhNmdGbG9LaWw0Q20ybm0zVWxjT084YWo?oc=5",
-     "source": "CommercialRealEstate.com.au",
-     "published": "2026-12-21T06:29:05+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Frozen yoghurt and artisanal providores: The rise of foodie havens",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRUUwMFRKbFNDNVZVUDBFbWFhWWsxdmpHZ0F4S19xb0xseXcxMVI5aW83WFlRZGczdWYtY2xUUUNadktzZ29JdWFoMUR2XzZZRlJsdERKY0d2RWpka3dKOGwyWFR3MkJfc2tReGxUSERyRk5WcERnTHNneURDc0NyYjctanNtVXZMajBaWjBRaUJodGpPYXpVbDRxdUk2cS1zWjY1STB1ZGdWUEdPaEdxZlRuZndiS19JYmZz?oc=5",
-     "source": "CommercialRealEstate.com.au",
-     "published": "2026-12-21T06:29:02+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "In Memoriam 2026: Remembering the Real Estate Leaders Who Helped Shape Maryland",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRy1pS0U0YWRzNkxpajcwVUVZWkNPNHJOeXNGNXg5bm85Z1VmNDhCRktfdHJVd1NfUTBvTDVMbXlCbks5ZWxPenp0eUhxdFo3Qk5Ddzk3NS1PQ0Ryb0VxcDd5NkJ0Tmg1S0p3MWpwRE1Xb2tBdlJsREtIREFlazlzUEpSUjZjbWRmTlJLS2gtNlMwck1JRXlocXhvYm5zaG5yQjBiZW5NQWEtSHdDY1hQcVc5M2wySkRu?oc=5",
-     "source": "citybiz",
-     "published": "2026-12-21T05:21:01+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    }
-   ]
-  },
-  "deals": {
-   "label": "Deals and sales",
-   "items": [
-    {
-     "title": "Grade II mansion on 34 acre country estate on sale for offers over £2.3 million",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSTRvQjdnX21TaUw3djUybHdrQlpLM0lGcTNfS1dHZ3dHNEtJNFNDWUhWejI4SmRBd1FBUGZ4MXhfV1M1Sk1MTk1OXzgwQzdVdjJzYkJ2ak9oOTJ5RXQ5aFBMVnBJN0t5OXp1RTVQNURWT19Oa2VqWjBPbFJDUjd4cmxVeUhySWw4RXJMQWFjZk1KR3htOXZHTV9vMm45OTdrRDViYmQwTkxlak5iVUptOFB6WDBCUzVkNmJYdC03UHpYLVJGLUdIbHZMVmM2R2liSW5V?oc=5",
-     "source": "Derbyshire Times",
-     "published": "2026-12-21T10:42:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mapfre acquires office building in Lisbon - Web corporativa",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmREUmY5N2VfZXhudzVrSGN3aG5HZ2ZiajU4OGJpUmZxUTBqV3BNb3cyejYxdEs2M1NNTzNWZWo1T2FhTUhhLTl2YTNsVnc3NlFMaDJvOE9hZl8wMFUyTGFDUE9nbDhWZ2t3eTZQaUdKSldxQXQwZVdHR19TTUJuUnpMeWFDZDVReV9UeHh6ZkV3anJk?oc=5",
-     "source": "Web corporativa - Mapfre",
-     "published": "2026-12-21T10:26:09+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Los Angeles-based Arc Capital Partners buys medical-anchored retail center in Cypress",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1Fidi1vaVFKZVNyRXJ4S1FHZGpHajM5WTNTVUpSY0xMd2prcVMwakRfanlQSTExQ3J1b2NTZUlOd3B1dEpDeWtKcXlFOFQ0LTFBdk9DYjlhOHdjV2kyZ1JUYTJTeTFHLW5yTFdXSnd3REZ5WFBWYk01RlFPYk5JeWFHaGxxNUVBczRITmlSMVk5NUlvQm9kT3NNWUlrZGhVbjFMMkRVdnNQcGs?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-21T10:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mapfre buys in Lisbon an office building of 9,847 square meters occupied by WPP",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmx0VXFmS3JCS3dxc1JGQjFianJzMHlVYl96WEdBSmVPUGdiN1FySzd3ekxVMHhQZlVnY0tYZk5JZGtYZnBHNElacDRUTmlzQlYwUmQyMXk1WS1hYVdMR1BaQUZmbG5JNjdGd1AwWmQ5RlR4SWJDcW5xQ29VT1ZxTlF2MEd3SVRpaWVzajQzbEw4MVhlTU9KanlsN3F2RWNZTnltMDc2czVRQ2VxQzM1aUN3Zkx5MGfSAbwBQVVfeXFMTmVpNmd0UHA1OWxYQVB6T3BTVmtWQ0pobldTX2dIUzVqYjBSWU5PY20wVTNpVC1DYldsSkp5bWRRS1EzMWZmQmx5ZjM2MjRJRnhrVWRsWnp5OG85d2dac3RpbkE1YVdGc3U2OGVJTTJnZ1V3NnZfbmR0bGlVcTMydWZwMU0zamlVVEVEaDV1dmo3U1dJM0xEQTRHRjdRSEZWYjRsUldna2k1RW54eDZRSVdHR3NtclJSaVNvSEM?oc=5",
-     "source": "Demócrata",
-     "published": "2026-12-21T09:38:27+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Principal Asset Management sells Utrecht office building to Waard Partner",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENUYUJ4TUxpem9kMW1ndEVoYklIZkxnVWlENzVNbFBlRTJDdmUyWU8tMlNPVWhjb0Y0di1SMVpYaThnRzJ0UzgyaXJWNG9xRE02Qm1kRXVjSHhCdXlKOGlmYjRObzkzQzlnODNIU1pZZWpIQm16SkJrbVFnWk51ZFpRS0tGTUtscHZDYlRqN05XV2RXa3FHOEhFTk9GVW1uSFp2MVladUlVSjRTNVVtWmxka0hPVmdj?oc=5",
-     "source": "IPE Real Assets",
-     "published": "2026-12-21T09:31:42+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mapfre acquires 9,847-square-meter office building in Lisbon",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWm9EaEQ5bDhoODNFd3RZdU85ZDFtNWt4OGl0NkZ2MzNIVHBBZFNuUzljN1A0bllKMnRlUEdSLTBobnYyN0ZSY1RvVnhwbzRCSG0wVzdNVE9RejVueWhVZ0JFTWw3NkhMZWVfZ2hFRi1ra0xCa2sxX3BRaU5BamRYbm1CYTFjNTd3YnhtTVRkeE04RHkteGo5ekp4MzdOY2I4clFsakl6bjRjQ1YtM2Z4ZXhlRQ?oc=5",
-     "source": "www.marketscreener.com",
-     "published": "2026-12-21T09:23:04+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Menara Worldwide sold to Syed Mokhtar, say sources",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbEhORGVpWTlhVFhjbnI3WVppX20tcjgzLWp3V1N2VGxGZ1lYek9JalQ3bDhSSWFTSVk3R2NSZy1HcmdvRVZEazN2VEFIWG9ZWVY1XzE1WFJqQWRvdWM5aFRfYm5XYjNRU0tOaTBwb3hwZU9EbHpBajBJTkx3LW4tR1RkQ1VRTGF5WnR3OGNacXM0RXZrUVBxcXg2aUVSc1E5?oc=5",
-     "source": "KLSE Screener",
-     "published": "2026-12-21T07:30:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Val Vista Towne Center retail center sells for $23.7 million",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOW9KeG81d2R3d01zc1U0QVprcWZHNGQ5WUdTZDY1c2ktcm1nWTRjT1BWc0tlSU1qeGNCWkxlYmpjNXVidUhNXy1jUjQwWXVLNS1TTFdzSXFTa2hCRlJ1alRsNlIxTGJkNVM0RmVncDF5OFZvZGxNbzR3aDRqQWlEMG0tQnlUbmh6bmMwaEgxdHJBblk4dGhYNUFnRmRFdkhfeFFTVmpvU3pwa21KYmt6ZDl5UHRkUGwwQlNoUQ?oc=5",
-     "source": "www.yourvalley.net",
-     "published": "2026-12-20T21:15:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Sale of Former Sears at Miami International Mall in Doral for $20 Million: Apartment Complex Planned",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pb0JTZVh4dWJGeWpmeURpVTlCbTZBUTZtOEhKWjhtR2U3NEdpc0E0TmpxV0t5SEtXMWlFdE9rX0gyVHJwc1JmajZGdV9YWEtBUXBVNTVaS0M?oc=5",
-     "source": "CubaHeadlines",
-     "published": "2026-12-20T18:01:09+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Old Sears at Miami International Mall in Doral sold for 20 million: an apartment complex will be built",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYUMyb3RGM3dWUEVqMGZ0SVlEZkVWYW9tU0VrN2FzbDZMMi01alpScC1qNXctWlJnakJFTGR3d3BsUGQtUENVMGlpSHozbDBxcl9jM1NJYmZwNld1QWtCcmFQdWlLSjZ2SUdmT09sdDd0NGljT2RwVE9RX1RhYWw4Z2lBVjV0dTFRUFEtMFdTSzdTN3E5aGczLUVldjJkd0lhOU9sWGRkVnQta3cxWXMwdjVnaktjUFZJbW9hT0VDbldyUQ?oc=5",
-     "source": "CiberCuba",
-     "published": "2026-12-20T16:28:41+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Office building near CVG sells for $24M",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHBUcTA5YnZQSGdEV1NteVpsZGc1Wk14eEJkbGc2NTNjTHloeHNBb3J5OGRmem5xVkJSWTlUMHlibTl3emVVR1piUUFfcDR0aUoxYWZNSVR5VTNaQ0ZLR2VWVU5DZWRUaG5TeUE1c1E5NmpfdzkwM2lwamVvRThHdlNHazdZNldxdF9EajF2cWhtVC1malBNYkZXOEVua1k2TzMtd3RnRHpNaXBhWEw2ZmlLRWRpMTJjUkUyRw?oc=5",
-     "source": "WKRC",
-     "published": "2026-12-20T05:47:15+00:00",
-     "summary": "Office building near CVG sells for $24M WKRC",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Korean Won Weakens Unusually as U.S. Fund Converts Assets",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa25pUFI1eXAtaklYUWx4MGowRmotRkhUcDNTaDZ3dDJqRkNnU1hBdzNTYVV1dFJzU2dJU01BRjJYTWxkamp2dTJGU0UyRHBZUW1IMkM5TTJoSjVRSXhTalE3d2ZVdkt5RkNzZVBOb1hlZXdNMlpHQXhOenpUalFXY0VqdnZXTHlhaG5ZYmN3?oc=5",
-     "source": "조선일보",
-     "published": "2026-12-20T01:43:43+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Canadian billionaire Jim Pattison buys Canadian mall and $26.75 million U.S. warehouse",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHFyUFFlVlV3ZTlucnJvcUV4WS11UU5EaWJRMlBDa0Z4TGdaN295VkZXRGRXSHlPV2RaMVJoVTZRZkpYZTczQ056WlRLbkVxVE5JSGo3RnZlSU9yWWVUMG1IOERoUnpWU3p5eFVCSl9PR3N3TVVQbVhJTWd0U3AzRFAtT25tdmtMcHlZaEdQNml2QzFWekhHWGhGTDA1aTNJMWVkczF5OWRYb21lZXk3N2VvaXhDMlNGSFhiYVQ5THBmV214ZUc4?oc=5",
-     "source": "Billionaires.Africa",
-     "published": "2026-12-19T16:20:01+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Chicago Firm Buys The Heights Apartments in Cincinnati",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZm9URDhKbmxBZ19xWUdjV2szSkNzYmFtOXh5SVRSZ0lxQTRCOFJmMklXMG01dGJqUVA4MUpXZVlyWHd3dktLbWxPSlVRS3dHU0pfWkd2Vi1TbUo1Q25tZVRoUWdKdkZURGFhRFhkZkNlQ3JHV2NYWlM3WXdod3hHeVVPbDllR3dta0piZjlxVmxrdXpMdE1wTWtJek51U3BmYUNTRFlB?oc=5",
-     "source": "Hoodline",
-     "published": "2026-12-19T14:15:52+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Chicago firm enters Cincinnati market, acquires distressed apartment complex near UC",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTmZ5dy1sT1FaTGRDclJITjc3Q0hOQ3JNM0hfVmo4RHNzMVZ1WkdiNG5Yd0lOOUFEYU5sVG83T1h6eHREUXZ2czJzR2lTREtzY3A5aWZSeFhydXJMVDFaTzVNY05wRnIxX1pZMDJ5Qzd2NS1FQTdzRW5fOHJfcUVCeVZtV3Q0S1dUeUo0WG4tbV9OWEVEbzhvVTFxQW50UXVDMHBFUklVQmVWZW8zZWVUczJsbnhsMm1PdTBDdlFVb0ZoQzFPRUxMRDZISFo?oc=5",
-     "source": "WKRC",
-     "published": "2026-12-19T05:15:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    }
-   ]
-  },
-  "lending": {
-   "label": "Lending and distress",
-   "items": [
-    {
      "title": "Blackstone's BXMT Launches Foreclosure on $2 Billion Manhattan Office Project That Remains Nearly Empty",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZmdpTTJKc3AxVzlOZkdxYm9SQkd3MG1HWXNuR2syYXM3RVQ0MXAwaFQ3ZnN4YVVyQlE5d1AyRm96bU1GQlg5QTlPVnJHekZzTURDSzZKeGt2cnZYTThkRVdOZ3NrcEhQRTI1aFZCVno0Q0ZjNnc?oc=5",
      "source": "finance.biggo.com",
@@ -1544,54 +1625,9 @@
     },
     {
      "title": "Blackstone launches $244M foreclosure on Terminal Warehouse in Chelsea",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM21EVlhhYXRhM2xlOVp4ZGo3RzRRUjFNNDZtUkRjbUwwektWSnItN01XM29GTkV1ekhnSUpqRHBxRGFRSDlPUnVBMWE1cTRtdjlURTBQcGdhbmRsNTU4SjFpOUhXYUZPVlJ3NXhkb0x3QU1lWXlhV2toYUE5U3FNVzZwNGdUdk95YW44QXJLXzlvdmhtblhLdVVLNFlybGlCV0dTTEIybndndDg?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-19T19:41:15+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mamdani Takes Landlord Fight to Commercial Real Estate",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc2doQkpCWHE0Qk5ucmlmT3Z4aVZUTzBiNWllemxOcmFqZ0NmMnBld2dzTzMyVzdvWDU5VzRmVGxPWmhPZmhxUmZ5V1J4U3VoVTQxTEFBRF93eXpMY0lNclpIajR0RWVJd2h6MHBuY0dyclVQTkoxYWtkME5pUDc2QnZpVHpVclM3VlJKN3UzNU9KRW1Cd29zcmQ3cktENHhW?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEU3UTVhQktYQ3JhUzdPTEtnaEl4WE8zRE1YTWtTVUV4ZW5tb2pnckxQTmJfU2g4S29GYkxlNnh1V3gzcWRFMjgzblhMVERDdG1ZVWJjYXY2eEhFQVNvaVZqMXZpcjJSS1dHTXZ3S3E5dkYtcUFOSEtETTFURVpYWmFZaTVCSmlieU5PeF8zLVJTNEdUUWMzYmsxMUdxSVk?oc=5",
      "source": "The Real Deal",
-     "published": "2026-12-19T12:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "San Antonio office complex gets new owner seven months after foreclosure auction",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXRSY3hqZ0UzeEtuUGdhMzQxQzdpSGZua3BfRURHNzY2dTJCTXJ1MlpDeVdUalFDemRrNTZveVhublFtdjJTVGxGeTRCakktRk4xR1ZsN1k5Z3FIWlA2emg1NUdVYmxjZmhoQnIwQ1RIbmEyMGZuc1dDODBGZ1VjcWljSjM3V2FCSWI5aTNXMW9OUjBleXV0RUN3NjltT0JfQUJ5YmxHNnU1VjV5WGhBUw?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-18T22:12:58+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Miami Beach boutique hotel slated for foreclosure auction",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmhCbkJybkVVX3Y5bUVHX0tzQTZiRlVWWm1sTWNsRjFTY3BEQTVVc2pCb0dSbE5wSnc2cEU1OTlxVExwVFBJWFBvMUNvby02ejhUbE5RRkRpWUR6VVk1ekh1Q1ZzcFV5TUU2emVfcDVRd3h6SjNmYUVBVnFndzBUVkRSYkxuemNqMHltSnBqYXNUMTZyRFEtTGJrek1hcHo1SE9Menhfb3YzYXBfTGtyZmZn?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-18T18:29:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "5 Stories That Shaped D.C. Commercial Real Estate's Trajectory In 2026",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWkzNWVMRm1BSFVncXhOU3E1YkFoYW5BTzFPTl9VS1pQQ0w4TlR0RWx5ODRYamxuSHhfN1gzdVVxYjZhRnd0NEQtWERHZ1ltTzZFTDhyMWlhVXdQejZSVWJSdFhja2lIbGQ3WHRONFZlYlM0RW9rQWw5Q0FQMDM0aEtPZ2pNeW9yUDNPVWZlckl5RUV0V0xvQlh2cWF3OXAzUVlvNjZIeXA4MklyZlJkRVFIbHpReEFneGhz?oc=5",
-     "source": "Bisnow",
-     "published": "2026-12-18T16:40:01+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Oakland's shuttered Moxy hotel could be reimagined for 'alternative uses,' new owner says",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZxUDFNYThjZzFqX05VU3VQeVVUTUxzYVhaUmRiZFhLTlpCeW9kX0FnRmdud1hFNVVSSDZCQVlvYVpHZWFpbmZCTzNyMzBPc2xhcHpNZVJ6ZF9udGtDLV9XSG1lZjJKR1lQaGE2YzFfRkRQSXp1UXlsZElGTEJhWUgxUW9yQWUzSEVDQ0ZidjV2TmM5M2pFQ1VlUVdxcnIzblhOdmFjOA?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-18T13:03:00+00:00",
+     "published": "2026-12-19T19:41:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
@@ -1602,137 +1638,137 @@
    "label": "Office, multifamily, industrial and retail",
    "items": [
     {
-     "title": "Singapore Real Estate Outlook 2027: Why Grade A Office Spaces Are Becoming More Valuable",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR05xeklNQy1CaXRpMkRaaWhQLVB5V2pYQ2J4M2tVX1dVbnU0b3NRQkNLZ3FOX29od1VoU0xzbXMzNHNCWWRCUHMwcnUyWTdjMXVxRW80cUxaUFN2ZWVTY09TMVlOckxyeFhwZnBvdFIxbmNsbFZFamlYeEZtUkxrVnhlRVhlNGcxejFLSnp0WWJMX3hUcVNueDhTZHQ1elVKdXZzc0xLS25WeXlYdGMwOUFXa3o3U0dFTUFESjZQX3k1Zk12cHRKWTln?oc=5",
-     "source": "Business News This Week",
-     "published": "2026-12-21T11:09:29+00:00",
+     "title": "Cushman & Wakefield Appoints Jerry Kingsley As Managing Director for Southern Markets",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVBrd1hkMUhGQno2Y09UMGtjLWlxZGZva1hkN0hKSFlOa0s2X1M0LW05WFA4cFFiX0NzRU5ZclgyQlJKcE5XdWhqeFRuQlo3TzlQZWFhUUhpZER1UHF3LVVrVS1UUl9TdTdtaElQaGhFQlZWeDg1SXpCaFBBcGRjcWsxeUpmNkNmaUs0bjdZaDYtQmJPbUxBd2Nsa0lnYU5JdDFOb3ZINEJza1gtSkdmcTZlaFpGWHpuVUM3Y2JsZjZ3LW1qa1lrcHZmbGIxZmJ1?oc=5",
+     "source": "Realty Plus Magazine",
+     "published": "2026-12-22T10:31:26+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Ares Takes a Second Look at Office",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVkRLQXI3ZnNkUVFUR29UcGROWllWUXdMbkpyX2V3Vk5HSGRHSkhXaTRpRm1pc2xBZGd0eFhhTVJsbnVZUzNEY3ZZV2lJSnhhYnJ0ZUhhdzZkRXBBZVUwcFNyVXVlbXIzTms2Z1Rva2VfZi1O?oc=5",
-     "source": "Globest",
-     "published": "2026-12-21T10:52:19+00:00",
-     "summary": "Ares Takes a Second Look at Office Globest",
+     "title": "Developer Behind $1.7B Westside Village Expands Into Retail Real Estate",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWF6SENjUzdiWlhlZUpwMTEzYkFEV0RONnFHaDJ0ajBPUTBtQi1SQ2tCUWtFY2huRnFVQi1ITXptdVpXTEJZb0dnUmY0alJNbkhCX0d0SXRaSm1OTXBKemZXc2FpWUpSVVZPWkZDeGpaWFZYTUNsN003Si1nMjd6RkVLVmZlX1hiMkhzWmRBNnhNbnJlR1lydk5lVkRGbXJYNnVlbXhHOVg?oc=5",
+     "source": "CandysDirt.com",
+     "published": "2026-12-22T10:07:30+00:00",
+     "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Retail real estate: From occupancy rates to maximizing commercial efficiency.",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1hFZnFjcFRTOUNzVE00MW1lenRoY05RNTlFMVlEOGNQSUlrX1BKS3BFOEF6UmcyYVM4R18ySWxpaU43eU55MjBtVTBwcHVkV3FLX1ZzeUJUa053UEpTTXVEc0t4V1JZcV9WcXZEZHNNcmFGM1pOQnZOSWFwVU9fOEQ1NlZVWVRpWEZYUkplUTM1eU83enJkTGt0Vmg?oc=5",
+     "title": "MEYINPARK Hung Yen positions itself as a research, production, and supply center for a pure, smart, and sustainable real estate ecosystem.",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkZmRnJfczVJSWZRdVJ5R3plckV2dDZENDFRNWlnVWoxTElhTDc3YXhnYndvV3cyNDVaRGpxMGc4VkF3OGNxeVB6ZmNPRWJXUVU5MTBBWUhZNEUySXpMaDdKN1FIRVctWWRYVkhyWE9zWjdrWkpWc20tdHRyZDFYSHlrY0RRTnBkaXlxNk9DRVpDdWxtOXZ3VjB1bmVuSjRLcjVTTzRybDE5VGU1OEdhSUJZTDV5VTlRblU4aHZvS2xMTTM1ZGZNNGpzZHQ0d05MeWJ2bThJRmRRSF9FQ29GRlQtODNCWGc?oc=5",
      "source": "Vietnam.vn",
-     "published": "2026-12-21T10:43:03+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "UrbanEstates Strengthens Property Management, Home Inspection and Commercial Leasing Services Across Odisha",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOejM5WW1xR1l4Z21PdjdfUElwZkY0SVdrWUpwZ2dJUDlEejRoZTVZWDFtd21pbnZzVEdyTzBVNS13TUlKZl9sSXJGRHp6ZHBJNUZyVGxqVXdhWW5zcUFXQnBIMGJhZktGNTBLRTFySUZ3dU44MVB2NkVLbVQzMW1YQ3p2OWlPdDBFa1cyWEg4YUY2bmNnSGdTajVzbXN0WjUtM3gtT2htR2JQUHpudjhoVk9HaDFwMmZsYmNiNVJqc1M1eHBRbEZIS0pzLWF0VU5BcFc5UjNIOTZkVUh0TW42TlRR?oc=5",
-     "source": "India's News.Net",
-     "published": "2026-12-21T10:24:03+00:00",
+     "published": "2026-12-22T09:53:21+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Centuria Industrial REIT (ASX:CIP) FY26 Review: Leasing Momentum and FFO Guidance",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmlnVG9fcGRXbWY4dlN1ekFqbWdQTC1yYmVTbldQVEZvS0dwb0NlMTB4VC1vbjZXV2xGU1Rwb25XZ1JFcXJqRVFYUkVqeDA4ZElyUm5yVFgtdE1LRnpmMTlqRi0yWDZSMUo4Q1RGTFN5RzcwQWNBdjRQQzRhOUhyYlc4VEJZd3ZsQUUxNG9DeUtENUJpTVF3WHRyQXFvdS01LVBsYjhFVW9KZlprem01dmxQblZTUHFr?oc=5",
+     "title": "MMR Real Estate 2026: Residential Sales Touch 72,804 as Mumbai's Growth Expands Beyond Traditional Boundaries",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOR1B3d1dKZGs3UHlxOUdOWkVDemwtTEtWQnZVYXdTcmZ3amlEdVdTYkFGVDRpbUN5Q0MzVlVjS0FTb0ZCanpfOHF0dlN3N3dTMFlpbHJVY0VYd2tOUWVvQVgxcmVMWklTU3RBdGw3WngyU0FFVjQ2UnFkS21aZnVYaEVuRHlYclZVWGlYQXBDWDZUX1FnTlJFOVg3TlBJRFE1WHZQYnpjU1VvMjN2UmNoQzhmeXJSSjBwOEs4NjlvNUlPQ0ZnbmZsS1d1RXYtQTZ0NGplajJzNG1NODBTYUd0TW9xRWtOZ3B0U3JQZVRNczRsalY5dzN4YVh6ZmhVVjgxekFFS0tCTHJrYTNyX1BzMFJmYV9jV1VNWnA3NW1MVUw?oc=5",
+     "source": "Dailyhunt",
+     "published": "2026-12-22T09:31:28+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Centuria Industrial REIT (ASX:CIP): How much is left in rent growth?",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmFiSzdQd21mNUJyMlBFQnFEMWoyMl9rSHlna2g4XzdSUG5ZVFFDVUJNMWJ5QmJWMTBzTGd4QUtVVzRLMDdXNlFUdVRUalk3VTlYTm5EUUpGYzVBQktsZmMwbW1fQkRfUEh2UkVISExCZWk2QUhNeDluQVBuaEJDZ1lDX2E2NXEyYk9vTEpaM1k4U2NhaFQ0aE5kMFFFaWhLd05DUFlB?oc=5",
      "source": "Kalkine",
-     "published": "2026-12-21T09:58:00+00:00",
+     "published": "2026-12-22T07:23:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Industrial's New Real Estate Cycle in Four Markets",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWldpYU81d3hkTUFGbXNjWEZoOTJBRk1INVBZOTF4OXl0VDRBMVJnU25zTDZDMW9VZG9sLWVjZGFBVTdGbFdmdXF3Q2o5dlJJV2dJZW9yY2MzVGJ0RG1qajdnaUU5Y0g3WjM4UERldC11V0ZtTkZMdDdsaHUzTkdzUVhSam1pZzNM?oc=5",
-     "source": "Globest",
-     "published": "2026-12-21T08:46:12+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "\"Magdeburg: AENGEVELT sells four apartment blocks and begins marketing a residential portfolio\"",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnYzT2c4eEFGSVhCWWRndDI5enAwWmIxbndFRWs1dE4tMmZxUWZuY3lDNnB6MG5KanRRRzE4S1RkMURMWlhjZ3dEcEZseGpOcU0xZEpXNGFHcnlUZHpfSngzNW5HeWs1TV9oRWptU01fVTY2dHRfblltUmtiZVZDUWRiRXJTZWR5Q282bGFGNE9GNnpqN05KQU5lM0s5Q2xHSy1LWENDdEZWcm9IcDNtNmotQ1N4Z3BB?oc=5",
-     "source": "ASSETPHYSICS",
-     "published": "2026-12-21T07:23:53+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Singapore market outlook 2027: Growth amidst scarcity",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlQteE1JQVpoVnBYX1hfZ25Ocmx1YV9ickI5aTRIUHV4YmNOaHd6d3UyMFAxdGdxUTVBM2U3TmVnODlGUWdKTU55VDE3NkNDOGF3bnlKdHV5dmJLLS1zTlgzY1ZyRUhsQXJpSzFwZFFWMUkybGFhdnJ2RnRDNF90RkVoaXZZTFQ0eFpENG9wdXBjY0JZR2hFSjFqVFRtSHFWZnhYb2ZKelJzd1JMZ1E?oc=5",
-     "source": "The Edge Singapore",
-     "published": "2026-12-21T03:20:53+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Weichert named exclusive leasing agent for Red Bank's 'The Sax'",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlg4TW1BamwzRHVyQUlXN1VqVHdUbDFKckZydmNGaHBMWkZKUkFvaW94aHFyMFhTYjBmRGphRDNETHRvWlA5N2ptdmlsZXpKOTVSOXg5bURMLVE4LVp0SXJkc3laMUtyQS0tQWcwOU1BVTNVemxXZlBDRjNKZHdfNXFpUFpRelJvX0ZtYWZxVXRXcllLYmJxYnkxZVE0SmpWdmVpWEVIRlJMLTdEdkxkMjlHUQ?oc=5",
-     "source": "https://themonmouthjournalcentral.com/",
-     "published": "2026-12-21T01:13:40+00:00",
+     "title": "Growthpoint Properties Australia (ASX:GOZ): Can leasing offset higher rates?",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2p2VjJ3eGpWNS1GeXdxMzM2Z1RHMkh5d2h4WjhrMDRvdkxyNkJybGdTTEhBYktySzhEY3g5Y0Q2UDM3SVg0bW5ZcEEtS2hBZkFneWVDcjNMRmtXRGkzQkkwLVo5NTI5QWFhRmxaVU83ZWRqOWdRdGRlMzc1b2NtMDl0N3ZSVjl0WjhsNVJJYk1UdldJVDJVTFhldnBZeFFzX3pWTXlwTkRQWm9fWU9oZw?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-22T07:23:00+00:00",
      "summary": "",
      "image": null,
      "impact": 1
     },
     {
-     "title": "AI spurs demand for Singapore industrial space as rental prospects diverge in 2027",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWEN2a0hMZ2kySTBjZnVNaElSbWsxMEU4eWdiM2w1ZTBoN21BQVIwcUZBRFZrTWlJWFkwalZuZTFBN0ZtenAyQ2c1b1JWajM3Nl9NLW1UN0ZJTUw2NElKenJMZWR3UTNwQWF2LXQ4c2NqZkxSTzBJdjJYeEVoRGFTd0xOMTBJMWQtNEgtSjFLNE1kUE1KQzlja1FMamo3X1daWVRtczBwNnZtd2xTcy1R?oc=5",
-     "source": "EdgeProp.sg",
-     "published": "2026-12-21T00:00:00+00:00",
+     "title": "Abacus Group (ASX:ABG): What does the commercial focus change?",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjVra00zMEE0UVd1VHl6NnlleTFhT2hfNXpDc3V0dGpYcGZWYVdEaFZXVVpYdG4xTEhic3VGNlBKRy1QcEpCazl6ZEJteTBqLXNZMThwQVhHZUw1U25iWFRkRG1ObGoyUmFpaWFteWNFX3FRTWF0SHV3UUNfRndweTQwQWNhUHBTNi1nMEMyYUFFeHR2aGJqSXlJZzNLZw?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-22T07:23:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Dublin Office Rents Jump 17% As Grade A Availability Shrinks",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONmhFb0N2T1ViWFdaU25WRkJIaHNNRG1Za2pZdkUwSV9fczFwQkg5cTRrMkFaWGRMc0dsYmwwWXEtREY4TVBSM2Y2Y253ZUJmTDFNdmEwSnAyLXFEc3o4b0RURU1nS0ZpSGFtenZOa1puZ2NwOGp6d18wNXJyWmxiLW1nZmNoMjdrTms1Vm9aeEhrX1R6UVdweF9iNVVFbW1zVlNN?oc=5",
-     "source": "Bisnow",
-     "published": "2026-12-20T16:00:18+00:00",
+     "title": "GPT Group (ASX:GPT): Can occupancy keep 2026 guidance on track?",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQTFpaUpzUDBfYURQWThsZ0NEZmdLMy0xXzFNX1NIZGdsa293WkJVT1IwVGlEQW9IM3Z1cFYzMzNDX3NIU3RLMlN5OWFaQ0gzWlZmbzNueF9GQzBFb2NaX09xMy1nX3lHb295TzV5blVKR3pGZDJQZHgwMzhpYjI5d3hDYzdRbUdRSEt3TGxobElrVFozYkNXcWxGMU1vblU?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-22T07:23:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "ETMarkets Smart Talk | Luxury homes, REITs or commercial property: Where should investors put their money",
-     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYlgtS01VQWVtemJzaUpUWkxIYzJIM1pjLW9jVGZlUjFnbkhwVXRxV1BMZFd2M0NXb0dVdm8tcTNWaHNqRkc0UGZIbXVqTmNUNXBNbEFnWmVfblNJbFVpbDY1QkV6eUpYZlZxS005Z3I0RHVCMXp4dEhPbi1ncGl1bTVkT2doMlVzTDBCbk51UUJ2dmhFSWtlOUMzY3dmNlNkQk9WQXQtRWhIeE5McTlvaG5WV0pObFdfYzByVno5aFBJVlo3YzhsQTQzUmR0a2k3VGxRNGd6ZW42bVZiZWFYSTRVYWY5a3BxendpOVgtaGxoTkVmUE04TGlwWHlEQ2poR1d6WHJIMG5ORFVKeDRwZXpxSXpmQm5ZZHRFcEpEcjlTbm9ielN3VkNEaHRTQnpGWUlkTXRIQWhSV3lHZlhkQXpZQUdOMnRhQzdaanQtd9IB1AJBVV95cUxNdXFSTHVfS0h6V2F2NEVEQXhEVDM1Ul9tTnJKRmdKa1dXX29kekVEUlJnNkhuMUh6NkNqU0w3OUFEMlktSWNCRDhWbGpMMUZXZXZVOWVsYWwzRnpKVG4xTHZweVZTcFVlNTg3UDBqMzU1VHlWbGNncTZqR2NGN29wQW5vLTJFbS1YcDFIYkNvdC1QRGNBTkU5LS1pRFlzazdUTnYwR2c0X1ByaUkwRWNtRXdnZEdSS0s4TElVMEtkX3ZGMjRCdTJKY0JQR2Ftel9OWHhQX1hjLVBjUG5QWllZZmlpZk84c1Z3dEw3UmVRMm1mX1phU2pIYkRIWXJzLS1nUDRZaVNzTEJ1SWhnZXVyVV9GQmlLNjl5NHhCRVk4RFRGNEhyWnItT0hsNURzRHpycXdnWnduUU44RXI2Y2pnMUJ4ZEVCdXhlRVhGT0o2ZmJqQzFY?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-20T08:45:37+00:00",
+     "title": "GDI Property Group (ASX:GDI): Is Perth office strength lasting?",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHZCelNLXzZpWU5pVFMteGpSLXhhOTZSMzg5SC1sZEUtOGZHdlpkRmVWMHQ2WGk3Z0ZSTHdnZUxKUjVkMXg1czZtdkFtWE9WNm56amlaUXRXYTlKdzB4NjdxTDJDWjZtWW1ZSVhXaGVzamozdTAtVEVQUnF0SUhMd19ydjJNOEJTUzNmTm90OFNMbTlCMGpCaUtLTDg2UEU?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-22T07:23:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Sterling Properties with Danbro Properties and Marcus Partners Begin Preleasing for Multifamily Community",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RLTRTZ081dGp3d2RzSnBpMy1JZ2ZPUkVYVEVpMXZaT0RzamlnZjQxdTRoWkNVVERwcUxrYVoxMjB4QWNqTVZ1QVo2NHFCYThP?oc=5",
-     "source": "Yield PRO",
-     "published": "2026-12-19T17:00:58+00:00",
+     "title": "Cushman & Wakefield announces five senior leadership appointments across key markets and business segments",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0drdnZaNGFSUE5KMGJRNjZZN2pQdUQyNGh1b2FNSmdSRVFFLUgza3NGWHptNjNEQncxd2Y3bmtjQXZZSUI3S25ENTU3R2s5dWNIVHlELU1PVTVKdm53bVBuaGdFOFZpS3ZhTU5TMWhJWE00OGxzRTNyWVRFbFRHWnRVN05NMnY2dnJBWUtXWkRwZ3ktVGwteUdMdkJEb3BIVnEteU9nT1VSQ3J3ekVMeDlTT05FNXZ5QmlVODRrWnYwcHNTOTRCZ0FtS3Rjdw?oc=5",
+     "source": "MediaNews4U",
+     "published": "2026-12-22T06:21:34+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "AI drives demand for industrial real estate in the Asia-Pacific region, putting Vietnam in a race for quality.",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmNfWVE0a0pIbm5OaVJRQzdZNi01QkVlTjVjZm1QYVcwSnhnLWhZLVR0SDFkZVI2UU0zWmNDSEtaSk5sYVFIVUN1RHRuWS1rekxCcnE2MDduMng1bVdOdEt5c2FlcnVRZWdIYkplNWNlaGEzRENpSkJsVkp6NWtwZ1RxZlktdE12RnlLRDBoZnl6ZXBMakRmYnlBRXViYWpBWG5BVl81d1o2TVVWRFFMSWk5NkJmLVFoOTVkNTFEQXBaX3VhYVF0WWJGMkc1M3k3RzliQ3pR?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-19T16:16:35+00:00",
+     "title": "J.F. White Taps 128 CRE for Two More Office Leasing Assignments",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkp0UmVPX01iTWRpMmZld1pNWkZaazg5Y0o4cFE1SnFfV2lJcmp0dzNjUDRfM2hJMmNxQVZwN3hBLVdmUUd1MldQdzJLLWxSRmdsQktWalFQMGlGblRRdjd0NmJXYm1lamh6UW9qOHZFSTh3c0VDVmRrMUhVTXN1azdtS09iVERtRjY2aUxocDRNbjQ3elBRNllHc3FwY3M?oc=5",
+     "source": "Connect CRE",
+     "published": "2026-12-22T00:03:19+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "GCC's may drive up to half of India's Grade A office demand in 2027: Colliers",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ19NdzBaTzQ1ZmJNUzVGQkpRemZPTDJhY0pyNS1xcy1PTlhKY2NVd3d5clpWUElBZkgyMG5vQWV0LW9TXy1feGhCOVNaaWR5WnVVbEl0NjQwZDk5OFdkZ19rOUdCUGEya3U3T3JUX3RMVWpjQXVHOHItRjBrYUxnd1pqMGJNTVN5SWh2LTNwNE96RmpHbDhXX0R3WmtWTVhrcWpsNGJQWkZuZU9NOHc4NVRuOXJvaXBsWFZyaVRZZDI2RENjOUlwQVV4NVRDczZpUHNxd0xrNkJHcHIwMkhIeTNWTkd4TnE4M1UtbVkyRWJMSFg1d3NDRjhUbmZrMFMwNXRlQ0hCVHB0M3Q0WlHSAZMCQVVfeXFMUHdOcFhIM2VVM0gtLXVxNHNueDctWGxUcUlLc3Vhal9xWGFDYl9HSDY1U3hLV1dNY2dGbzlEYzc0V0pNeHRDV2VSWE9ubUNKTlRVc1FPMHIxbEowbHlGUEVjTG1kZkpBZkNWdU13T2FyREF2dnVCNkN5SXg5VVA3djFCQkdWaVpYUW1UZ2oyNElDaktRTEJwM1dGMW05VVJkZnczSGdLRXRBdlVQZjVKMmIwRW5FZlFMRURQdjJFSlZtam5jeWtscWttZG92UU90UUJuaXRmVFVRWTJ5TVBPOEtUZnZsQ1pncUJYcjBwWDVZLVY0WDBueG1abkJQN3pWcGpaMWVBT0hiMHdUNGk2d2lhT0U?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-19T08:41:37+00:00",
+     "title": "India set to lead APAC office leasing activity in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjVhS1BpbjJPOHdBb2hHSUJfOU05TWlZeFBuS3liSElKQU1jLVEwREp6OUliQndLTmFJWHJ4d3NmX3JzZGNKTGt5bVJmUE01bnJWOVlDRWt3ZGhPbmZkMU15ZWJOMW5TOXFyV1BGVVB0MTNaNHNjWWo0SUNLQ2JacFVzM1djdXVwWG96TF9tQW5QbW01cy1nbF9TSlJZbWFENFRmcnNJLWE?oc=5",
+     "source": "Real Estate Asia",
+     "published": "2026-12-21T22:00:00+00:00",
      "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "National real estate firm expands in downtown Denver",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlhGT3BkRU9TaWxBZjcxZkpOaXgxSzAxc2dYOTNaQVBkZGZjV01VRDZWUGhmVWJnV19Hb09xNmZqVGdWOXJLMXJzUkl3NHU3Nk5VQnZ1ZEJ2OWZ1RzlxQm45eElvTE9DVFhPc1ZEWVJja2x2OGtjVFFxcUlKekpIZjl1RjljblB4amNTM29qQlRpei0tMFdQUUdkdEs3S1M0akVtYWxkVTc?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-21T21:45:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Q4 2026 Real Estate & Leasing: When Does a Former Anchor Start Paying Rent Again?",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlZtRHg1dVAtM3dKeDBZNC15NGN0N3p1TGtzU3U0V2VnbVNjNExsUzFYOWRJNTNDS005OVVBdktuclFDM0tDYi1rRDdEak8yUXluX3hHUy01MkFCcDlvTHJ0S2JRNXdnbG5NakdjSDBKWTdHTjBueUw0cWJmS25Nck1CRDFTejVsT1dSTXM0WmxwUENDbjRYQ3k3a2pSN0wySmQ3RUxvekNRZzhqSFJpRzM1Y29rQ0YtZGxGZ01n?oc=5",
+     "source": "Retail Insider",
+     "published": "2026-12-21T20:39:31+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "The Great Cap Rate Puzzle",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVkxsRFBCQl9hVUdPWDVxRnNxVjNaUlJUcVg5MTgtLVhOc1ppMVp0aWlNazNsSW1yVnV2dWV2cXZMc3lsY19TNVBMQWpKaUxUemdwbkVKbGFZUkFIM2V0ejNnanJuNnlWUHBwYlFn?oc=5",
+     "source": "Shopping Center Business",
+     "published": "2026-12-21T20:07:43+00:00",
+     "summary": "The Great Cap Rate Puzzle Shopping Center Business",
      "image": null,
      "impact": 0
     }

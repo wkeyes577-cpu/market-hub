@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generated": "2026-12-21T12:10:33+00:00",
+ "date": "2026-12-22",
+ "generated": "2026-12-22T12:11:21+00:00",
  "categories": [
   {
    "id": "hospitality",
@@ -23,20 +23,20 @@
   "2-year Treasury yield": {
    "value": 4.81,
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": 3,
+    "value": 7,
     "unit": "bp"
    }
   },
   "10-year Treasury yield": {
-   "value": 4.99,
+   "value": 4.98,
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": 6,
+    "value": 10,
     "unit": "bp"
    }
   },
@@ -61,32 +61,32 @@
    }
   },
   "SOFR": {
-   "value": 4.17,
+   "value": 4.18,
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": 2,
+    "value": 5,
     "unit": "bp"
    }
   },
   "High-yield credit spread": {
-   "value": 3.71,
+   "value": 3.65,
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": -5,
+    "value": -15,
     "unit": "bp"
    }
   },
   "S&P 500": {
-   "value": 7196.6,
+   "value": 7301.33,
    "unit": "index",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": 2.13,
+    "value": 3.33,
     "unit": "%"
    }
   },
@@ -111,12 +111,12 @@
    }
   },
   "Mexican pesos per U.S. dollar": {
-   "value": 19.839,
+   "value": 20.064,
    "unit": "MXN",
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "change": {
     "label": "1-week change",
-    "value": 0.48,
+    "value": 1.13,
     "unit": "%"
    }
   },
@@ -133,6 +133,26 @@
  "candidates": [
   {
    "id": 1,
+   "title": "Rosewood Hotel Group introduces The Carlyle with new addresses in Dubai and Tokyo",
+   "source": "Hospitality Net",
+   "published": "2026-12-22T11:57:46+00:00",
+   "link": "https://www.hospitalitynet.org/news/4136208/rosewood-hotel-group-introduces-the-carlyle-with-new-addresses-in-dubai-and-tokyo",
+   "image": null,
+   "summary": "Rosewood Hotel Group expands The Carlyle brand beyond New York with hotels, residences, and Café Carlyle live entertainment in Dubai (2029) and Tokyo (2032).",
+   "category": "hospitality"
+  },
+  {
+   "id": 2,
+   "title": "Cronheim, Vista Arrange $21M Loan for Refinancing of Hampton Inn Hotel in Downtown Huntsville",
+   "source": "REBusinessOnline",
+   "published": "2026-12-21T14:34:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
+   "image": null,
+   "summary": "",
+   "category": "hospitality"
+  },
+  {
+   "id": 3,
    "title": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
    "source": "La Revue des Hôtels",
    "published": "2026-12-19T12:25:28+00:00",
@@ -142,17 +162,17 @@
    "category": "hospitality"
   },
   {
-   "id": 2,
-   "title": "All-inclusive, shaman’s ritual and all: the Grand Hyatt Los Cabos hotel opens in Mexico from 635 dollars",
-   "source": "La Revue des Hôtels",
-   "published": "2026-12-20T11:54:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakxkQWl3V09na1ZWZG1GTzBFcjZyY2NCLVpJc2hBemlWVElaSGtoQWlwNFNLVHBjdThkTUhqcHk5UGYyZUlxZ21felU5SFhiX0lwNTBpLTFyNm1HeFJJTUVtYWlLV05xYUVsRDVuRDlWYXI5YUxWbkJZWjJ6YU1NOVdwSTgtNzg?oc=5",
+   "id": 4,
+   "title": "Grand Hyatt Makes Los Cabos Debut With Luxury All-Inclusive Resort",
+   "source": "Travel Market Report",
+   "published": "2026-12-21T10:57:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXh2M1JESGFfN0RhcTF3eDVqVm4tU2pmUkdLWWF3UHJfdS13SGdFenJwYUYzeEY5TFpIRFRpaDdrOHd1NDNvTU5sTUNfd3NybkJ2NklNWTZHc09kcUg1b3YxSlpwc2tncHo1aGM1VHJjNkQ5TklHRXFhaEtMTWNBNUxWQnFRQWs0eDltM3lZcFllN3lHUncxQUY4TW5KQmJDd2Vya1lUZWxKVDFBUXp4eVBIX09kTDJBc29zcFRfVFB6YVJITU5vYWl3?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
-   "id": 3,
+   "id": 5,
    "title": "Grand Hyatt Debuts in Los Cabos, Accor and Qantas Part Ways, and More Hotel News",
    "source": "Upgraded Points",
    "published": "2026-12-19T19:00:00+00:00",
@@ -162,7 +182,7 @@
    "category": "hospitality"
   },
   {
-   "id": 4,
+   "id": 6,
    "title": "Grand Hyatt Los Cabos Resort, Golf & Spa Opens in Mexico as Brand Makes Its Debut in Los Cabos",
    "source": "Hotelier Buzz",
    "published": "2026-12-19T06:27:12+00:00",
@@ -172,531 +192,511 @@
    "category": "hospitality"
   },
   {
-   "id": 5,
-   "title": "Grand Hyatt Just Opened Its First Ever All-Inclusive Resort In Los Cabos",
-   "source": "Cabo Sun",
-   "published": "2026-12-18T14:21:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDA1UW9FdzJHeDJOVXl4Zy12a0tRd3NsWU54Y0tBRkxFZDM1WFdWTEJKTmV6UHc5eGhIVHA4X2tqMWd3WUEydEE2TExKRnFtb285S2prOFNuMkpia1dHbjZNdGx6WVNhZjhReWwxcXlqZjZrcmRUY2t0MXJwM2hFUmtuemtGVUVoM0owU2o0SEFEQ2ZQOWZzTFpxbXA?oc=5",
-   "image": null,
-   "summary": "",
-   "category": "hospitality"
-  },
-  {
-   "id": 6,
-   "title": "New Opening: Grand Hyatt Los Cabos Resort, Golf & Spa",
-   "source": "Travel Market Report",
-   "published": "2026-12-18T13:57:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWh0U3RacEFjd2R1QUFIaWdURDMydUlBOXZIRUEzNFJHLVZqRC1JMWF5VDg5aVJMT0poSDhLa2RsVWgzMUIxRlM5d1hrVGw2NG55WTVUdHhSWm41RHhRUlZfTFNkUFAxdXpTS244UkM4UlpxYjlsSmZCY0pmbGdqRFM0cUF6S3RfUXJmdmd1VjdmSUd4N0trUHQ2bHpHOGFsckdGZHRaRXRkZFkw?oc=5",
-   "image": null,
-   "summary": "",
-   "category": "hospitality"
-  },
-  {
    "id": 7,
-   "title": "Grand Hyatt Makes Los Cabos Debut with New All-Inclusive Resort",
-   "source": "https://safariindia.com/",
-   "published": "2026-12-18T07:25:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51T2kwcVBYaUhrN0p0RVo1YmZuRzRhOVRQQnlsVWljSF8xOTA1WDVfNm5JRC1uTi1PV2JyYmVsY3RRWm8xRUQyQjhOYU9ncDNOZXd6dVEzOGM2SWMzQlpaVUJWaV9qazZnS0E?oc=5",
+   "title": "U.S. hotel performance for November 2026",
+   "source": "Hospitality Net",
+   "published": "2026-12-22T11:34:02+00:00",
+   "link": "https://www.hospitalitynet.org/news/4136202/us-hotel-performance-for-november-2026",
    "image": null,
-   "summary": "",
+   "summary": "U.S. hotels posted RevPAR growth of 7.6% year-over-year in November 2026, with 22 of the Top 25 Markets showing gains; Chicago led with an 18.5% RevPAR increase.",
    "category": "hospitality"
   },
   {
    "id": 8,
-   "title": "Colorado Mountain Hotel Market Outlook: Weathering 2026, Rebounding to Record RevPAR in 2027",
+   "title": "HVS Europe Hotel Transactions Bulletin - Week Ending 18 December 2026",
    "source": "Hospitality Net",
-   "published": "2026-12-21T10:15:40+00:00",
-   "link": "https://www.hospitalitynet.org/report/4136171/colorado-mountain-hotel-market-outlook-weathering-2026-rebounding-to-record-revpar-in-2027",
+   "published": "2026-12-22T09:26:39+00:00",
+   "link": "https://www.hospitalitynet.org/news/4136198/hvs-europe-hotel-transactions-bulletin-week-ending-18-december-2026",
    "image": null,
-   "summary": "HVS forecasts Colorado mountain hotel RevPAR will hit a new record in 2027, recovering from a 2026 dip caused by poor snowfall and wildfires, with occupancy returning to 60% and ADR growth near 4%.",
+   "summary": "HVS weekly bulletin covering six European hotel transactions including deals in Norway, Spain, Italy, England, Switzerland and France, with values ranging from boutique Alpine resorts to a €62.6M Oslo",
    "category": "hospitality"
   },
   {
    "id": 9,
-   "title": "Playboy Completes $12.5 Million Miami Beach Hotel Acquisition",
-   "source": "The Globe and Mail",
-   "published": "2026-12-21T09:19:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWkNfTVlWSXJnOHJsWDFxdUYxYWFWdnR6eWhXeFdEcmZnRUI4QV9IaTljYVVsdDFXclJKQU1rbktTQ3JxWFpBUmRFdlc2M0R3dldlUmZ3OUxra1h3MUJOXzloMFVNLTZLcWFmUWJHemtiWHZrOENzZFUzMjJHTmlpN3dLaDdLTHc0RGZPSm54ZFhlUmpkZjBnZ24td1MySzdMOElqQ1luZGNrZW9LaUxjd0x6QUJUR3o3TDJoUTNTTHQ3VU1OS0lZdFRQTDNpUGlxU0FfYmM1Si13RjEwcUtKTQ?oc=5",
+   "title": "New York’s jazz-era Carlyle hotel set to expand to Dubai and Tokyo",
+   "source": "Travel Tomorrow",
+   "published": "2026-12-22T08:58:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFpiamVscWtIeWpFTkZnNkpSU0NZb193M3RsNXJGOFpjakxaYXpkODJMU3Fod2REdDJDODlZWG1aeDFsRDJrdnNNbkVNdDhNMXc2d2g0RzRBN2JxbGNxQklpOUZwNXhNbDlER3dvZGxpd1pCZXMyRDdScnk0SW9xcjV5U3I1ZWFZUjd0c2JvRE9jVXV3MnJlTA?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
    "id": 10,
-   "title": "IHG Expands German Portfolio with 536-Room Dual-Hotel Signing in Munich",
-   "source": "Hospitality & Catering News",
-   "published": "2026-12-20T00:08:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdG9QZTNLcWRCcGVlanV1M0ZkTHJoNU5oX0hMSDc0eWRMbkhQVmJrLWR0MXBudWVqb09oWkNZUng4blRkc3ZQeHJLelFEajhsdHRMUHkyei1nNjZ1UF84RDVjODNlcXRKVnQzXzdtbXVUdjVwcUpZZmVQcUZ2b1ZTNE05MUNQY016bFFVREg4WHlDWFFfYUUzRS00Z3ctXzMwd001bTJpaWVuRlZBeEk2YU1GcEU0VHhKWEFWOHE0Mjg?oc=5",
+   "title": "Denver Hotel Market Outlook: From Stabilization to Record RevPAR in 2027",
+   "source": "Hospitality Net",
+   "published": "2026-12-22T08:10:33+00:00",
+   "link": "https://www.hospitalitynet.org/report/4136195/denver-hotel-market-outlook-from-stabilization-to-record-revpar-in-2027",
    "image": null,
-   "summary": "",
+   "summary": "HVS forecasts Denver hotel RevPAR will hit a new nominal peak in 2027, driven by group demand, convention center expansion, and limited new supply, with ADR growth near 3%.",
    "category": "hospitality"
   },
   {
    "id": 11,
-   "title": "Marcus & Millichap arranges $75.1M recap for Miami hotel",
-   "source": "scanx.trade",
-   "published": "2026-12-19T21:20:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0ZfcGtlZDdMeDMzT2RFcGhtVzg2SlUySDEtWXZHUnpsWjQyRmlXTy15UjNkMHVycG5Udm9DM3Zld0NaWFRvZk02OVliZGZiY1FHd2tGd2lkajFHLTFGLXg4RlVCeGtrZC1XV2JqTVNuZ3NfMTZmZHJpU2FUWHNvYjhLRC1MajJPdUp2TVEwaG5Hb3BXUHVIX0hPSmJZSDd2VnNfVWJ2WjRTcXpi?oc=5",
+   "title": "San Antonio’s first River Walk hotel reopens as Sítio El Tropicano",
+   "source": "Travel Daily News International",
+   "published": "2026-12-22T08:04:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXFUZGNWempKWE5UNVFTeHNETTVVM0lXYzBnMUhDaVBpQzhYY1NHUzB6S1lfTlBCTHg4YWpFdXk1NFhTamtrLUtLd25TRzBQR2tHMXlYTHdjemptbi1hM3RLOU4tS0dYUi1jSUxRbkh5Y1RiLURfUDlIMTF1Y1dIWkt4WHM1ZjlzWG5neUVHSVVZbXE2OUpN?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
    "id": 12,
-   "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
-   "source": "Hospitality Net",
-   "published": "2026-12-19T19:09:44+00:00",
-   "link": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
+   "title": "The Ruby Hotel: Tierra's Texas",
+   "source": "FOX 7 Austin",
+   "published": "2026-12-21T20:11:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sdi1VSEJLc0kxM2F4bVhHdTFxdWNKanBnaWdtMTd0Vm82ZjduQTVGRVRzYW9VcmYzRmhzbU9GRlg2UHhXSmxzd29iYTV2bko2YWZDTHVTRkRxeHZ6N0dITzZhc9IBaEFVX3lxTE55SF84Ul9KNmxFaTA0YWdWUGNhTkVUOGxucFZDYUZBSmhfVzFyTXJGNE5hTHhYZ2F6NUhSZmtNMXViazgzandTb3J3TGRkRG5PZTFfOEhOaHpadkUyRF84ckUzek1SNnEx?oc=5",
    "image": null,
-   "summary": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment.",
+   "summary": "The Ruby Hotel: Tierra's Texas FOX 7 Austin",
    "category": "hospitality"
   },
   {
    "id": 13,
-   "title": "Gunter Hotel Christmas Ball San Antonio Dec. 22, 2026",
-   "source": "Hoodline",
-   "published": "2026-12-19T18:41:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXh5SmU1WXhaZWxTeVRYLVdmSVdvMVhnU0x3YU1PVFRJRjQ2cVQxQzBWN0NLR3o3MHNtNWlNSkQ2R1JuWlU2UklMTFFRTnU0Z001Y1pVd2M2bENydEFfS0lTSEpRcHRHWmx6eXRWcjZrOW5aSWFyeE1JY2Z5Z2ZJUmZvQTNOV2NiMTdLRkZLaXBrT3E1QjVoV2JLdzdLSjREbGZvRnBQNFViX0hOMDlzNg?oc=5",
+   "title": "Gencom Acquires 1,218-Room Hotel on Chicago Riverwalk from Marriott",
+   "source": "REBusinessOnline",
+   "published": "2026-12-21T17:39:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjdxbTM0cDRtaTNpVEdIVmVGbXBrcmEwM3g5NkM3TmxUSFd2OWJJWEhBaEsxTndxUTFSZ3pJd2lqb3l4WUxIVW9xVUVya1ZhVXhabVFSWXFqcl80bkc3T3ZDQmEyV2NoQ2hjS3lQM2J6eEhjNzdQcFBsbnV2S1JrdmtXNm5tZlcwa2RGMXE5VUJHSjl3aV96d0RmSnI?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
    "id": 14,
-   "title": "It has 282 rooms, 102 suites and 119 years of history: New York’s famous hotel from “Home Alone 2″ will close for at least 4 years",
-   "source": "El Cronista",
-   "published": "2026-12-19T17:52:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQemE4ZzE0UXFLUGt0Y0k5VFBEMG9IRUVJdFR3Ni1na1NIbk5PNDJ0aTJmNVN5NFl6LWpXQ245SU8xelNfVUhaajA5bWhxcC13SVFPMmNQY1M5ZFhWQzl2Q3o1Vno4eWlRVWVPYU1iaTdXQm9QaWptb2lDeDU5VnlKQVNUSV9wRi1jUnZ1R0c5SERZcjN3ZEFzZV9qUkE5UjhGU0dYS0ExUlZsZWEtd1V3ZHpBclBGUHVqWXFRNGNjZDB2NDZ2TDZmcFdRVGVZVVpqQmZldjhUSGR4eGVyWncxeWd0Ui0xRFN0elFYdHQtb0dheVFaMGU4?oc=5",
+   "title": "Fewer Rooms, Higher Prices: What Los Cabos’ Next Wave Of Resorts Means For Future Trips",
+   "source": "Cabo Sun",
+   "published": "2026-12-21T17:14:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2NWTjBsQUw5VHBwVUZKREFQU2czZXBQQzVoZjMxZ0Q0RWs1MWlJUTkxMmRGbUtDTkRVU0lSOVFJQUc4Q185TkVFSWNuTFVWWXcxQklRZjd5WEphdTZTZlducFJ1alJTTktqR1M1M1UxVDNIdjRIX0Rmc2hxSGdrZlN2cWVnSjdPaFJXV1k2ZGdmRHp2ZHpMUnpaM1N2V1BPRFE0VHFCYkdZd0di?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
    "id": 15,
-   "title": "The Untold Story of New York's Most Iconic Luxury Hotel! 🏨✨ #ThePlazaHotel #NewYorkCity #Manhattan #USATravel #ExploreAmerica #IconicHotels #DiscoverUSA",
-   "source": "NewsBreak: Local News & Alerts",
-   "published": "2026-12-19T01:02:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNbVhsR3k1T1pvRGJ6UVBPQWJHZmtrQ0tUelJGaE1aa2tlc1hWNC1JX1RDNEIxTVY1S1BpRFZKYUFvQ2VpQTlaeG5FLXljcHhNaVQxUXhTQ01pbHpsYVFyaFZGd0txM2ZrVXRSY3NIcG42eGpWRHFLUUZtMlNzaFhnSXhzcU9QdmxXQkpvQ3RYTkRJSE8tZnc3VTlHNlh5LUpVTEs1b3pSa1JIcTVWbjRnTG9Wc0g1U0VzaC1VcEtRTVJkbDVJTEhGZWpkZ3JNVHJ2TkRaZVVfMTd5UERaVzltaUVCdlg0bmtJODM3MXhndjh4aWdDWnpSd3p2TGVOLXljd3Q4ME00cWdGbTRSSTlBVE9IdGxiUlRmOU55cExGY2lUWWFHanVZVXR3?oc=5",
+   "title": "The big new hotels opening in New York City by 2030",
+   "source": "Markets of Tomorrow",
+   "published": "2026-12-21T16:30:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qLUh1azNtdEpaNmdMNFA3bGFTTF9MZnpMOEdsM3V0azFrMEhsSW9LYWVvUDI5bG9uYWdUNVRQZlRoMEVraXdNaFFiTHVDWjR6dWcxbTE3OHk5WkNjMDZicXF3?oc=5",
    "image": null,
    "summary": "",
    "category": "hospitality"
   },
   {
    "id": 16,
-   "title": "Retail real estate: From occupancy rates to maximizing commercial efficiency.",
-   "source": "Vietnam.vn",
-   "published": "2026-12-21T10:43:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1hFZnFjcFRTOUNzVE00MW1lenRoY05RNTlFMVlEOGNQSUlrX1BKS3BFOEF6UmcyYVM4R18ySWxpaU43eU55MjBtVTBwcHVkV3FLX1ZzeUJUa053UEpTTXVEc0t4V1JZcV9WcXZEZHNNcmFGM1pOQnZOSWFwVU9fOEQ1NlZVWVRpWEZYUkplUTM1eU83enJkTGt0Vmg?oc=5",
+   "title": "Growthpoint Properties Australia (ASX:GOZ): Can leasing offset higher rates?",
+   "source": "Kalkine",
+   "published": "2026-12-22T07:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2p2VjJ3eGpWNS1GeXdxMzM2Z1RHMkh5d2h4WjhrMDRvdkxyNkJybGdTTEhBYktySzhEY3g5Y0Q2UDM3SVg0bW5ZcEEtS2hBZkFneWVDcjNMRmtXRGkzQkkwLVo5NTI5QWFhRmxaVU83ZWRqOWdRdGRlMzc1b2NtMDl0N3ZSVjl0WjhsNVJJYk1UdldJVDJVTFhldnBZeFFzX3pWTXlwTkRQWm9fWU9oZw?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 17,
-   "title": "HUD should probe $2B Chelsea public housing rebuild, former state senator says",
-   "source": "Crain's New York Business",
-   "published": "2026-12-21T10:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzhOSnBpZml3bHkyVkF0MHF5MXd4Y25BSko1ZDR0UzhTRHJuRUdsd0p6MHJSQW1ITzNCcWFVX3BDLXNpRXhvdlZuYWlQTzJRUUc2MUV2Zmk3bXJ4YXU4UmdBTmpyLXJDaGlsTnpCdmh0Z1lPSnB5dmV4SG9acGFZakNpNHdTSi1nN3hzVTBfbmd3NXdSUDVjQ2V0N1FseFEt?oc=5",
+   "title": "Blackstone Mortgage Trust pursues $244 mn Terminal Warehouse foreclosure",
+   "source": "Beinsure",
+   "published": "2026-12-21T16:15:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 18,
-   "title": "Harborplace’s troubled mortgage raises questions about proposed city investment",
-   "source": "Baltimore Sun",
-   "published": "2026-12-21T10:03:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdENZQjNWMnBWdnRiN2V4OUVaNW9LdVVwdGJGbkN3NWFEN2hLRGd4dkkybWRVNmFBM3F1cGpRNDVENEd1UVloUHdkUWVwTGY5QWdNOWNGMXJteXIweVZDc1dvRVlYd09tTzRfZ0hnelhPSDBNc01sUWZvNnM5RkdYSVVyQmZISmc?oc=5",
+   "title": "Commercial real estate outlook optimistic for 2027",
+   "source": "The Globe and Mail",
+   "published": "2026-12-22T12:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 19,
-   "title": "Weichert named exclusive leasing agent for Red Bank's 'The Sax'",
-   "source": "https://themonmouthjournalcentral.com/",
-   "published": "2026-12-21T01:13:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlg4TW1BamwzRHVyQUlXN1VqVHdUbDFKckZydmNGaHBMWkZKUkFvaW94aHFyMFhTYjBmRGphRDNETHRvWlA5N2ptdmlsZXpKOTVSOXg5bURMLVE4LVp0SXJkc3laMUtyQS0tQWcwOU1BVTNVemxXZlBDRjNKZHdfNXFpUFpRelJvX0ZtYWZxVXRXcllLYmJxYnkxZVE0SmpWdmVpWEVIRlJMLTdEdkxkMjlHUQ?oc=5",
+   "title": "Mangaluru: Bhandary Builders expands its commercial real estate portfolio with Iniha Business Centre",
+   "source": "Daijiworld",
+   "published": "2026-12-22T11:24:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02NmowYjlaSjc0c1V4UVFHX2k3aHZfcjZjei1BRGZNbE1hbjFxTmNZLWZMalp6ZmM0N3RhZ2N5SG5zMzI3WWVMMGV4d012OFZjQURaVEYyQmg0RXlfbTQtYzd6OHM?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 20,
-   "title": "Partners Real Estate nabs multifamily team led by Heavy Hitter from CBRE",
+   "title": "Family sells Plainville golf course to homebuilder, then buys another on Cape Cod",
    "source": "The Business Journals",
-   "published": "2026-12-21T12:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0NYblFTbURBT2J6elRkdHgxRXhnOHhqRXYxbHJPbHpXLVZsdFBiTEY4NFVfMEF2S3UybjFORXk3RXhpTnplcUtwdmJMQnZaWG54azIyOWs5R2V2Qm9GbFFHUlRpZmJlTGlJdHlrZENTNTFiU0NpV25BRjY3bFcyNld4X1ZiNUZNSGlVaHZib1p0bFRqajBCWG5RTjJoNDJHUi1sdk1ZQ1U0Zw?oc=5",
+   "published": "2026-12-22T10:58:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmVGdWZ4amctRER1ZkJ0Q1MtTFBENTZFdUIycHlIZjZkNW1ZRmhOWUhvSHFoaHpBX0drM29fLV9KRjVVN2xtdkNMX1FwdzB4MHdISUc1QWhaNDAzUzJPaUFGZUlUYkJrdmNNXzNENlBGX1BodWlUQV9BRlUwVFRsaEZ6RjhqbWM0dUMzbVM5cU00bUlWWS1VYmZEbw?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 21,
-   "title": "Arkade Enters Commercial Real Estate with Rs. 10 bn Office Project",
-   "source": "Construction World",
-   "published": "2026-12-21T11:46:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnZYVW52bVU1RGpZVFJ6VVRlQ1ZjOGJIWmt6aVRXUGVIdWo3OWNtY3JBMW11UEVzb2ZlamJPT3lrM0gxaDFHODNSZDZINDZnd0dpOVRnTl9oSWFvbXFhOTA0NGJOMmYtTmNaV1lKUTlBNk9ySmJnM2NaYkt4VTVQbVdzdXdwaW5TU1Bzb2tGS21wYWlicGNSVmNXRy1jVmxaNDBxbzZuU3hFMV9yZzRITzZYNk1mSDByTFJUQ2U3MzdocFpGeExmQjVTTHBvTWw3alhzbTZBdW8zdzFvbnpyWVl3?oc=5",
+   "title": "Cushman & Wakefield Appoints Jerry Kingsley As Managing Director for Southern Markets",
+   "source": "Realty Plus Magazine",
+   "published": "2026-12-22T10:31:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVBrd1hkMUhGQno2Y09UMGtjLWlxZGZva1hkN0hKSFlOa0s2X1M0LW05WFA4cFFiX0NzRU5ZclgyQlJKcE5XdWhqeFRuQlo3TzlQZWFhUUhpZER1UHF3LVVrVS1UUl9TdTdtaElQaGhFQlZWeDg1SXpCaFBBcGRjcWsxeUpmNkNmaUs0bjdZaDYtQmJPbUxBd2Nsa0lnYU5JdDFOb3ZINEJza1gtSkdmcTZlaFpGWHpuVUM3Y2JsZjZ3LW1qa1lrcHZmbGIxZmJ1?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 22,
-   "title": "Singapore Real Estate Outlook 2027: Why Grade A Office Spaces Are Becoming More Valuable",
-   "source": "Business News This Week",
-   "published": "2026-12-21T11:09:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR05xeklNQy1CaXRpMkRaaWhQLVB5V2pYQ2J4M2tVX1dVbnU0b3NRQkNLZ3FOX29od1VoU0xzbXMzNHNCWWRCUHMwcnUyWTdjMXVxRW80cUxaUFN2ZWVTY09TMVlOckxyeFhwZnBvdFIxbmNsbFZFamlYeEZtUkxrVnhlRVhlNGcxejFLSnp0WWJMX3hUcVNueDhTZHQ1elVKdXZzc0xLS25WeXlYdGMwOUFXa3o3U0dFTUFESjZQX3k1Zk12cHRKWTln?oc=5",
+   "title": "Developer Behind $1.7B Westside Village Expands Into Retail Real Estate",
+   "source": "CandysDirt.com",
+   "published": "2026-12-22T10:07:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWF6SENjUzdiWlhlZUpwMTEzYkFEV0RONnFHaDJ0ajBPUTBtQi1SQ2tCUWtFY2huRnFVQi1ITXptdVpXTEJZb0dnUmY0alJNbkhCX0d0SXRaSm1OTXBKemZXc2FpWUpSVVZPWkZDeGpaWFZYTUNsN003Si1nMjd6RkVLVmZlX1hiMkhzWmRBNnhNbnJlR1lydk5lVkRGbXJYNnVlbXhHOVg?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 23,
-   "title": "Why RioCan is betting on Canada’s other real estate shortage in 2027",
-   "source": "Financial Post",
-   "published": "2026-12-21T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNWdqZnUwYzVlNjhZN2owSGZpUFNSa0ctOV9UaFRRYjFETTlxSmN6RTVYSElxR05STmsxcUxDVTR3WTF1ajZNbVBaeTdBYmk0ZmZrQnJzYlV2d1pkZXRJOS1IaUpqLTZHb2xvQzF4YUF5U2RpVV9FMVRoWTBsOUQ3NmZlaVRhRWd4Y0ZaaFpGaUtGRWZWcklaMklIeDJreEZYX2hYUnhXaWNaTXltM3lRYk9CODd1QQ?oc=5",
+   "title": "MEYINPARK Hung Yen positions itself as a research, production, and supply center for a pure, smart, and sustainable real estate ecosystem.",
+   "source": "Vietnam.vn",
+   "published": "2026-12-22T09:53:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkZmRnJfczVJSWZRdVJ5R3plckV2dDZENDFRNWlnVWoxTElhTDc3YXhnYndvV3cyNDVaRGpxMGc4VkF3OGNxeVB6ZmNPRWJXUVU5MTBBWUhZNEUySXpMaDdKN1FIRVctWWRYVkhyWE9zWjdrWkpWc20tdHRyZDFYSHlrY0RRTnBkaXlxNk9DRVpDdWxtOXZ3VjB1bmVuSjRLcjVTTzRybDE5VGU1OEdhSUJZTDV5VTlRblU4aHZvS2xMTTM1ZGZNNGpzZHQ0d05MeWJ2bThJRmRRSF9FQ29GRlQtODNCWGc?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 24,
-   "title": "Top stories of 2026: Spanberger nixes Tysons casino",
-   "source": "The Business Journals",
-   "published": "2026-12-21T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkZjdTFfR0k3SHlZaXB2S0NlbHdHbzJhNWQxTHZEQmJ3ZVgtb01kbVZUQWZoMFd5bnItUHpNQ0owdFRaWVJKaFlJSktjZ05EVmYwNXBaMjRUTWcwZ0pNejBlQzRNOHZXYXlGVE5Ca2lJb25UVTZKT01Ha3BfRnEzelBwYjFtNlZNOWlYX2E2cFFHX00?oc=5",
+   "title": "MMR Real Estate 2026: Residential Sales Touch 72,804 as Mumbai's Growth Expands Beyond Traditional Boundaries",
+   "source": "Dailyhunt",
+   "published": "2026-12-22T09:31:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOR1B3d1dKZGs3UHlxOUdOWkVDemwtTEtWQnZVYXdTcmZ3amlEdVdTYkFGVDRpbUN5Q0MzVlVjS0FTb0ZCanpfOHF0dlN3N3dTMFlpbHJVY0VYd2tOUWVvQVgxcmVMWklTU3RBdGw3WngyU0FFVjQ2UnFkS21aZnVYaEVuRHlYclZVWGlYQXBDWDZUX1FnTlJFOVg3TlBJRFE1WHZQYnpjU1VvMjN2UmNoQzhmeXJSSjBwOEs4NjlvNUlPQ0ZnbmZsS1d1RXYtQTZ0NGplajJzNG1NODBTYUd0TW9xRWtOZ3B0U3JQZVRNczRsalY5dzN4YVh6ZmhVVjgxekFFS0tCTHJrYTNyX1BzMFJmYV9jV1VNWnA3NW1MVUw?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 25,
-   "title": "Northland hotel faces potential foreclosure after value drops 55%",
-   "source": "The Business Journals",
-   "published": "2026-12-21T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDlva2hOMWdNSExsQ1h0V3JtdGdyRWZMcVlWTXpkMXlqeURaYjFQaURDVjdOaTJ1ZVZMcmxIdkxpUFJGR2VjeTdBcUUyWlJpQTNkRDlDQXlmS2xueHpJc3VTRkp0emR5S3k1bWQwQ2hncV9yX0lMWmUySmRJcEh2Q3BjdDhUVWppUGgtUTZsTnd2N21uMDBJdFc5S1JpVVNQSTRrMGpHRTU?oc=5",
+   "title": "Trend Report Announces 2026 Best-in-Class Commercial Real Estate Award Winners",
+   "source": "Real Estate Daily News",
+   "published": "2026-12-22T07:30:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDZkWVNBMUVWeFlRT0l3NmtvSUNjVWNDWm9zckRlX0pIMHlvTW54bzQ3VjJyajY0NHQ4dDRVZm5ReTVkWGhZLXJqTnN6a3pDNldEZHdhZVhoZEdSWlZPUG9WYk9tZ2s3N0Rwb1ZNRExQaE1mZ3hWRDRXX0RoYTJKMGc5U2RMNGFJaTZxQ3dqS3p1SDBhcklrTU9MQWJoOXZOVHdzZXc4SkZKZFNLWEZ5Zmtn?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 26,
-   "title": "Ares Takes a Second Look at Office",
-   "source": "Globest",
-   "published": "2026-12-21T10:52:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVkRLQXI3ZnNkUVFUR29UcGROWllWUXdMbkpyX2V3Vk5HSGRHSkhXaTRpRm1pc2xBZGd0eFhhTVJsbnVZUzNEY3ZZV2lJSnhhYnJ0ZUhhdzZkRXBBZVUwcFNyVXVlbXIzTms2Z1Rva2VfZi1O?oc=5",
+   "title": "Centuria Industrial REIT (ASX:CIP): How much is left in rent growth?",
+   "source": "Kalkine",
+   "published": "2026-12-22T07:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmFiSzdQd21mNUJyMlBFQnFEMWoyMl9rSHlna2g4XzdSUG5ZVFFDVUJNMWJ5QmJWMTBzTGd4QUtVVzRLMDdXNlFUdVRUalk3VTlYTm5EUUpGYzVBQktsZmMwbW1fQkRfUEh2UkVISExCZWk2QUhNeDluQVBuaEJDZ1lDX2E2NXEyYk9vTEpaM1k4U2NhaFQ0aE5kMFFFaWhLd05DUFlB?oc=5",
    "image": null,
-   "summary": "Ares Takes a Second Look at Office Globest",
+   "summary": "",
    "category": "cre"
   },
   {
    "id": 27,
-   "title": "For NASA Glenn, development means demolition",
-   "source": "Crain's Cleveland Business",
-   "published": "2026-12-21T10:45:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeldUSE5fQlBkRWF5RnNsNzZYMGNOcHhuWVNkRTNJWEk1aUhwNXJJcmhQTmZNVV85SkRLZHNudDNTVWc5NkJkQTFTOGNpR1RYUlduUW1PNG1yZmhFVzFMN1hNTnN1SHBEUlYxV1BzREhPTEE2aWRDTkc2M3RVVUNKM2NpYzlDajl0bERrWVVWbFAwUHVP?oc=5",
+   "title": "Abacus Group (ASX:ABG): What does the commercial focus change?",
+   "source": "Kalkine",
+   "published": "2026-12-22T07:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjVra00zMEE0UVd1VHl6NnlleTFhT2hfNXpDc3V0dGpYcGZWYVdEaFZXVVpYdG4xTEhic3VGNlBKRy1QcEpCazl6ZEJteTBqLXNZMThwQVhHZUw1U25iWFRkRG1ObGoyUmFpaWFteWNFX3FRTWF0SHV3UUNfRndweTQwQWNhUHBTNi1nMEMyYUFFeHR2aGJqSXlJZzNLZw?oc=5",
    "image": null,
    "summary": "",
    "category": "cre"
   },
   {
    "id": 28,
-   "title": "Stocks post gains as investors weigh AI, inflation risks",
-   "source": "Reuters",
-   "published": "2026-12-21T05:14:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+   "source": "AP News",
+   "published": "2026-12-22T09:17:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 29,
-   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "source": "NPR",
-   "published": "2026-12-21T12:00:25+00:00",
-   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "image": null,
-   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-   "category": "us"
-  },
-  {
-   "id": 30,
-   "title": "Dollar nudges down as market awaits inflation data, minutes later this week",
+   "title": "Gold extends losses as dollar firms ahead of US inflation data",
    "source": "Reuters",
-   "published": "2026-12-21T10:25:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+   "published": "2026-12-22T11:07:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
+   "id": 30,
+   "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+   "source": "NPR",
+   "published": "2026-12-22T10:00:00+00:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+   "image": null,
+   "summary": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ag",
+   "category": "us"
+  },
+  {
    "id": 31,
-   "title": "Oil stable as caution remains over Middle East backdrop",
-   "source": "Reuters",
-   "published": "2026-12-21T10:02:34+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "title": "Republicans bid farewell to their majorities in Congress — possibly for a very long time",
+   "source": "Politico",
+   "published": "2026-12-22T09:45:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVM5dU5KQkxsOWtFRGU2QWd4TTlSVW9JbDl1MDNfYl9lX3k4OGlDSTUta1UtaE9yRWl6d2ZJd2oxM3BkLVd3ZWMzd0FKblhocXZJTDNMaS1TRTRpZ0g2VzlaUG40RjBNTmpJVHNWakV4YXZiVW1weGJ4cTlwWGhQTmtjQlY1VGU1MVE?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 32,
-   "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-   "source": "NPR",
-   "published": "2026-12-21T10:00:00+00:00",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+   "source": "The Motley Fool",
+   "published": "2026-12-22T09:01:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
    "image": null,
-   "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+   "summary": "",
    "category": "us"
   },
   {
    "id": 33,
-   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-   "source": "AP News",
-   "published": "2026-12-21T07:17:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+   "title": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+   "source": "The New York Times",
+   "published": "2026-12-22T04:02:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNblNDV0syOFNGeTU1MzNuTkk0TVZoZy00WnNFbnpTRGs3dnFVRFRWZmFTdFk0QUFUVDhWaDl0Um14RUQyejNac2pCYzhLMDNmWnRyblh1MTloVGZaQmFyak9SVlFld3IwMnNTSXBzeG5MWks3Tm8ySE82UTA1UW1lZXgwMjJkcDRVUEE?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 34,
-   "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
-   "source": "Fox News",
-   "published": "2026-12-21T03:07:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUVLcGZnMDlDam1URzZHb2VlUjJ6emNHZTRtRVhXQkZreW5VTFNua0NZaGxva2Y5YVJnbEQtSEJZOFM4d1U1ZlUwQ1ZlLV9EaDFLaVA1dEpIdXVvQmdNbGFUR2lXbVhyNzlLaFRlMlR1YUJ4OUFUTGowQnRKaXdFWUFRbU1ZVVoxQWNHRWJaZkFfU0ZnVEZpSjM2NXlUU1IzY2l4SC14VkJJWFdtVVNYdXpyY2tnSzRqSlVuaHZTajZUX1U?oc=5",
+   "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
+   "source": "CNBC",
+   "published": "2026-12-22T11:34:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 35,
-   "title": "China holds lending benchmarks in December for 19th successive month",
-   "source": "Reuters",
-   "published": "2026-12-21T01:52:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "source": "NPR",
+   "published": "2026-12-22T11:00:00+00:00",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
    "image": null,
-   "summary": "",
+   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal",
    "category": "us"
   },
   {
    "id": 36,
-   "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
-   "source": "CNBC",
-   "published": "2026-12-21T12:03:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q00gF8QVVfeXFMT3I0X1dLcUNnN1pRWWkyc3dvakRmMmlCWUd2MjhBY3hyb1hqcVk1d2lveTc0RThybVFkZXFXc1N2US1xczFINWhhQWZZX2ZyazR5SUxlVVV0a1BybzRjVHZjX2p2Z29ialhRTXlPdUNUeXdfMk5JaHdpejVzRg?oc=5",
+   "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+   "source": "NPR",
+   "published": "2026-12-22T11:00:00+00:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
    "image": null,
-   "summary": "",
+   "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
    "category": "us"
   },
   {
    "id": 37,
-   "title": "What happens when cannabis meets Ozempic",
-   "source": "The Washington Post",
-   "published": "2026-12-21T11:31:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5",
+   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "source": "NPR",
+   "published": "2026-12-22T11:00:00+00:00",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
    "image": null,
-   "summary": "",
+   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal",
    "category": "us"
   },
   {
    "id": 38,
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
-   "source": "Reuters",
-   "published": "2026-12-21T11:24:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+   "source": "Yahoo Finance",
+   "published": "2026-12-22T10:58:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 39,
-   "title": "No seat, no tip: Woman gets 'side eye' over $8 iced coffee, reigniting tipping debate",
-   "source": "Fox News",
-   "published": "2026-12-21T11:00:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUZaTVFXSFZJOVhicExSZUpkbDhwZTZjVkJ3M3FldnMxZWsxOHVtYnF4dmJUV0JhaEh1QVlidHVLdkpBUW1sM1dkRGxyM182MFJETS1jQ1ZCNlpHNEhGR0pRRzhjLW1USE15anh5eGE2clNXeHIxM0k3OTRPdm4yR3RhbzRPcTYwX2hsQXZMeTRTRzNhbnpIT2t3ZmVlV3I4Y19jZFdPYTJWaGl1bFBQb3RPX1jSAboBQVVfeXFMUGppWGNNRTFiYWJab0lhbFU1RGdmSVZNM05zZXloR1M5b3F5OVVPbHd5OW1XYzBkcHhSamg0cDN4OVlITzRMeTBHYXlWNHVoWXQxa2VDM2RVZjVVYmFlQms5Z1FGWXNNcW9yaXJiWThhSnR3VU1lbmx0Ukx3QUpEamFROFZPdzFkRDlZbEpib215UzRVc3RKWUFFX2xUWlE0SDlBbzVSLXhHS0hiaVIwdzYzcVBBREJackln?oc=5",
+   "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+   "source": "Reuters",
+   "published": "2026-12-22T10:45:37+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
    "image": null,
    "summary": "",
    "category": "us"
   },
   {
    "id": 40,
-   "title": "How Trump administration visa policy has led to a new wave of family separations",
-   "source": "NPR",
-   "published": "2026-12-21T10:00:00+00:00",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+   "title": "European shares rise and Wall Street looks weaker on US chip curbs",
+   "source": "Reuters",
+   "published": "2026-12-22T10:18:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
    "image": null,
-   "summary": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
+   "summary": "",
    "category": "us"
   },
   {
    "id": 41,
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "title": "2028's presidential swing states could be larger after Democrats won big this year",
    "source": "NPR",
-   "published": "2026-12-21T10:00:00+00:00",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+   "published": "2026-12-22T10:00:00+00:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
    "image": null,
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+   "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
    "category": "us"
   },
   {
    "id": 42,
-   "title": "A new generation of conservatives face an uncertain future after Trump",
+   "title": "Morning news brief",
    "source": "NPR",
-   "published": "2026-12-21T10:00:00+00:00",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+   "published": "2026-12-22T09:46:26+00:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
    "image": null,
-   "summary": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
+   "summary": "Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare.",
    "category": "us"
   },
   {
    "id": 43,
-   "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "published": "2026-12-21T10:45:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjNwRHdvUnVNMkE5ZXBzUlBSb2hCSWRqTWYtMHI0NkZqc1pHYnZ3a0E1MjZHUzlKY01mOHNCWFJUNFYyQmhWd1VYRGJKaU12X0ZCaFJEOHM4WWVWa19KVkE1NkpYODNjUVZGY3Q4SDNFOG1pWFNZdTZfaVdoaTAwS2VhZm1jRjB0NVB6clVreUV1ZmM5RnowcUdiQVZkVm82R2tQY0VIdnBubks1djZJdUxFaTVFZ9IBuwFBVV95cUxPOElKaHVkS0gwNnB1VHJ6cDZCd3p0VWxjWE1ZdTBvMkZmMFBnYkxnWVZadzhjdEZJMldkNkZvM3dwNU1oR3RQdmNqdUlUMnRtTmxOSG5WUXp6dG44UFprSDdTVmQ5eEZrMVRNNGFnMjVRQWZWYXZxU2FNMW9CdEhfdlZqc0V1N1ByUnFvdEkyV09ZVDRmTzNUSm9RNy03a0RmSEhQd3pCbmFLQWJPbk1zbktnRXdBaUhwcnY0?oc=5",
+   "title": "The Americas' 2026 Festive Travel Season: Christmas Tourism, Winter Escapes and Resort Celebrations",
+   "source": "Travel Daily Media",
+   "published": "2026-12-21T23:01:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZDFwWGRVbVQ4TmdCcXhMZE8zbVA5VDJ2SndFTl9lQ3hZMVFmZjlFRlVRZE1SXzR0RXNtc1A5QXJMemhhaVBuc3QxMjZZT1ljYmZpdTBRZ01KSVdwb2ZYUl9MR29LS1VkSGF3d1lPWHEyUWZUODh1ZS1KY3JTNkMyeGlYYmI5TWtNLUxkTkxHQ20welhybzd4UVVWZTV4eGhMQTFMakMzRXEtWFIwQzBESWlsSjdwaW9FSHFXY3BkbVpLNDc2SWVTajJn?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 44,
-   "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
-   "source": "Reuters",
-   "published": "2026-12-21T10:14:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "title": "Mexico Investment Brief on Tariff Talks and Interest Rates",
+   "source": "Vallarta Daily",
+   "published": "2026-12-21T19:30:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFlvbEVsV2VMdVN4ZC0tOEJnMlFibFBXbDNvYk9iNXZDTkZOZkxFQmx0VXBwQTJIY3EtRk5vZFVlTGlWN0Q1TnRwLVQwWVVVTkk5RTFsNEZwQ1pKVlh3M3h4Q0ZNV1FsV2V6ZVh1YjhnOEdXR3FERHQ1YUZvXzhwTWlwYzVjT25OMkRKcXR2cEZkSXM?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 45,
-   "title": "Oil prices up as storm Sally threatens Gulf of Mexico",
-   "source": "Yeni Safak English",
-   "published": "2026-12-19T22:25:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVZFc2xyQUhkQW93MEZ4WFRRc2d0eEFWUEkzbG1Id0doQ0ZmRkhmajY0TE1hN0NyYTJuRjdSdTZKTG9pQ1FrbzB1eWRwN1ZXTXBZVUp3ODZ1ZmF1c1RPOWJHcXFZVW5tcFk1WUl5RmNOT2JtSGRubXl5LXhjX1plR09nd25xX0xtS1M5aVhROVROdHRsWmd4WGV3?oc=5",
+   "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+   "source": "Bloomberg.com",
+   "published": "2026-12-22T11:59:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 46,
-   "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
-   "source": "Bloomberg.com",
-   "published": "2026-12-21T11:52:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
-   "image": null,
-   "summary": "",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "source": "BBC",
+   "published": "2026-12-22T11:42:30+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "category": "global"
   },
   {
    "id": 47,
-   "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
-   "source": "Bloomberg.com",
-   "published": "2026-12-21T11:40:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-   "image": null,
-   "summary": "",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "source": "BBC",
+   "published": "2026-12-22T11:42:30+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "category": "global"
   },
   {
    "id": 48,
-   "title": "Nvidia, CoreWeave, Oracle, Anthropic, and More Stocks That Explain Today’s Markets",
-   "source": "Barron's",
-   "published": "2026-12-21T11:37:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
+   "title": "High inflation shifts balance in global markets toward bonds",
+   "source": "Anadolu Ajansı",
+   "published": "2026-12-22T11:24:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXo2bmM1cTJCYWliZ3JWWkt5WW1qT0FHZnNSUF9uTUdpcVFjTjNwYjljWENBQWFTbXRFZWo1Z2otcFlqNmhCRWdMU3VrRnJJZS1falJmZXI1RHJlcFRGN3E4SzJ2WklyMjZNUEZLY3ctclhBVEx1djFLNko1d2NBZzVlaEhKc1NfaFZ1SDl6T3R0UndtZ3haNXRUY1Z1dw?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 49,
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "source": "BBC",
-   "published": "2026-12-21T11:21:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "title": "Gold extends losses as dollar firms ahead of US inflation data",
+   "source": "Reuters",
+   "published": "2026-12-22T11:07:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "image": null,
+   "summary": "",
    "category": "global"
   },
   {
    "id": 50,
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "source": "BBC",
-   "published": "2026-12-21T11:21:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "title": "Stock markets fall for 2nd day amid rising crude oil prices; Sensex drops 446 points",
+   "source": "Deccan Herald",
+   "published": "2026-12-22T11:04:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUJaUWJZb05CS1ZDVnFkM1U0YUNIN1Q4cmtPbVVSX19rRzVPWWdFVUF4N3FCZ0I3ZW03ekp2ai13MThhdE1XY2pxOGRsSXhadlZXWUpra3lBV3BfRE8xaFJkLVBMelJFOHVaU3VUV0IyM3UwNjdOZlNjcnVZdlZnTFJDQlVDbUpmWk9NTmJjR0l1TW4yUHZRRmFQOThBcFNfcW5JYlBDMFRaRFhoQ3JIajBJNEZ1SGt4TThKMHpYNHFlbkhxM3JPMkpTVFhTeDRQX2pB?oc=5",
+   "image": null,
+   "summary": "",
    "category": "global"
   },
   {
    "id": 51,
-   "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
-   "source": "Bloomberg.com",
-   "published": "2026-12-21T11:11:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5",
+   "title": "Tanzania central bank intervenes in FX market as importers drive up dollar demand",
+   "source": "Zawya",
+   "published": "2026-12-22T10:48:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2ZzdVBNZGc3b1VfcUY1QWdhQnJxXzBPOHdSeEdFeHpMOFpCRmtrbjNRS1ZQRWNhVkJrbUh5LURMZVdxWG0wSjJaeWd5M1FBVF9vLUFlQUNKRFRTbXBDUENzSnhrT0F4UGcwNHIyYmRfTEdXQWxDVmtLdTMzSllaM1dzRG1sVEFELUFfajFsSW5uUXYwTUpjNjlwUTNyTFAxTkFmTVhiWHF6TmpiNmN3N3BxbGQ0UVR5S3NBSWdSSQ?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 52,
-   "title": "Brent crude oil price on Dec 22, 2026 at 5:00 PM EST",
+   "title": "Brent crude oil price on Dec 23, 2026 at 5:00 PM EST",
    "source": "Robinhood",
-   "published": "2026-12-21T11:01:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSWdOaFd0RW9fMDZxdU14RWdLdkNMdVQ4MVp4UjNaSlZjUW92Q1M0OTcxQzNpNmFBY1MtNndYVXRYU2lqTERFT3RKcWxXMC1YMmZIYjlDamRaVFVLU2FfcXlzT3JvcndKemlVaDVDZGh0RjdFVldjQjJmR291dFBFcXE5bnkxRnB0MXhSMU9XSDd2b1NEbWhLLUFuUk1QZUJEdGNrXzd2blV0YmpPN0JlWk9INzc5WHJhU0F6QXZEODN0YnVZMTdXY3RB?oc=5",
+   "published": "2026-12-22T10:19:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXJHXzhVOEprTkRFNGNnV3R1c3F4QklTSFhKX1QycDJNMmhhcHlXaVhmX1dfQm96SkNSTWo1LUlZN2YtVVVMMkh6LUw5WElOY09XZXgzWGJKdUdVVmpsYTcxRW9XaFhEY2FkdTZxd3BCSTloY3Q1UmV1SUVvRXpnMlh6dmpiUUlfYXU2REZKMXpYMC1oQmstUUxpMHNXOWxPZWVBdG1aU2tSUXVCNVRjbWxCemhGLTlSRmpnbktLTXlMZmlPbjhJLUFB?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 53,
-   "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks",
-   "source": "DD News",
-   "published": "2026-12-21T11:01:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9UekpveWV6WENtUjdzazIzNk5raVhfazFsU2FnV0FYbmhnYzFMT3MyQlBlRktVMFNDQUFVSDlHYkRySHExQ2F4TVV5QlVBczlFblVwS19kUjNjWlM5c1hMYjdIMWhJV3d4MExZdVFyWUMxdXVhYXpRR3lNcm5hTzJpZVFqaWdHZmVwWGREVzlsQTdZWUdWNFZnTTZfZkU4?oc=5",
+   "title": "Oil prices rise as shipping risks offsets rising supply in Middle East",
+   "source": "Reuters",
+   "published": "2026-12-22T09:54:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 54,
-   "title": "Oil price today: Brent retreats below $90 as Middle East shipping risks mount",
-   "source": "Invezz",
-   "published": "2026-12-21T10:53:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbS1yeEp2UEJXd3dmSGEySUtQX3lQcnVTQVFXY0FIeHl4Z3pPVzZmYnJ5Z2dMNnhiQjl3U0xFcmZ5d1dYZzREWGVHVFRFR0dfcXNleTNwQzdFYV9qUkZwZ0xFZXJHbmFybzBxbm5aN1ZDc0NTb2FFcVZsSmxnSW1fZ0N5a3F6a3FwTkdDQXpLN0VXcjVrVmVuZVBFZDRUNW13dlpEVTBTcFZHYVYzNFhfbzBwQnZSLWxjUVdFdg?oc=5",
+   "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
+   "source": "Bloomberg.com",
+   "published": "2026-12-22T09:39:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 55,
-   "title": "US tech stocks lift Asian markets as STI gains more than 1%",
-   "source": "联合早报",
-   "published": "2026-12-21T10:50:42+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV9RMXVlU2o4eDlpa3Frb1k5Sk1oUlRIY3FDZVMzTUpyRXI3eVdiM25XOF9iSWczeVU0aHdCb2tTQmZKRDdQd0Z5eHI1QXBpV283MmJuZW43Z1dDTnQ2VWJHY2MwODFoUHkwWTBSOEs5djE4QjdQelFtb09CcFlTYXpvUVU2S21fcllUTF9laHdSMTRic0ZrMTVJZmhldw?oc=5",
+   "title": "Zelensky: Ukraine’s Own FP-7 Ballistic Missile Scores First ‘100% Effective’ Strike on Russian Troops",
+   "source": "Kyiv Post",
+   "published": "2026-12-22T09:38:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mcjFoeFR0Y3FkWENuTDBZalpNUTgxZ3pKbDBueHR0ZTVDQ29fR1BnZm5KRzl3WElFWUo0ZldNTV80VFI5Z0RBOVRzQQ?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 56,
-   "title": "Dollar nudges down as market awaits inflation data, minutes later this week",
-   "source": "Reuters",
-   "published": "2026-12-21T10:25:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+   "title": "Watch Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
+   "source": "Bloomberg.com",
+   "published": "2026-12-22T08:34:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFFnVFN5OXdBNFlyXzRXUUdoU1AxaVV3Xzc5Vnh4ajRxSHM0NjVMOWpXWGtnZUJOVWVhRTluVUM5NlhLZWFmRm1oVGZQM3Rramx4bE1PNllWcjlCLWRmekZhdGVfRXR6RzhUeTRWOVZZd3E0c185Vm5YQ0w4Q3NHWVVYaDAzN1ZjNEpMLWVFOUoyMnM4N1JwZEUxcXh5RktvSEh5eVQzaXZoTFZVek9z?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
   },
   {
    "id": 57,
-   "title": "Oil Prices Remain Broadly Stable as Investors Assess Middle East Supply Risks and Potential 2027 Surplus",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T10:23:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2I5ZENaV3lYTGJVQ3lwZ3ZsbW9IaXY0N3RMNmFnSkVwSVVxcFV6V3VVTmM0elRRMU1NRjBLYWpCRmxsZWY3N2ZPQ01pNENYempYWmVpclhzNWRpSGtJa2h3M1pJTHdaUk5XVGVGZ3Fnb1Frd094THdOMG5xR21HQzVPcTZHMk9BVFc1aFIzXzlUZGM?oc=5",
+   "title": "US Dollar Index Price Forecast: Rally stalls but Fed rate hike bets support further upside",
+   "source": "FXStreet",
+   "published": "2026-12-22T08:27:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWVGcDhlN1l6SEpaS2hhX2ZfZWZGTGxSXzZmei0zMnItZENDUWFwdzJBZGVVcjRXVXlscDhWVzZRTkJDUFJtLTRweHhPM2RzeGx6VDRUS1BEczkyRkJUZEhMeXBXZzRXQ1dTS2ZXTThoaXM4UkJlanMzWjdkVDB4Q2dGTV8zRnJEZ2lOcU5ENWZnR0ZKMmtZMnVUeDR4aUdlYmFvdFF6WHEyT0ZNTTh6OEF6bmJfRmZTS0VVZWJxaXRDUEN4R3FVd2ZfY1E?oc=5",
    "image": null,
    "summary": "",
    "category": "global"
@@ -708,16 +708,16 @@
     "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
    },
    {
-    "text": "10-year Treasury yield: 4.99%, up 6 bp this week."
+    "text": "10-year Treasury yield: 4.98%, up 10 bp this week."
    },
    {
     "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
    },
    {
-    "text": "SOFR: 4.17%, up 2 bp this week."
+    "text": "SOFR: 4.18%, up 5 bp this week."
    },
    {
-    "text": "Yield curve (10-year minus 2-year): +0.17 pp, up 3 bp this week."
+    "text": "Yield curve (10-year minus 2-year): +0.16 pp, up 2 bp this week."
    },
    {
     "text": "CPI, headline: 3.73%, up 0.02 pp from last month."
@@ -731,20 +731,20 @@
   ],
   "cre": [
    {
-    "text": "Partners Real Estate nabs multifamily team led by Heavy Hitter from CBRE",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0NYblFTbURBT2J6elRkdHgxRXhnOHhqRXYxbHJPbHpXLVZsdFBiTEY4NFVfMEF2S3UybjFORXk3RXhpTnplcUtwdmJMQnZaWG54azIyOWs5R2V2Qm9GbFFHUlRpZmJlTGlJdHlrZENTNTFiU0NpV25BRjY3bFcyNld4X1ZiNUZNSGlVaHZib1p0bFRqajBCWG5RTjJoNDJHUi1sdk1ZQ1U0Zw?oc=5",
-    "source": "The Business Journals"
+    "text": "Commercial real estate outlook optimistic for 2027",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
+    "source": "The Globe and Mail"
    },
    {
-    "text": "Blackstone's BXMT Launches Foreclosure on $2 Billion Manhattan Office Project That Remains Nearly Empty",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44ZmdpTTJKc3AxVzlOZkdxYm9SQkd3MG1HWXNuR2syYXM3RVQ0MXAwaFQ3ZnN4YVVyQlE5d1AyRm96bU1GQlg5QTlPVnJHekZzTURDSzZKeGt2cnZYTThkRVdOZ3NrcEhQRTI1aFZCVno0Q0ZjNnc?oc=5",
-    "source": "finance.biggo.com"
+    "text": "$32.25M bid tops foreclosure auction for RPI Greenville Mall property in Pitt County",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcE11QXctbHF1bnpVQ3I1THJMSUJudEFmUHhSMWVkVndwRXhYYTkxT01TdV9zVjd1WGdGYlVZcHZveHBHc190RnlTZHlIcHZYemx5U09Eb0RVakdQRm8wVVMwOGZ5b0FzN01jYlJhTkZwQTE3RUtrUGlvMGVoTURmanFwYnU3d2Y0bktiSVdQOC11bzNzemF4aVdZUk9jTVJ1VWtRYVg1cnp1cUhnREFGMXln?oc=5",
+    "source": "WCTI"
    },
    {
     "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
    },
    {
-    "text": "Listed real estate (Vanguard REIT ETF, VNQ): $95.96, up 1.16% this week."
+    "text": "Listed real estate (Vanguard REIT ETF, VNQ): $95.44, up 0.65% this week."
    },
    {
     "text": "Banks tightening CRE lending standards: 8.8 net %, up 20.1 pts from last quarter."
@@ -757,7 +757,7 @@
   ],
   "experiences": [
    {
-    "text": "Highest experiences scores: New York 93, Jupiter 80, San Antonio 63."
+    "text": "Highest experiences scores: New York 93, Jupiter 88, San Antonio 58."
    },
    {
     "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
@@ -768,55 +768,55 @@
     "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
    },
    {
-    "text": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
-    "source": "La Revue des Hôtels"
+    "text": "Rosewood Hotel Group introduces The Carlyle with new addresses in Dubai and Tokyo",
+    "link": "https://www.hospitalitynet.org/news/4136208/rosewood-hotel-group-introduces-the-carlyle-with-new-addresses-in-dubai-and-tokyo",
+    "source": "Hospitality Net"
    },
    {
-    "text": "Faena Commons Miami Beach, Florida: Collins Avenue",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPTEEyWjU4dnp2bDV1NXRNbVZqQ2xjS3FhT2paeEJxRjMwWVZIQUFyT0szbmdXY1BucGF4eThWMXJGYzBmamJ6UGxycFhxbnBSZkJNZ0tSMTc5T0tsX0xUWVV2T1AwOERj?oc=5",
-    "source": "e-architect"
+    "text": "4 Palm Beach County restaurants closed; 45 get perfect inspections",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdjJFYUtHZlhSTms2YkNqMVZQc1prVHpNbW5nWHdCQlNHSlhtUllabC1NUmJEOUE3dzVEZkhsV2oxU2x6YXlxWnpGbk11UVpQeTlMbmg3ZmVfaFF6R1RKRVBJaDBCWEJnVmt1ZnZWS0otazhtTW9UeC1fLUpnSjBDRWdSeTRlR05YVlRJeGFQREZ3MGRXV3NMVFlTVUxyaWxuZlBkNjBkRmZEOXNqTk1Kd0lrcy0zSmhaaUJKSWFjRGpsZEtaNGV1RmNhdEJ6M2djLWNOdkFVaFQ0Vy0yei1ZaHdNY3VYa2VxeUdMYWtLZ1Z6LUtl?oc=5",
+    "source": "The Palm Beach Post"
    },
    {
-    "text": "TSA screenings, 7-day average: 2.26 million (+3.0% vs prior week)."
+    "text": "TSA screenings, 7-day average: 2.45 million (+10.4% vs prior week)."
    },
    {
     "text": "Luxury hotel pipeline (Q3 2026): 108 projects. Up 14% by projects and 19% by rooms year over year; record high."
    },
    {
-    "text": "Playboy Completes $12.5 Million Miami Beach Hotel Acquisition",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWkNfTVlWSXJnOHJsWDFxdUYxYWFWdnR6eWhXeFdEcmZnRUI4QV9IaTljYVVsdDFXclJKQU1rbktTQ3JxWFpBUmRFdlc2M0R3dldlUmZ3OUxra1h3MUJOXzloMFVNLTZLcWFmUWJHemtiWHZrOENzZFUzMjJHTmlpN3dLaDdLTHc0RGZPSm54ZFhlUmpkZjBnZ24td1MySzdMOElqQ1luZGNrZW9LaUxjd0x6QUJUR3o3TDJoUTNTTHQ3VU1OS0lZdFRQTDNpUGlxU0FfYmM1Si13RjEwcUtKTQ?oc=5",
-    "source": "The Globe and Mail"
+    "text": "San Antonio’s first River Walk hotel reopens as Sítio El Tropicano",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXFUZGNWempKWE5UNVFTeHNETTVVM0lXYzBnMUhDaVBpQzhYY1NHUzB6S1lfTlBCTHg4YWpFdXk1NFhTamtrLUtLd25TRzBQR2tHMXlYTHdjemptbi1hM3RLOU4tS0dYUi1jSUxRbkh5Y1RiLURfUDlIMTF1Y1dIWkt4WHM1ZjlzWG5neUVHSVVZbXE2OUpN?oc=5",
+    "source": "Travel Daily News International"
    },
    {
-    "text": "Most live events in the next 90 days: New York 7,039, Washington 1,419, Austin 669."
+    "text": "Most live events in the next 90 days: New York 7,071, Washington 1,466, Austin 673."
    },
    {
-    "text": "All-inclusive, shaman’s ritual and all: the Grand Hyatt Los Cabos hotel opens in Mexico from 635 dollars",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakxkQWl3V09na1ZWZG1GTzBFcjZyY2NCLVpJc2hBemlWVElaSGtoQWlwNFNLVHBjdThkTUhqcHk5UGYyZUlxZ21felU5SFhiX0lwNTBpLTFyNm1HeFJJTUVtYWlLV05xYUVsRDVuRDlWYXI5YUxWbkJZWjJ6YU1NOVdwSTgtNzg?oc=5",
+    "text": "Cronheim, Vista Arrange $21M Loan for Refinancing of Hampton Inn Hotel in Downtown Huntsville",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
+    "source": "REBusinessOnline"
+   },
+   {
+    "text": "Playboy buys Miami Beach’s Freehand hotel, bunk beds and all, to turn it into a private members’ club",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBBNm56NXBlTTdDSGNDUHFZenNuWjlEZFRXVDFXMnBHOTN1WnFVWEFlRG0xa0hieGJvVEVXUDZ5NDJBemJiend6VUZ4bWZtZDBlamp6b0dHMTQzQ3lTSHNGU3BWTTM5M2w4Ri1JSlkzWHdRcmxQcTBNeXpiZTFBc05JamR6OGh0?oc=5",
     "source": "La Revue des Hôtels"
-   },
-   {
-    "text": "Grand Hyatt Debuts in Los Cabos, Accor and Qantas Part Ways, and More Hotel News",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fQTEzNE83bnd6eTNKQzN6NlpVWGFPRVZQS1hvem0zN25wdHFnYnFJdDRpMFptcW1PdzhIVXhrbEp5Q2t5d1N2MlhOQ09XYWx6enlrVjl0WE14TmQxOEFXbVBKdkVPM3ExTFJvOXMwcVJvTzExcGt4MUdiOTk?oc=5",
-    "source": "Upgraded Points"
    }
   ],
   "world": [
    {
-    "text": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+    "text": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
     "source": "NPR"
    },
    {
-    "text": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
    },
    {
-    "text": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjNwRHdvUnVNMkE5ZXBzUlBSb2hCSWRqTWYtMHI0NkZqc1pHYnZ3a0E1MjZHUzlKY01mOHNCWFJUNFYyQmhWd1VYRGJKaU12X0ZCaFJEOHM4WWVWa19KVkE1NkpYODNjUVZGY3Q4SDNFOG1pWFNZdTZfaVdoaTAwS2VhZm1jRjB0NVB6clVreUV1ZmM5RnowcUdiQVZkVm82R2tQY0VIdnBubks1djZJdUxFaTVFZ9IBuwFBVV95cUxPOElKaHVkS0gwNnB1VHJ6cDZCd3p0VWxjWE1ZdTBvMkZmMFBnYkxnWVZadzhjdEZJMldkNkZvM3dwNU1oR3RQdmNqdUlUMnRtTmxOSG5WUXp6dG44UFprSDdTVmQ5eEZrMVRNNGFnMjVRQWZWYXZxU2FNMW9CdEhfdlZqc0V1N1ByUnFvdEkyV09ZVDRmTzNUSm9RNy03a0RmSEhQd3pCbmFLQWJPbk1zbktnRXdBaUhwcnY0?oc=5",
-    "source": "Crude Oil Prices Today | OilPrice.com"
+    "text": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "source": "Bloomberg.com"
    }
   ]
  }
