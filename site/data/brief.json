@@ -1,152 +1,150 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T12:11:21+00:00",
- "generator": "ranked headlines (AI brief pending)",
- "bullets": [
-  {
-   "category": "Hospitality real estate",
-   "headline": "Rosewood Hotel Group introduces The Carlyle with new addresses in Dubai and Tokyo",
-   "why": "",
-   "source": "Hospitality Net",
-   "link": "https://www.hospitalitynet.org/news/4136208/rosewood-hotel-group-introduces-the-carlyle-with-new-addresses-in-dubai-and-tokyo",
-   "image": null,
-   "candidate_id": 1
+  "date": "2026-12-22",
+  "generated": "2026-12-22T12:12:05Z",
+  "generator": "claude",
+  "bulletins": {
+    "world": [
+      {
+        "text": "Congress passes AI chip export restrictions; China warns it would take countermeasures.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      },
+      {
+        "text": "Chip stock selloff puts the year-end rally on hold.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+        "source": "Bloomberg.com"
+      },
+      {
+        "text": "Outgoing Congress leaves little legislation and waning power, experts say.",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+        "source": "NPR"
+      }
+    ],
+    "hosp": [
+      {
+        "text": "San Antonio's first River Walk hotel reopens as Sítio El Tropicano.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXFUZGNWempKWE5UNVFTeHNETTVVM0lXYzBnMUhDaVBpQzhYY1NHUzB6S1lfTlBCTHg4YWpFdXk1NFhTamtrLUtLd25TRzBQR2tHMXlYTHdjemptbi1hM3RLOU4tS0dYUi1jSUxRbkh5Y1RiLURfUDlIMTF1Y1dIWkt4WHM1ZjlzWG5neUVHSVVZbXE2OUpN?oc=5",
+        "source": "Travel Daily News International"
+      },
+      {
+        "text": "U.S. hotels, week ending Dec 5: RevPAR $95.32, up 3.8% y/y; occupancy 57.8%, ADR $165.02."
+      },
+      {
+        "text": "Downtown Huntsville Hampton Inn refinanced with a $21 million loan.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
+        "source": "REBusinessOnline"
+      }
+    ],
+    "cre": [
+      {
+        "text": "Banks tightening CRE lending standards: 8.8 net %, up 20.1 points from last quarter."
+      },
+      {
+        "text": "Bank CRE loan delinquency rate: 1.48%, down 0.04 pp from last quarter."
+      },
+      {
+        "text": "Commercial real estate outlook is optimistic for 2027.",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
+        "source": "The Globe and Mail"
+      }
+    ],
+    "economy": [
+      {
+        "text": "10-year Treasury yield at 4.98%, up 10 bp this week."
+      },
+      {
+        "text": "Fed funds 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+      },
+      {
+        "text": "Headline CPI at 3.73%, up 0.02 pp; unemployment at 4.0%, down 0.1 pp."
+      }
+    ],
+    "emerging": [
+      {
+        "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+      }
+    ],
+    "experiences": [
+      {
+        "text": "Highest experiences scores: New York 93, Jupiter 88, San Antonio 58."
+      },
+      {
+        "text": "Coming up: San Antonio Stock Show & Rodeo, Spurs home season, and New York Fashion Week."
+      }
+    ]
   },
-  {
-   "category": "Hospitality real estate",
-   "headline": "Cronheim, Vista Arrange $21M Loan for Refinancing of Hampton Inn Hotel in Downtown Huntsville",
-   "why": "",
-   "source": "REBusinessOnline",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
-   "image": null,
-   "candidate_id": 2
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Growthpoint Properties Australia (ASX:GOZ): Can leasing offset higher rates?",
-   "why": "",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2p2VjJ3eGpWNS1GeXdxMzM2Z1RHMkh5d2h4WjhrMDRvdkxyNkJybGdTTEhBYktySzhEY3g5Y0Q2UDM3SVg0bW5ZcEEtS2hBZkFneWVDcjNMRmtXRGkzQkkwLVo5NTI5QWFhRmxaVU83ZWRqOWdRdGRlMzc1b2NtMDl0N3ZSVjl0WjhsNVJJYk1UdldJVDJVTFhldnBZeFFzX3pWTXlwTkRQWm9fWU9oZw?oc=5",
-   "image": null,
-   "candidate_id": 16
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Blackstone Mortgage Trust pursues $244 mn Terminal Warehouse foreclosure",
-   "why": "",
-   "source": "Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
-   "image": null,
-   "candidate_id": 17
-  },
-  {
-   "category": "U.S. news",
-   "headline": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-   "why": "",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-   "image": null,
-   "candidate_id": 28
-  },
-  {
-   "category": "U.S. news",
-   "headline": "Gold extends losses as dollar firms ahead of US inflation data",
-   "why": "",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "image": null,
-   "candidate_id": 29
-  },
-  {
-   "category": "Global news",
-   "headline": "The Americas' 2026 Festive Travel Season: Christmas Tourism, Winter Escapes and Resort Celebrations",
-   "why": "",
-   "source": "Travel Daily Media",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZDFwWGRVbVQ4TmdCcXhMZE8zbVA5VDJ2SndFTl9lQ3hZMVFmZjlFRlVRZE1SXzR0RXNtc1A5QXJMemhhaVBuc3QxMjZZT1ljYmZpdTBRZ01KSVdwb2ZYUl9MR29LS1VkSGF3d1lPWHEyUWZUODh1ZS1KY3JTNkMyeGlYYmI5TWtNLUxkTkxHQ20welhybzd4UVVWZTV4eGhMQTFMakMzRXEtWFIwQzBESWlsSjdwaW9FSHFXY3BkbVpLNDc2SWVTajJn?oc=5",
-   "image": null,
-   "candidate_id": 43
-  },
-  {
-   "category": "Global news",
-   "headline": "Mexico Investment Brief on Tariff Talks and Interest Rates",
-   "why": "",
-   "source": "Vallarta Daily",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFlvbEVsV2VMdVN4ZC0tOEJnMlFibFBXbDNvYk9iNXZDTkZOZkxFQmx0VXBwQTJIY3EtRk5vZFVlTGlWN0Q1TnRwLVQwWVVVTkk5RTFsNEZwQ1pKVlh3M3h4Q0ZNV1FsV2V6ZVh1YjhnOEdXR3FERHQ1YUZvXzhwTWlwYzVjT25OMkRKcXR2cEZkSXM?oc=5",
-   "image": null,
-   "candidate_id": 44
-  }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 4.98%, up 10 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Commercial real estate outlook optimistic for 2027",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
-    "source": "The Globe and Mail"
-   },
-   {
-    "text": "$32.25M bid tops foreclosure auction for RPI Greenville Mall property in Pitt County",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcE11QXctbHF1bnpVQ3I1THJMSUJudEFmUHhSMWVkVndwRXhYYTkxT01TdV9zVjd1WGdGYlVZcHZveHBHc190RnlTZHlIcHZYemx5U09Eb0RVakdQRm8wVVMwOGZ5b0FzN01jYlJhTkZwQTE3RUtrUGlvMGVoTURmanFwYnU3d2Y0bktiSVdQOC11bzNzemF4aVdZUk9jTVJ1VWtRYVg1cnp1cUhnREFGMXln?oc=5",
-    "source": "WCTI"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 93, Jupiter 88, San Antonio 58."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Rosewood Hotel Group introduces The Carlyle with new addresses in Dubai and Tokyo",
-    "link": "https://www.hospitalitynet.org/news/4136208/rosewood-hotel-group-introduces-the-carlyle-with-new-addresses-in-dubai-and-tokyo",
-    "source": "Hospitality Net"
-   },
-   {
-    "text": "4 Palm Beach County restaurants closed; 45 get perfect inspections",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdjJFYUtHZlhSTms2YkNqMVZQc1prVHpNbW5nWHdCQlNHSlhtUllabC1NUmJEOUE3dzVEZkhsV2oxU2x6YXlxWnpGbk11UVpQeTlMbmg3ZmVfaFF6R1RKRVBJaDBCWEJnVmt1ZnZWS0otazhtTW9UeC1fLUpnSjBDRWdSeTRlR05YVlRJeGFQREZ3MGRXV3NMVFlTVUxyaWxuZlBkNjBkRmZEOXNqTk1Kd0lrcy0zSmhaaUJKSWFjRGpsZEtaNGV1RmNhdEJ6M2djLWNOdkFVaFQ0Vy0yei1ZaHdNY3VYa2VxeUdMYWtLZ1Z6LUtl?oc=5",
-    "source": "The Palm Beach Post"
-   }
-  ],
-  "world": [
-   {
-    "text": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-    "source": "NPR"
-   },
-   {
-    "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
-    "source": "Bloomberg.com"
-   }
+  "bullets": [
+    {
+      "category": "Hospitality real estate",
+      "headline": "U.S. hotel RevPAR rose 7.6% in November",
+      "why": "Gains in 22 of the Top 25 Markets point to broad demand, which supports hotel income and values going into 2027.",
+      "source": "Hospitality Net",
+      "link": "https://www.hospitalitynet.org/news/4136202/us-hotel-performance-for-november-2026",
+      "image": null,
+      "candidate_id": 7
+    },
+    {
+      "category": "Hospitality real estate",
+      "headline": "Gencom buys 1,218-room Chicago Riverwalk hotel from Marriott",
+      "why": "A purchase of this size shows investors are still buying large urban hotels with the 10-year Treasury at 4.98%.",
+      "source": "REBusinessOnline",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjdxbTM0cDRtaTNpVEdIVmVGbXBrcmEwM3g5NkM3TmxUSFd2OWJJWEhBaEsxTndxUTFSZ3pJd2lqb3l4WUxIVW9xVUVya1ZhVXhabVFSWXFqcl80bkc3T3ZDQmEyV2NoQ2hjS3lQM2J6eEhjNzdQcFBsbnV2S1JrdmtXNm5tZlcwa2RGMXE5VUJHSjl3aV96d0RmSnI?oc=5",
+      "image": null,
+      "candidate_id": 13
+    },
+    {
+      "category": "Commercial real estate",
+      "headline": "Blackstone Mortgage Trust pursues $244 million Terminal Warehouse foreclosure",
+      "why": "A major lender moving to foreclose signals less patience with troubled loans, which could bring more distressed property to market.",
+      "source": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
+      "image": null,
+      "candidate_id": 17
+    },
+    {
+      "category": "Commercial real estate",
+      "headline": "Commercial real estate outlook is optimistic for 2027",
+      "why": "Better sentiment could bring more buyers and lenders into the market, though a 7.25% prime rate keeps borrowing costly.",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGJVUnI2N0RkZUVScHV0bDNSWk9BdEhUb3VtQXlpYWpYeVljZHhoeFU1d0xqYk9fYXl5Y0xLMDZNdFNsU21wVzE3Sk96elVZd0FtLWFjT00wOHRiQUxDZ1QteVFvMXFtNjlETkl4R1hZSjZHbUhST2hEWVEyZkJSX0tfWFJveld5eC0tRnMweUVnWmRzV2M0MDd3TEhnMm91YmRGcUxGNVE2VzNtSmVCWUZudEY1ZTRuWngxMTFzcWJyWTZRMG5XUVVn?oc=5",
+      "image": null,
+      "candidate_id": 18
+    },
+    {
+      "category": "U.S. news",
+      "headline": "Christmas week storms could dampen holiday travel",
+      "why": "Weather disruption in a peak travel week can lead to hotel cancellations in some markets and extended stays in others.",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
+      "image": null,
+      "candidate_id": 42
+    },
+    {
+      "category": "U.S. news",
+      "headline": "Dollar firms ahead of U.S. inflation data",
+      "why": "The inflation reading will shape rate expectations, and so hotel financing costs, with headline CPI last at 3.73%.",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "image": null,
+      "candidate_id": 29
+    },
+    {
+      "category": "Global news",
+      "headline": "Congress passes AI chip export limits; China warns of countermeasures",
+      "why": "A wider U.S.-China trade dispute could unsettle markets and slow cross-border investment and business travel.",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "candidate_id": 46
+    },
+    {
+      "category": "Global news",
+      "headline": "Oil rises as shipping risks offset growing Middle East supply",
+      "why": "Higher oil prices can raise airfares and hotel operating costs, and add to inflation pressure on interest rates.",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+      "image": null,
+      "candidate_id": 53
+    }
   ]
- }
 }
