@@ -1,48 +1,117 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T12:09:07+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2026-12-23T12:11:14+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "China is weighing broader rare earth export curbs in a showdown over a U.S. chip bill, sources say.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Russian strikes killed at least 10 people in Ukraine on the eve of a Christmas ceasefire.",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "European stocks edged higher as a slide in oil prices lifted travel shares.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDBlSUNoaktoWVhSZGpNSkRlMnV5QmhIaUwzc0VQbkE4RklYSzAtT01mRTROMkRrc3h2OTJ6MVJsOC1iUkd5akk2NElrWk1jMTBLa2NHWHJoa095TFR5WEZMakdXS3pWQk1OQ0J0VXppNnZtUEJXTnBpU2FTZndiLUMyRjdJYVpLelFrWTUtWTZ1N3c3Ym5Yc0p3bUpsUk1TOThGOUJVd3NfaUFGTmZZVG5iT1cxWWxJN3dpcEVWVzQ?oc=5",
+    "source": "Investing.com"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   },
+   {
+    "text": "A Grand Hyatt has debuted in Los Cabos, a core market.",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fQTEzNE83bnd6eTNKQzN6NlpVWGFPRVZQS1hvem0zN25wdHFnYnFJdDRpMFptcW1PdzhIVXhrbEp5Q2t5d1N2MlhOQ09XYWx6enlrVjl0WE14TmQxOEFXbVBKdkVPM3ExTFJvOXMwcVJvTzExcGt4MUdiOTk?oc=5",
+    "source": "Upgraded Points"
+   },
+   {
+    "text": "The luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% from a year earlier."
+   }
+  ],
+  "cre": [
+   {
+    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
+   },
+   {
+    "text": "Blackstone Mortgage Trust is pursuing a $244 million foreclosure on Terminal Warehouse.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
+    "source": "Beinsure"
+   },
+   {
+    "text": "CRE loan delinquency at banks was 1.48%, down 0.04 points from last quarter."
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.02%, up 16 bp this week."
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
+   },
+   {
+    "text": "Headline CPI inflation is 3.73% and unemployment is 4.0%, down 0.1 points from last month."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Jupiter has the highest experiences score at 88, followed by New York at 87 and San Antonio at 63."
+   },
+   {
+    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Cronheim, Vista Arrange $21M Loan for Refinancing of Hampton Inn Hotel in Downtown Huntsville",
-   "why": "",
+   "headline": "Larry Ellison sells longevity wellness hotel brand to Montage",
+   "why": "A luxury operator buying a wellness brand is a signal that experience-led concepts hold value in the upscale segment.",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN283emlSWnBoWWU0YUQtWEZmekpLd0w1QzBsdWQwNHhhQng1OXlCT0RLcE84SmlScDE4NG9GajE0Sm9lWjhlQUVULWZEdENYN01BM3V0RXlOc2FIZ180UFJiMHFINGJoR3ZyajJGOE1zMTNrZm42dzNQOXJkdkJsbjhzVGc1QlpWTURBSXpncktyV1Qxa2tweUJxYUwzZU5zcGFWVkx5enlQS0JFRzc0Unl3?oc=5",
+   "image": null,
+   "candidate_id": 14
+  },
+  {
+   "category": "Hospitality real estate",
+   "headline": "Downtown Huntsville Hampton Inn gets $21M refinancing loan",
+   "why": "It is a fresh hotel debt marker in a core market, closed while the 10-year Treasury yield sits at 5.02%.",
    "source": "REBusinessOnline",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
    "image": null,
    "candidate_id": 1
   },
   {
-   "category": "Hospitality real estate",
-   "headline": "Grand Hyatt Debuts in Los Cabos, Accor and Qantas Part Ways, and More Hotel News",
-   "why": "",
-   "source": "Upgraded Points",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fQTEzNE83bnd6eTNKQzN6NlpVWGFPRVZQS1hvem0zN25wdHFnYnFJdDRpMFptcW1PdzhIVXhrbEp5Q2t5d1N2MlhOQ09XYWx6enlrVjl0WE14TmQxOEFXbVBKdkVPM3ExTFJvOXMwcVJvTzExcGt4MUdiOTk?oc=5",
-   "image": null,
-   "candidate_id": 2
-  },
-  {
    "category": "Commercial real estate",
-   "headline": "Higher Interest Rates Could Give CRE Owners More Pricing Power",
-   "why": "",
-   "source": "Globest",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV01tTVFVcUs2S0hLbUZQclM2OVpVZXdKVkRwaWlsNUN5XzJsLUhUdHBsOThxR09KempNNUFzVVpZcl9RNTBRMTVrY2NIQXFYRG1JcHA0NXBCMGlwWnpmdk1Xc2hld2x2bXJYX05fQjBXYV9GelZNOEh0aFFYTEMxMDJmV1MwQU5JQ1J5MmZKeHBJOFVWeVBqOUJ3?oc=5",
-   "image": null,
-   "candidate_id": 16
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Rising interest rates in 2027 could threaten NY real estate’s ‘golden age’",
-   "why": "",
+   "headline": "Rising 2027 interest rates could threaten New York real estate's 'golden age'",
+   "why": "New York is a core market, and the 10-year yield rose 16 bp in a week to 5.02%, which pressures values and refinancing.",
    "source": "Crain's New York Business",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakJKdGhaZXdRa3Z4OFZvTEplN3dxTUFHYmg5c0NkZng3QVc3S3NkRUZBQnhBOHdMdkRLbEx0eFllanJSSXFmVzlkaTl0amdGcmlERGJWR1RFSkUxOFNlR1gyRXBrMWFsc2NJcGlxeG5mRTh4c1d1c2wwNDBkamJvOE9tWnZobVdLRjhxZGpHbEIwcTQ5cTRqOWp5VWJGNUZiUU50Qm13aGpBZHM5WjhGRQ?oc=5",
    "image": null,
    "candidate_id": 17
   },
   {
+   "category": "Commercial real estate",
+   "headline": "Blackstone Mortgage Trust pursues $244M Terminal Warehouse foreclosure",
+   "why": "A large lender moving to foreclose shows that stress on big property loans is still working through, which can create openings for buyers.",
+   "source": "Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWp6bi1hUFZvcTN6YnozbzlIVFhmWmVpMXFoYUFDYzBMbnJjN2JlSm9YRGpSSUxRTEd4UmQzTXNKRmFsQ0JrakhqRlUtaTRQZVY4Ny0yOU1OT295OEhSSTd5R1JZeUJ4MTR3ZkdzLXpKYmtVX1dhNVBaelFVaENQNzFuUE1VVkFJZk1YRHd0UW1jbFkyVG1yWFNXaXRWLVk?oc=5",
+   "image": null,
+   "candidate_id": 20
+  },
+  {
    "category": "U.S. news",
-   "headline": "Stock futures rise as release of Fed’s preferred inflation gauge looms: Live updates",
-   "why": "",
+   "headline": "Stock futures rise ahead of the Fed's preferred inflation gauge",
+   "why": "The reading could move rate expectations, with headline CPI at 3.7% and hotel borrowing costs already elevated.",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
    "image": null,
@@ -50,17 +119,17 @@
   },
   {
    "category": "U.S. news",
-   "headline": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-   "why": "",
-   "source": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5",
+   "headline": "China weighs broader rare earth curbs over U.S. chip bill, sources say",
+   "why": "An escalating trade dispute could raise equipment and construction costs and unsettle business travel demand.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
    "image": null,
-   "candidate_id": 29
+   "candidate_id": 30
   },
   {
    "category": "Global news",
-   "headline": "European stocks inch higher as oil price slide lifts travel stocks",
-   "why": "",
+   "headline": "European stocks edge up as falling oil prices lift travel shares",
+   "why": "Cheaper oil can ease airfares and hotel operating costs, which supports travel demand.",
    "source": "Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDBlSUNoaktoWVhSZGpNSkRlMnV5QmhIaUwzc0VQbkE4RklYSzAtT01mRTROMkRrc3h2OTJ6MVJsOC1iUkd5akk2NElrWk1jMTBLa2NHWHJoa095TFR5WEZMakdXS3pWQk1OQ0J0VXppNnZtUEJXTnBpU2FTZndiLUMyRjdJYVpLelFrWTUtWTZ1N3c3Ym5Yc0p3bUpsUk1TOThGOUJVd3NfaUFGTmZZVG5iT1cxWWxJN3dpcEVWVzQ?oc=5",
    "image": null,
@@ -68,85 +137,12 @@
   },
   {
    "category": "Global news",
-   "headline": "Gold rises as softer oil offsets caution before key US inflation data",
-   "why": "",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "headline": "Mexican peso faces a turbulent 2027 as carry trade advantage fades",
+   "why": "Peso swings affect costs and returns in Los Cabos and Puerto Escondido; the dollar now buys about 20.06 pesos, up 1.1% in a week.",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3J2MUl2anVNak9XaFhhbHMwRkZtZG9oSTdoQ3VnSlNISjl0YjJiY0pZdFlwZ0p0bU9rQlctaGZCenRMSFZ5WGFMN3dvbDhkbGxldmZ0QnY1alp1cjVXUkZlRzVaZW9MYjY2UzFCSG1VVG9oUmRTbXlOZUxXVVdaVVhJMEZYY2hURnJyTWJpdUZobEhQVHJJLUdWNUlOWFpQVUhTT1VFdWNtYU5NWE9SUDcyaE5waGJMcEJSUkRMT1VTd0hGSXZyUlQxSXZEWWRn?oc=5",
    "image": null,
-   "candidate_id": 44
+   "candidate_id": 47
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.02%, up 16 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Why So Much of Hawaii’s Commercial Real Estate Never Hits the Market",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZXhiTjNRRXNTdkRzQUd0VDhodVpoem1ialRnUi1MR0hXNlpXM0Zsdl9xQzZXWkpJVTdPTkprekc3anB3alFHOFpoN3RfbUNmVEZHalJ0V1RRU3N1QjVBeHJjaTJOMWVZZzNmSHYxdUVJMmJ4ZThVNzZwWFdGamhjT0J2bUQwbFg3ckE0eklFZ0R5MmdvcWVabExITUh3M0x0WW9vV3UwSEZ4djItOEdSVV9BU3FhbjEzbTJn?oc=5",
-    "source": "The Bradenton Times"
-   },
-   {
-    "text": "Latest foreclosed office complex gets new owner",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFBRNjlabF9LakxCc0k3VzNGYXRmWGhQVjlHV2ZhdkxVRXVnVE5qT3Q0b2tUV0FuZm1YVzV0VmZJNm1rNklKOXFaSDVNa1lEZW5vVjJIUjhpNFZWV3V3N3o4dTgzaGc2aWRqSHBCS09XOWxRWkRjYXliOTBieEQwUlRWSlo1d3dIVWc?oc=5",
-    "source": "NEOtrans"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: Jupiter 88, New York 87, San Antonio 63."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Cronheim, Vista Arrange $21M Loan for Refinancing of Hampton Inn Hotel in Downtown Huntsville",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkpVb1JsVW1KOVJ0aHFjMkRKTnZmOVFGLXpKbVo1QUVjTHdYbWhWcE9iM01fUW92UUNGSE83WTNtUkF5Yi1FckJ2Mld6eFQ1Z2RfUG12Z3BYaGpYQjA5alo1UEY0T1FHVVJnbzZrdXI2WmRaQUFoZzg1R01HU3JwcjlfZWUxV3diY1RFVTlXMV9pVVhoSWw3MjNoSHpNZFkybmxYVGhuNm1yeWdCQ0l4NVBSeFZ0OVVIak1jUFdB?oc=5",
-    "source": "REBusinessOnline"
-   },
-   {
-    "text": "Booming South Texas city to get $14.5M Hilton-branded hotel",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHZJeDdwSVpRVGF6cTBVSzNlczlXNmhvV3U5U3ViVUQ2MmNjalJfX1hPU0d3a1hucTkwbjE0dXhGODNfWU1PeUNZMlhxU2YzT05LbEpLblZfeVFUdlV6RHlxQk16WmFBeWpBVGtOcHExSzhJdWVhWXFqamlhbUNacWlWMW1LM1hyZm5vRnJtNUhTN1V1ekVRMVZPS1J1QXA2akVz?oc=5",
-    "source": "MySA"
-   }
-  ],
-  "world": [
-   {
-    "text": "Trump upended education in America. What can a new Congress do about it?",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-    "source": "NPR"
-   },
-   {
-    "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "European stocks inch higher as oil price slide lifts travel stocks",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDBlSUNoaktoWVhSZGpNSkRlMnV5QmhIaUwzc0VQbkE4RklYSzAtT01mRTROMkRrc3h2OTJ6MVJsOC1iUkd5akk2NElrWk1jMTBLa2NHWHJoa095TFR5WEZMakdXS3pWQk1OQ0J0VXppNnZtUEJXTnBpU2FTZndiLUMyRjdJYVpLelFrWTUtWTZ1N3c3Ym5Yc0p3bUpsUk1TOThGOUJVd3NfaUFGTmZZVG5iT1cxWWxJN3dpcEVWVzQ?oc=5",
-    "source": "Investing.com"
-   }
-  ]
- }
+ ]
 }
