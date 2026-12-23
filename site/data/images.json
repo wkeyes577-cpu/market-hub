@@ -1,5 +1,5 @@
 {
- "cutoff": "2024-12-22",
+ "cutoff": "2024-12-23",
  "markets": {
   "austin": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Austin_Texas_Skyline.jpg/1280px-Austin_Texas_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -27,6 +27,15 @@
    "license": "CC0",
    "title": "North Scottsdale AZ aerial 20250508.jpg",
    "checked": "2026-12-22"
+  },
+  "nashville": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nashville%2C_TN_skyline.jpg/1280px-Nashville%2C_TN_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nashville,_TN_skyline.jpg",
+   "taken": "2026-02-24",
+   "credit": "Quintin Soloviev",
+   "license": "CC BY 4.0",
+   "title": "Nashville, TN skyline.jpg",
+   "checked": "2026-12-23"
   }
  }
 }

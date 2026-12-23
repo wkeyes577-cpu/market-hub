@@ -3281,6 +3281,11 @@
    ],
    "filings": [
     {
+     "form": "8-K",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046311/000119312526507357/d200529d8k.htm"
+    },
+    {
      "form": "10-Q",
      "date": "2026-11-02",
      "url": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000033/chh-20260930.htm"
@@ -3294,11 +3299,6 @@
      "form": "8-K",
      "date": "2026-10-01",
      "url": "https://www.sec.gov/Archives/edgar/data/1046311/000119312526409974/d120513d8k.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2026-08-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1046311/000119312526375580/d767448d8k.htm"
     }
    ]
   },
@@ -3307,15 +3307,11 @@
    "name": "Accor",
    "ticker": "AC.PA",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "close": 50.02,
-   "chg_1d_pct": 0.48,
-   "chg_ytd_pct": 3.7,
+   "date": "2026-12-23",
+   "close": 50.12,
+   "chg_1d_pct": 1.77,
+   "chg_ytd_pct": 3.9,
    "history": [
-    [
-     "2026-06-24",
-     50.04
-    ],
     [
      "2026-06-25",
      51.62
@@ -3830,7 +3826,11 @@
     ],
     [
      "2026-12-22",
-     50.02
+     49.25
+    ],
+    [
+     "2026-12-23",
+     50.12
     ]
    ]
   }
