@@ -1,21 +1,92 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T12:10:16+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2026-12-24T12:11:08+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "The U.S. and China agreed to extend their trade truce by six months.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "A powerful East Coast winter storm has delayed thousands of flights during the holiday travel rush.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "source": "NPR"
+   },
+   {
+    "text": "A temporary Christmas ceasefire has begun between Ukraine and Russia, a day after deadly Russian attacks.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "source": "NPR"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   },
+   {
+    "text": "Gencom landed a $275 million refinancing for a hotel in Manhattan.",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
+    "source": "Asian Hospitality"
+   },
+   {
+    "text": "Viceroy Park Avenue has opened in New York's NoMad with a rooftop pool and Tao dining.",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlpJY18wWlZTM3JtVXEzUGlNeHdqbkZERjVKUFhwMlVIdUw5STdoblk2QmZFcXEyWGgwdy1Obnh0M0R0OWNMSHA0ZGlWc0lYZUk0NjRNcjdVSjQwRHluc3MxNDNjYjlGbUxLZHp4bVRod0hnaVBoXzUyMHpUZkdpeTNHa1lfR01xSnc?oc=5",
+    "source": "Haute Living"
+   }
+  ],
+  "cre": [
+   {
+    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
+   },
+   {
+    "text": "Listed real estate rose 2.2% this week, with the Vanguard REIT ETF (VNQ) at $96.93."
+   },
+   {
+    "text": "CRE loan delinquency at banks was 1.48%, down 0.04 points from last quarter."
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.02%, up 18 bp this week."
+   },
+   {
+    "text": "November inflation came in above forecasts, and the Fed is expected to raise rates again next month.",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "NPR"
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "New York has the highest experiences score at 89, followed by Jupiter at 88 and San Antonio at 69."
+   },
+   {
+    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Gencom Lands $275M Hotel Refinancing Deal in Manhattan: What's Behind the Move?",
-   "why": "",
-   "source": "Asian Hospitality",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
+   "headline": "Gencom lands $275M hotel refinancing on New York's Billionaires' Row",
+   "why": "It shows large loans are available for New York hotels even with the 10-year Treasury yield at 5.02%.",
+   "source": "Globest",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnZDcWVqZmJXTVB0Z01vazdTWHRFNGxxN2l5NjF3SU85YUlKYXBlMVVTM0hpMVYxcXpFa1pGaUg3NHB3eDAtZHZfRlVLQjNTUjZUWkZkdU9KYlY3SjViZVpPYkgtY0VRM3FSTWhYNlVPMjUtTmRtSzhoSlF1cUdfZzlhMC1feDVxSWo3cGRqMTdSTnJGMlRkc2hfRGx5OVF1c18tSTI2NzM?oc=5",
    "image": null,
-   "candidate_id": 1
+   "candidate_id": 7
   },
   {
    "category": "Hospitality real estate",
-   "headline": "Bankruptcy court approves sale of Miami Beach condo-hotel units for $30M",
-   "why": "",
+   "headline": "Bankruptcy court approves $30M sale of Miami Beach condo-hotel units",
+   "why": "A court-approved sale gives a fresh, if distressed, price marker for hotel property in a core market.",
    "source": "The Business Journals",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODhXOFppanlDMUtfWjkwRm9TZEppQlI5cHdfZF8tR0FRLXFQMTVid0haeG9yV0NNeGNnZE8wSXM3a2lCX1hUd19MOXNKWXN6TDdxa18xcWJNdzg3UE1mWnR4U2h3RzVxSXFTdFZYT1dIcGgwd1hFWGRvdUxTdXBfaTlyR0N3eDdVMW1zdXJXNS1COXVyMkxGYktac3pCb3NtS3VlZXNXWjMtSDRpRFlB?oc=5",
    "image": null,
@@ -23,26 +94,26 @@
   },
   {
    "category": "Commercial real estate",
-   "headline": "Edelweiss Rental Yield Plus Fund buys Bengaluru office asset for ₹700 crore",
-   "why": "",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2xjWGR3M1B6Nm1FcEw2a2Z4T3dLVjE1WEFwcThucFlIb3ZXSy1keE1fRVdidTBjdXJGMEh0RGlnZWVnaHk1cHFiOHg0cVROSnY5NG96UVl2dFVvVVItbWl0cGZPMEZMMWtVaS1XU2FjYXlkclJDR2pkeGVWY0N4Sy1aRFdSa1VmR3IwNktXRWhuRUhMSzdUU1ZTUkYxbjdEWXU2a24za296RHIyRkV5b0kybnptNEp4bWNILXVnbGd2ajgtcWhBSjRCLUlsTE9JTWh3cmZ6VndqdXRW0gHiAUFVX3lxTFBGdmNlQWsyLUdfVkUwbEFiTzlOb1dOS09XNlZGQTZDS2JvTy1FWnNnWGsyRDRlNk1lbGVlZGhtT2FvM3h4MVNFX01fTklPZHliaWQtT1cyN0pULXIwa0dqRVlRYjN6Vzg0akswVHlzQ25wZWswZ2tIczlkelBMRWhlRTVCZ2x0SmtHak1oNjRaTkNQWnp3MXg5UjNMU2kyT3I1cE5sTDVodzE5V1N2OXgxVXhJdjgwRWR6aFdWU1lOX25TTHRoQ21zU29CV2dZT05zQWZqekl5Y253VGVoZ2x0Q2c?oc=5",
+   "headline": "San Diego office-to-housing conversion secures more than $209M in financing",
+   "why": "Turning an empty downtown tower into 249 affordable apartments shows capital is available to repurpose vacant offices, a path that could matter in other downtowns.",
+   "source": "Commercial Observer",
+   "link": "https://commercialobserver.com/2026/12/san-diego-downtown-office-to-resi-101-ash/",
    "image": null,
-   "candidate_id": 16
+   "candidate_id": 18
   },
   {
    "category": "Commercial real estate",
-   "headline": "Blackstone Mortgage Trust stock faces USD 244 million foreclosure",
-   "why": "",
-   "source": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVNxTGl4TDZHUzR2eDNmUTY5NExVdnJyS0lPTG5zeTVXSkpvTmpTQ25yM2otaU0zM080OU9jX1RJX2JDbFIySkNMUGRteEJZVTJHM0JQRXJqQlppaWlfbE1xNk9VN0ptem95ekNPMWlkajFxeVhWTEFyZUxibzdOcjNOTHBVejgwVUVvSUF2cUNsVHZlQTZGUlZLTjdtM2NVVDhGdncwcTUtNkI0WThiVm0tM3lXOUNIMjVxd3JnOWp0Zw?oc=5",
+   "headline": "Housing nonprofit sells Bronx residential portfolio for $45M",
+   "why": "The sale adds a current New York pricing marker, though affordable housing trades differ from hotel deals.",
+   "source": "Commercial Observer",
+   "link": "https://commercialobserver.com/2026/12/settlement-housing-fund-bronx-portfolio/",
    "image": null,
-   "candidate_id": 17
+   "candidate_id": 21
   },
   {
    "category": "U.S. news",
-   "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "why": "",
+   "headline": "East Coast winter storm delays thousands of flights before Christmas",
+   "why": "Disruption at peak holiday travel can mean cancelled stays at some hotels and unplanned extra nights at others, including in New York and Washington.",
    "source": "NPR",
    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
    "image": null,
@@ -50,103 +121,30 @@
   },
   {
    "category": "U.S. news",
-   "headline": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-   "why": "",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+   "headline": "November inflation runs hotter than expected; Fed expected to raise rates again",
+   "why": "Another increase in January would raise floating-rate hotel debt costs, with the prime rate already at 7.25%.",
+   "source": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
    "image": null,
-   "candidate_id": 29
+   "candidate_id": 37
   },
   {
    "category": "Global news",
-   "headline": "US-China trade truce gives stocks Christmas lift",
-   "why": "",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "image": null,
-   "candidate_id": 43
+   "headline": "U.S. and China extend trade truce by six months",
+   "why": "The extension lowers the near-term risk of new tariffs on imported furnishings and equipment, though possible U.S. chip restrictions remain a point of friction.",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "candidate_id": 47
   },
   {
    "category": "Global news",
-   "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "why": "",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
+   "headline": "Mexico's central bank cuts rates 25 bp despite rising inflation",
+   "why": "Lower Mexican rates could ease local borrowing costs for Los Cabos and Puerto Escondido, but may weigh on the peso, now about 20.06 per dollar.",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnAzZnBpVHNMczhpSWJpUXFsTlNBZktjSnFudFZUY0ZUZlZydmU1cEVtdTRRR0ZLdUNQTGR4QUNGS3BQTHB6cUFlcWlkMmhpOVp0dm41RklzWk54QkRwNzUzQ1hpcjY5aExqWVczMmh6MFFScmhZV193cG0ybXM0d0wzcjdxazhzUkZfQWlobkRabXFpUEZvWVlqa3Zydmh4czNXQ29n?oc=5",
    "image": null,
-   "candidate_id": 44
+   "candidate_id": 56
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.02%, up 18 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.15%, down 8 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "How Is Qualitas (ASX:QAL) Positioning Its Commercial Real Estate Credit Business for FY27?",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX0VxUmNNV1k2QnoyS3dTTnQ0eS02LTZBc0FrYXRnQnh4VFhpaEVseE5HQ09BVVVZZXljUzE1WFpERGhRc3RCemhEWGlqOVE4aWc1dG5tRjJrR0EyeVl0aWcxQTE1enl1Rm1nbExqMVNBeGFBSFlZM2F3R2ktNllScmp1YXVTalZ0ejRybDhJYURBOV8zUHRHNHN1YTc1U1AwZ0hDOFRaU3A2cURDZzBpM2t5bTVZV0hMRXVHQlp4MFNVUQ?oc=5",
-    "source": "Kalkine"
-   },
-   {
-    "text": "Blackstone Mortgage Trust stock faces USD 244 million foreclosure",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVNxTGl4TDZHUzR2eDNmUTY5NExVdnJyS0lPTG5zeTVXSkpvTmpTQ25yM2otaU0zM080OU9jX1RJX2JDbFIySkNMUGRteEJZVTJHM0JQRXJqQlppaWlfbE1xNk9VN0ptem95ekNPMWlkajFxeVhWTEFyZUxibzdOcjNOTHBVejgwVUVvSUF2cUNsVHZlQTZGUlZLTjdtM2NVVDhGdncwcTUtNkI0WThiVm0tM3lXOUNIMjVxd3JnOWp0Zw?oc=5",
-    "source": "AD HOC NEWS"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 89, Jupiter 88, San Antonio 69."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Gencom Lands $275M Hotel Refinancing Deal in Manhattan: What's Behind the Move?",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
-    "source": "Asian Hospitality"
-   },
-   {
-    "text": "Gencom Lands $275M Hotel Refinancing Deal in Manhattan: What's Behind the Move?",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
-    "source": "Asian Hospitality"
-   }
-  ],
-  "world": [
-   {
-    "text": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "source": "NPR"
-   },
-   {
-    "text": "US and China agree to extend trade truce by six months",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "US-China trade truce gives stocks Christmas lift",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-    "source": "Reuters"
-   }
-  ]
- }
+ ]
 }
