@@ -4,208 +4,190 @@
    "label": "U.S. top stories",
    "items": [
     {
-     "title": "Police: Man has life-threatening injuries from Raleigh shooting",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkRjU2dDaXpnUWNmYVl0UFZGVVJMejRvR01YVS13OXlxclJQVGFIUU1uNF9SUW50RzFHYWtEOFlzSjVRbzN2X0c0T3BJenQtbU56U3pHbUJMbnNrRHM3amJqZDFfRnRzWFVxV1RBRFptWFpXLWVHanpRNTQzZUE1bExFSWxodHRXbmdfUkRaQUFEWG8?oc=5",
-     "source": "WRAL",
-     "published": "2026-12-24T11:41:28+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
      "source": "NPR",
-     "published": "2026-12-24T11:30:18+00:00",
-     "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-     "image": null,
-     "impact": 2
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "source": "NPR",
-     "published": "2026-12-24T11:13:06+00:00",
-     "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Weather blog: Coastal flood warning hits NYC, LI; NJ issues state of emergency",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbnlWZk43ckhiTkV6S0tjT0xtVVZJcDZiV2pLNzB5T3kzckFKVWlZd0F2bEdVVmxCR0ttejFxRGprSDdEbWtLQWlNR25BdW1tZUlIVmRGUXJvczUxYzdkRV9pZkxXbmpaLVJMbHhKYWZsdmJWQnBpaEdXcldiU1hPbFhMWm1JNEVXUjR3UXFPQVJLOEJrMDlCMmFUMVdmOWF5SWMxdVpiSkdwYnpzdlHSAbYBQVVfeXFMTlVtSTdtRHFCSHB1RTVVZHNQSTlRc3Y3a0JUbWMxVmpMdkF4V2wzZHJkZHhyY2xwb0JxRHhfR2dINmQzQlFxSjN3T2llRTFDd1hzcy1sb19IMjJqOTVwNzI3Q2ZmM0pwS0xpSS1JbmtQM0tKMzRPaFdVa1h2RmFCbWRJUGo3VnJzMmxYSUsteEcwanNXcU5pSXdhQ3NNWUdRa1A3RHBMX2JzNzQ2M3ZfTmlwSFFuUXc?oc=5",
-     "source": "NBC New York",
-     "published": "2026-12-24T11:00:38+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVdMU3d6azJ3QlRyMUpTWXJaOENYYUU1STFDa21kUlEwRTAzdTBUeFl3Rk9MZkNlQV9FWTloNVM4SXVFS0QybVZjaFBQbkkwYkpBd3I3TGY5Qm9ZUG1BOW4wYnZaU1NVdmp2RVdBSndlWVlsZndmVEwyd3MtUVdFQ3kxcEtGUQ?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-24T10:03:13+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-     "source": "NPR",
-     "published": "2026-12-24T10:01:00+00:00",
-     "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
-     "source": "Politico",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-     "source": "NPR",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007.",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Listen to NPR's favorite student podcasts from fourth graders",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-     "source": "NPR",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-     "source": "NPR",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+     "published": "2026-12-25T10:56:42+00:00",
+     "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
      "image": null,
      "impact": 1
     },
     {
-     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+     "title": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
+     "source": "WMTW",
+     "published": "2026-12-25T10:03:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "How 'love thy neighbor' became a political rallying cry",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
      "source": "NPR",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+     "published": "2026-12-25T10:00:00+00:00",
+     "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
      "image": null,
      "impact": 0
     },
     {
      "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
      "source": "NPR",
-     "published": "2026-12-24T09:48:13+00:00",
-     "summary": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
+     "published": "2026-12-25T09:47:36+00:00",
+     "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Diesel falls below $5 a gallon for the first time in months",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-     "source": "NPR",
-     "published": "2026-12-24T08:43:50+00:00",
-     "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "'Get ready for tomorrow': Buffalo shoppers stock up for lake-effect Christmas storm",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXlSM0N3dm9ObTQtRXVQRkZ4X1JFQl9oLVVYZDFhRlRLVXFPN3FBN0xCQVZ3OHBYWEJTd3Z6cWxFWWxQMlFLS1FOWG9qV3d6TTJHaFNRZ0J5RFRTZ0Z4YmpkOEg3NVBPd2JPQlhTNTJjNkNtSnhHVzZoTFpLOEJia3ZETUpaOUw4YUJ0YUdFcVVFWXgtbmlEUTMyR0E3MlJoSzI1d1dYQ2RxNlFGand5cGJxLVdzTHU4TXdTQ0l6SExJTDQ?oc=5",
-     "source": "WKBW",
-     "published": "2026-12-24T08:03:16+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "U.S. and China agree to extend their trade truce for 6 months",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-     "source": "NPR",
-     "published": "2026-12-24T06:33:05+00:00",
-     "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-     "image": null,
-     "impact": 2
-    },
-    {
-     "title": "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing - ABC News",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTJvSzZRbGs2Z0ExWnBqSzBRVXU5dWtJZXZnZEQ2bW0wSGVjamxKX2k5MTJpcjVhaXdYVkh5VEJqejM1WGRBOEFVRFNqWXhSQzZWeFFaNVpnV25wUEE4T1ZxYmZVMkhoR3lybXhjVUVZSEU3dGt2RlkyREJkY1NlZUpUNFhjN1JlNDZhMUI3SFQzQXZOM3ZoRXB6VEVMNHlkY0JxNUNB0gGrAUFVX3lxTFBIYjBITEVFMVNzMWxjeVdReGNDNGhTRllvYVhNa1RkUnVEcjVuZUZRTTNyenAxc2R5TDF1NUNoV2FmaWZiOGlKMDIyMF9sZ0NaSjc5b3RhNDVwQ1k3bTR1Z2hCWGo3UWdfQlFpNUtpQkJrQzJudWU2ckJld2RlZ0ZsTlBVWGExTGY0UXhtQmxBdGxMa2JNYVZXa2RHaHJKd3NMVjhhb3VPX1VvTQ?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "published": "2026-12-24T04:44:42+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Iowa winter storm updates: Blizzard warning reduced, I-80 reopening",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmNDV2NUZUQ2ZGR0NTV4cnA4dnh4dktJenQwT2gwYmIzSHVsZzBCSmZKNDUyTEJfU3Fib1RKdGRINzh0WFl3dkQtR2E2aG51XzhqUUhqWkZjSHd5NkVuOFFyU25qaTBJS2doQUoyV0tUWVdGcHlBYTBJMEd4LWliR0xrTlVmcU1ieUhVX1hWOUlXbXljVGZaMzNGX25EUlc1SzY1UmNyR0ctWnNqYzZuRlh6SHhEN1JlS1FIRWdRWFdTbWpkMk5CaWpBb1VtRnBXcTN5M01TWXpZalFsNzNqYkdMQ3dPdw?oc=5",
-     "source": "The Des Moines Register",
-     "published": "2026-12-24T04:44:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
      "source": "Reuters",
-     "published": "2026-12-24T03:28:37+00:00",
+     "published": "2026-12-25T09:26:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWpYWUJTUjNyTW5qd3J3TmVvZ2hGbGMwZTdhaUNMMWZEQ0ItMExrZWFHU0QzYlFwT0NJaDczMzJJT09LQk9LVkY5ek55aVl0V1V3bm9SNVoxdnVRRDIxYkFBVVdVcEUzS0RBRTY3aHlFNUh0LWdIVlFqZ0dfV0Njb0d0emttZ042MEd6MEdJcE0wTkx6Tjdqd3p3dFFmT29MUjdpcERLWnQtVi1qcUNsUjhSa04wekdRS0dnRg?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-12-25T07:00:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3NLQm9LTHBUSTdCLThjMncyT0FPQkZhOWJQdll2Z2h1M2V6dG5JMGE5dUlWMllUZ1p1RWNpeUQ1V0RpSEp3Rm01dUswR1F6Sl9lVnlsM3poaDRLeWRBelhFYjNCOFpIdjdpNGNfdktnemRaU0ZRTmdNMGhpdG1OQ3hMSk1MaUpOdzlTUGJuYw?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-24T03:27:29+00:00",
+     "title": "California encourages Colorado River states to follow its lead",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+     "source": "NPR",
+     "published": "2026-12-25T05:01:00+00:00",
+     "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Japan to boost support for US military bases by 50%",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
+     "source": "CNN",
+     "published": "2026-12-25T04:50:00+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – Retail Calls It ‘An Empty Box’",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEIwQzRrWm5nbmNfU2JyMVRrRFNyWnQyc1l6RkMtWHloTDhmb3ZFUEhqT2VvNTNETlloa3VuRDVSUV9aOFllakZJTm1GUDB6MFVoWlhxQlc3NE41V2NjcFg2X05fOUxVcGhOZlVDNDMzcE0wcGh1ejFJMTRaYlllNjlPQW81MGhtNXZ1NGYzTU93YkU?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T02:20:00+00:00",
+     "title": "Ohio ‘House of Horrors’ family saw child welfare workers nearly 40 times",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZG5wVkJKemtzYkh6OFhxNmZzOEFrd2tERzI5dFNhY3RXVTloVlJRSjA5bzNfM2xCaWtlU24yRjZGXzNBa2RFQnctOUJLZkEzNlF0VXhSVm5Mbk9GQW5MLWZHXzk2dWNZYzYyX2hvS295ZmRoSEZvcS10aUNfWWxfd09UcklVMjRfZlFWU29KNHQ1UTBfNnVhWktSRFZHV2tSSHfSAacBQVVfeXFMTXNQNzBOQUtmVkFkY0NTcThPVGViUEQ5cnhNenItbHR0UC1oLVhkNkN3OFY4blNIZjRQNzBNU0lNb21vZnE5Um0zRTJCRFFrbGFMaUQwaTVOTGoyRGcwZUMxc3FLQkMwemJ2RUEyMC1HdFdNeU5wdHNBT2pFRFlMMEUtSDNVb3BtRWdiOVo2bEF2NmtvNHF5NEdwMFViaVRrOC1KX1E0Znc?oc=5",
+     "source": "NewsNation",
+     "published": "2026-12-25T04:43:57+00:00",
      "summary": "",
      "image": null,
-     "impact": 2
+     "impact": 0
+    },
+    {
+     "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5",
+     "source": "DW.com",
+     "published": "2026-12-25T04:32:39+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Jacky Liang’s family vows to continue fighting for justice in Christmas Eve message",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjg5b2swZ2drLVdCQVlTcVNHVVdGMDVoVkcycDlhRjdueWF3REFMZXhpVGVBZlVsRlVyc1FoTTNEZzAzXzFUNXVQNV9YNmJTVTBJbXRyMF9hb0pXSkQybWtueGRKVU9wdndSeENUVjNJeXg3TGVScWw1WXFybF9KYWIzX01QdkUzSmItNTZleVpiOWpnQWExbVdLNzVTVWc3M2w0NHRGWkRtbE1uc3RZM29PY0lKOEZiSTNRXzN3?oc=5",
+     "source": "New York Post",
+     "published": "2026-12-25T04:31:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "2 drivers charged in CHP officer’s hit-and-run death, including driver of stalled car",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZE5IOTE3TGVzUzZ5OXZZWGozS2QxRTN3eTFwWTF6NG5BMXVJUDdnVTJkY1NiWHVIcVNRWV94emhUTHg2RGpyaXlwMWhnQWc5YS1DQTJ5bmpjc0xfWHlZQTE2S0lWUkVCZURLWlZaczlDb0ttSVEwTlBBTE9vSkFqX2tFWVlyVjJmVDRMTlZBSkFWYTZpZ25QdzRrdVlaNTNyTlVsdm1LOEwxY0hVcS0yYlY4YkU0SDFx0gG-AUFVX3lxTFBRZjAtbGtvR0RleDNrczB0cFBtYXpKaTljNlQwS1RCdGIyV3BHWnhlUGxSa0ltVVFyODJ5M0hXU0poWmtkSzFLd2swbklnYlNvaWNtSlZNcUxYa2QzZjFpNEVaSFFYcFVoeTJqdnpTVUlDbVdCdkZzMmJBbDNjWlhMcGVwQ2lxdndLdFpqSkM2cGxuUldFZkNtbVJ3b1dsRzFLUC1nNi1CUWxULWlSU2QySkItVTJvV0VmYVpLcEE?oc=5",
+     "source": "KTLA",
+     "published": "2026-12-25T03:57:48+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Gov. JB Pritzker commutes sentence of Bethany McKee, woman convicted in 2013 Joliet double murder",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXVqcXR3SjB6a2FCMmRXdFQyTzhybmstUE1ZTE9RVHJzeGZyOGNQdGdXZ3N0elp5QzJjMk9ManR1b3VtUnhZVjVTVDNpZklUWHRZb3BfbmE3b01hclRnSkVJOGk0dlB2bmF3MlB1cnZqRENac2U4akg1aFJkM01JQ3hwcGp4ellwMVJjcWVtVl9Rc0l4cTczdWtUSkVCTTlwemVvdTI2dw?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-25T03:57:08+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
+     "source": "AP News",
+     "published": "2026-12-25T02:57:01+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Pregnant 'Selling the City' star Jade Chan loses vision in left eye after NYC bleach attack, prosecutors say",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkstTjdCV05yNVhwMGppTFlSVDdBVkk1d1cxQ2w4TVNQNTdYeC1ERGdhZkxiSzB3a1JFWFNTbmhqTXpaem1TU2gtOHNZVTFPY25QWEZ6WWxqb09rU0VRZUlUUkplT1g5MUFRR3FsN1JaeVVXM2FJNnF3Y18ySjduNlUwLVJDdlgzNVN4UjRiUGZjbTZ4MjB6UFBBZV80NGxZUHRwa0VJVEN5VVZxUlVzQnVDaFdnMWxOMFRnb1ZUa3BXbzNqNTF1Q0hB0gHPAUFVX3lxTE5iZDMxZl9WdFNTc0FNMjdUU1pIUUlwMWZDWGtuNjdrUVJYRllON2RBUzNsQ05vT2RVN2hYQXNHb2VuUk53RVg4bXE2dEp0YTNyelBoWlVCTUVGMXNGX2NTLXV2QktBX2ZSaFZKU28zU05KZjY3ekxnQWU1bGptem5hRFBWeEJ0ZDdOUlV4d3pOZzA4QXpGV2R1UUh5UzI1bVVWY0JrMVUtYWdHQ2VBSGVPLU90WG9Qa3hCbWVXMkoyaHR5SVZlZWFwamxJN2hwRQ?oc=5",
+     "source": "Fox News",
+     "published": "2026-12-25T02:35:56+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjhfSW5nRHJKcDlYSzdSM1RGbWJFN21VQkV5V3FFZFdhLWVEV28tbEZsSnB6cXRoY2FzcjByS0ktdUpFVlVWSWZtUklaMmNYaTZIdl8zUHRvbk5KaVpJaW9XZjlSdzlVN1UtNWtudWVCSjFMUGxpd3dKLVI1Nk1NSnE2d3VsNXlzZWV0cGFibkdpMHpMeDdLZU9JTk1YcHVBVXdJS0FIempGUmhWcVHSAbMBQVVfeXFMUEV4TDhaeWV5UjZQNlBNYXhUTjZkaHpGZllzWGppMVFPaWFLaGtvTnE5YmRad0ZQNEJreUhtY1k5NjVlTzl1RUxRX2d5a3F1ZnpwcEU0aXhMOHdYTm02SlJSOEhaZGtnNlk3YlN3U21sUjg1VGt6VG84RzI1QmVvc0lZYm14cThPaC1UcEpsWmtLYndSdEEwYlB0VER5Q1d3clZNdm8yREdsdjhmV2ZpNEo4Yjg?oc=5",
+     "source": "FOX Weather",
+     "published": "2026-12-25T02:08:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
+     "source": "AP News",
+     "published": "2026-12-25T01:23:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemxMWXF2OHg0Q1MtSEtKakZsZ0lydEtzR2NFeXRzQmxUVG5IRmdVUWRDaUYzSkVzcXN6SkZZYVlIRlVOQ2V0RjBXcG4zV1cxcjFoVzltWmZMWDdscEtsNHBoX3dQZEF0ZXdTUlg3UTY5ZXBqUGZwYlA1MUNUdktmTG8tQ2tVcGd4U3lFS0lMRUVlT0hEUk1GZ2NsbS1NRW9pd3BHV2pfdXpfUFJvZWtucXM4STJ0U1RZeWpBWU90c0k0VlZyM1FBRmczcmlQdkVqQ0pUVlRsZmhHTWlCRjVsSkdlSTNuVWc5aHhheUdfZEVYbzd2alhHM2U2S1hzU0c1TmFZal9EN1ZGOWlQc0RnZXRwcDdNdw?oc=5",
+     "source": "KING5.com",
+     "published": "2026-12-25T01:16:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Nine days after fatal police shooting in Oregon, still no answers",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFA4WFJHS3R2MHR1NG93SEkyZjJCenRsaS1NUFVRZ1didGJhQ2FYZmRCRVN6SzhJV3dLQl81azB5Z0RZbTlMSXdnRHB5eE9vSUg3d1ItWWxxbVNqUkt6UDFLcGRrOU9qOThPbEdrNk9ObVlKR29ONlBfZ1Q2MzdMWUQtSmZJaWxsTGR3aXVlbnpUX21rdFdj?oc=5",
+     "source": "KUTV",
+     "published": "2026-12-25T00:10:10+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "The Hitchhiker’s Guide to the stalled defense bill and why congress can’t be recalled to pass it",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHJ3UnlYQVdwQjdUS3VIWnlyV3IzMzZ6VnR4R0loT0hjVGZCOF9TOUI0MWltdVdkbWF0QVh0S0plZkg1VGdzRDhueDZlRTZiTl9mN1g2akVBNXA5MkE5QjFLVlVfa2Z4aHBhOTY2SFBMRkEwS21mMlZSYnFRa1JMYUM0VGlYV0pFOVNiZWVkcnpQMHdJSzNOeWxvYnVUUTlIUkpEYlFkdV9UaFFVd3fSAbMBQVVfeXFMUFRIdTlyNjBrUWpLN0doV3IyRW8tLWxteXpUaHp6SEVMR2FrcUI5Q2VKMFF2V3dadW1VSVZUek1lcnk2YjA3al9ZcWJzT2JwVHBOdmdPbFBmZWxfRWhlUTZ1b1lPT2VEY21uTTJOV2xiajVETG5NVWVKai1FOU9VNkVwZXUwYk5kVnZfTFRBUmZUUTdyZENPRWwxck5QN0dqZkNlcjczZ0xGOHZTUnV2XzNWX1U?oc=5",
+     "source": "Fox News",
+     "published": "2026-12-24T23:39:27+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
     }
    ]
   },
   "us_economy": {
    "label": "U.S. economy and policy",
    "items": [
-    {
-     "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MdzJEdVFJU0t2Y0tGSDNTR3gzMEhQUUVJN296OGtsSUdwT0pmQXZVdlRwMkoxRmJqTWZyRURiYm04NEpGSnIxTF9RWXRxRVN3MURuMnZmLURReGFGeEp6WGxlckE4dWxOWVJhYTJONE45Z1djQzV6cTd0UzBPQQ?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-24T11:17:28+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5",
-     "source": "Mashable",
-     "published": "2026-12-24T10:40:54+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
     {
      "title": "How this year's spending compares to previous years and predictions for the future",
      "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
@@ -225,96 +207,6 @@
      "impact": 0
     },
     {
-     "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-24T09:43:15+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 2
-    },
-    {
-     "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T09:08:30+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-24T07:17:01+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T05:08:11+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Power outage at RDU Airport catches holiday travelers off guard",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83REVvQjZNNGpKZFpnV0hIV2FwbUlKaHJ3aWFfaUYzTnpkTnI5ZEQxUjA2VmlHUjBPUFFJaFRnUzlfOUZZaWdJby1NTU9vN05wclp2ZnVXODFNOHM3Zm9MZW14MGpVOXNVQy0xeC01Z2R3Y3dUeTBRRFZBYw?oc=5",
-     "source": "WRAL",
-     "published": "2026-12-24T04:02:36+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZERRUlRLQlFCdERRSEdGR2I2Tm1NQW1mNU1Pa05pSmRwa1UxWG82R2NubTAwd0JJbUJRQ0xyckRIdVF3RWs0c3poNGFPSzNQajBIbjM4N0p4U081Si1vWFNjM19kZ090d0lTVU5qMERlQkJGdjViRlF1a1N1dzI5ZDQyX2M0TTRTZFhOWmNBRndzZzU2b2NiSUt2cFZUa2pjanQxY09GVFozVkEyUjFkUEVUcXN5S2hkZkcxUWFxNlU1YjV2cjVWRkU1QmRQSUd20gHWAUFVX3lxTE91RzdRbEhhMEtSSG9wcXlESnRzR29CdUtIU1hjLVhBUF9OMWRuUEpJNWd5QnFBUExuc1VVQnZ0N2lsZDFYS05faTlqRHNNSVBZb0h4S3lRTFl3R1k0Yi1TSnRJY1VBNHpiZzVUa2x4S3psdHpHa3R2UHRUNGhtVFplUUZycE1zd0pxUzRJdDZWdGwyRVUzbjN6YVZJVFZZN3ZKQVV2LTRMV3g5amNzUWZwWkJMM0R4aVZWWmE1blNqX243V1NEN2QwT2V6UVJxWHBabWdHQ0E?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-24T02:18:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "McDonald’s worker beaten unconscious after drink-order dispute",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOW4xVEU5Q3JOUXh3VFB5X0s4MHVGUnY0anctcDdEVmhkazVpOE96ZHJyV2E4M1otcFgtaENNcUJrNi1WU0lRNEhXT05nT2V4cC1iYUkzT0M1cTlsV2YzellHSVdCX3FmaklZQm1MRlVtUUk2N3FuUWM0QzdkTDNGYk9WV1RiZll6bVBKa2czcmZvdE5TMjduTA?oc=5",
-     "source": "KOB 4",
-     "published": "2026-12-24T01:54:11+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-24T01:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZy1SdXZwRDVlQ0JHclhEcl9sSGJkWWkzNDBrTmE0eE1oWEVyZWNMRVJ5OWRpSWM5SlJGRmdOZ0ZlelZmbmdPN0ctQV9jMnRLNktCUVNocGUzLXpHb2lEZWN2dlUwUm1sM0stZFFYQl94TUs0TlNTaV9mbXVTVkVvRnptM2NwZGVaWFd5RFd2ZjNudVh3ekJpYVhhbXNJMWdkcENuMkt4NWxNOWpndkxRQUVDZWM4SHfSAbwBQVVfeXFMTXcybmxBLVhGMEpaNDY4ZE9Vdy1YSXo5OVh2VE9yMkM3SmlzanRNbUVJX2E5N2xZQWxBSUtDWVJRcGxBeW04cGIxTUFrWlVQanZtbHhURGZ0dlNqOUlSYXU0ZUlJTFZ4bk5pdjhOaEZNOW5KRWFPWFRyZDJCVkhUQURJbUxCbE9kWVd0SC1qQzBHcjhQd1VpemNtLVp6ZmdXZTFhTWRVN0p3eHgtQlhCbzVTZnB6TEEybEpfYWc?oc=5",
-     "source": "Fox Business",
-     "published": "2026-12-24T00:47:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHdLTW10SGRqbGRwQ3FWNkY2Ym84b0NJTjVsSXg5TWNEY3Zhc0I4SXdodUJsd29tWXUtR3FtX0pvMUk2N2liZjYxbU5ybktfUHMya2dwMzJsSU1DY1hzajdKaUtkRWhKOUR6TFg2WEZxM2pGR2JxdXM4UWpGbGNEU0w0TGF5b3hhaXRfSy15aWdYTXV6Z2lsUmJiMnF6di1KS21nd2FFWHpXOW5GeGxfOElOYw?oc=5",
-     "source": "PBS",
-     "published": "2026-12-23T23:30:32+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
      "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
      "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
      "source": "NPR",
@@ -324,49 +216,58 @@
      "impact": 1
     },
     {
-     "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzFKeDhNcmtYZHFaZWx1M0U1ZWw0eVRjQkVObXM1bXZBemZGMlJRSWdiMml3clI3OGtzSG82UzJ5bnBfN1k1bkNZNm1LcFdYSW9mMkRIc2xNbVJmcUpZN3RKbjhfXzNVTW9YRFFFN2xDMHBRRTk4RmFyaHZhSXEzSWx4UndyTGo4RlRMbFh0R0hYZ3gxQ0ROTUhiX3o5U2cwYzV4VlVzLUt5S2lqVDBN?oc=5",
-     "source": "Electrek",
-     "published": "2026-12-23T22:06:00+00:00",
-     "summary": "",
+     "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+     "source": "NPR",
+     "published": "2026-12-22T11:00:00+00:00",
+     "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGIwakhVQUVjNHJwLWNic21SZWUyNHJDTlAyV0V6cUY5VExkS2pMTHh1ekJVQzBlQ2FtZGFlMFJDdTNuRVpvNUVTUVJIbVlKN1I5dkpaUGVXcWRDeUk1OG5vbUJFT0lLWldIRHRBa3NRRUtJN2lBZzNaWFlqZXhaMXk5R1EzaDRLM1k3OHVnV19lQ1oxaERnRzgtX1RWdVVaZzFUTlZtR2hUQzdRUVlvRGhxNA?oc=5",
-     "source": "The Verge",
-     "published": "2026-12-23T21:09:22+00:00",
-     "summary": "",
+     "title": "Buy now, pay later loans being used more and more for groceries",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+     "source": "NPR",
+     "published": "2026-12-19T22:19:17+00:00",
+     "summary": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 a gallon",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGlyUlY5UmFvNGs1dWxJVExLSnJpRWRtRklZV1RGSE1XYnJmaXNwSkxHUzd2LU9fZ25FRjkzcGJpUWh1cWtWOWtOUktYajNSU1FJTGtPRWYtaGdtNlVQaFQ0ekcyRzc4d3lyTlFkcE5NX3hkT1hxTUc0UlNZNTJIQjluZFpzWHNYRDdfc19zWVBabGt1dzZDb2dMclpqbDFXR2V6bTJZcElodkxXYUHSAbMBQVVfeXFMTzJNckZxWGNhUVd4NmYzR2pNOVA2Q2pUWDZxSGktNEpGS0JMenFQRFJ6Q1N1T2cySHdiYkRBWVRBeEFCOE04N0pjdnBkVm1RNlVtaHdYZHlMYVRxa2Z2a1YzZTlmZjJWMHR2YXZkSHZRVHVNSXBOS1czc0RhUVZSbmxlVW1RRERHQ1ZhSkdzR216eExCdHBza2UzblVPSVU4Skk0OXNTOTZmeW1sdzk2QnBDYnc?oc=5",
-     "source": "Fox Business",
-     "published": "2026-12-23T20:55:00+00:00",
-     "summary": "",
+     "title": "How does parental leave affect consumption habits?",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+     "source": "NPR",
+     "published": "2026-12-18T12:00:00+00:00",
+     "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
      "image": null,
      "impact": 0
     },
     {
-     "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTJxdTNQQkM0a2lGM2thWVVDcmh2QW5ocXNodjd4Z2c2a2cxYlJPRHBnV3g2TzJqQmRGczlHZFI0UU5XZDVQRmZYbTFtUHpNSV9Yek1ZSHpPaVJFZWFRaTBTcm1VNXFfN1NFRk5leHJBQ0hUMWxnZjAtdnZqVHp2emxTbmVDZ1lqQ2NuU2dTdUZ6UVJRUllSaUtTdl94dGNjTXRBUEdPYkFRb2ZPOURSaFlrUVMwbC02MndqQWdteUdHcmgz?oc=5",
-     "source": "PBS",
-     "published": "2026-12-23T20:54:59+00:00",
-     "summary": "",
+     "title": "How is Russia punching above its economic weight?",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+     "source": "NPR",
+     "published": "2026-12-16T22:54:29+00:00",
+     "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
      "image": null,
      "impact": 0
     },
     {
-     "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlY4MGVUTHpkMFlXWVVibTlKZlUzSTVoR1pOcHFqZk53Z3lmRXNXd2YtS3F0Q0ZfUE5zV0hYTTdobGxoTlhrSzJsU3VpNVpEQktnbm9xVGRTZ0dLZExNUXNNZElaR3lVRzJfYjVTdzBadE1MSGdRa0tZNDhiTjhfT1d4bG5WdmJCcExfQURzZ2t5QmlKRE0xUG9hb3A0R2lHQU5hajhDdlTSAa4BQVVfeXFMT05sRnYyQ2xkNVZhYXFmN3Z3S3FtUFZQS0NxN0x0VUlpZEFmX1lJQlJtd25xWEFjX243MU5IYW4wRFA1aWxXTldCWTJmOWUtUi11dF9NYjlYQ19ON09DZzNvYmp4U0JXVkpkTFdxTGpGSFhNb3VHLXd2LThNeGRzQmg1WTNCME91VVZldG1OZ01peXFZZU1oQlo4WUFvRHowd3RiUjJ2MFVjVEdyRF9B?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "published": "2026-12-23T20:00:00+00:00",
-     "summary": "",
+     "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+     "source": "NPR",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
      "image": null,
-     "impact": 2
+     "impact": 0
+    },
+    {
+     "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+     "link": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+     "source": "NPR",
+     "published": "2026-12-16T09:07:57+00:00",
+     "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+     "image": null,
+     "impact": 0
     }
    ]
   },
@@ -374,183 +275,183 @@
    "label": "World",
    "items": [
     {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkJLTlhHWEpub19rZjdqSi1fYm9iMlRpN195Z2RlWU1HYXRnZ0JaUUZHaW9DRGxqWVhTNHoybWxtWWQ2cG9WUmF1SWZYdzROYnU3amZoZFpwNlk2cVpyZVl4eXFCdVJta2hvU1lELWNpRmZsLVBtNWVtUUJxaHk5MUpTXzJ3WFpFUl91UC1rWnVrYzZiOFgtS3JRWnljZmpUMHMyMmhrbXRqY0F1Rm5hME1PMTJpd9IBuwFBVV95cUxPbmVWOE43VlMtbV9EYXNEcDdrRU1vOGxsWnl2NDZ4Sm9IcjdzeXR6cDFDZ3NkVXpLNVhCM1N5RVc4YldGcmhEbzltVS1ZN2RfdzV6RU5UUGw4MDJSN3ZRcGZYNWxvOW10Y05OeU1VOVJweE52czVPU0twaVlqOTNFVGQzbnlvSVdxX1l1clY1RUVsU0dqUzVoWXN0TFA1V19jbEdUSWdKNUVtbkliS1RkaUkzc2xrLXl1Y2tv?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-25T10:40:49+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Britain's Queen Camilla to miss Christmas church service as she recovers from flu",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmVXWTJSSVZwd2paYjJuTVJBR2hXNDQ5MkVqT1VCUWd2cEpRVDZ4d3NPbXdCRkY3NnBZRVlJdlFEYWtrR2JfMWNpdWtxVTNpYXYxMEV2ZzE2SmQ0YTNvLWpIRDBGYlpNZGJfQlZlRjZFLVJYdEU3MjUtLXhHaVlSb3J5aXJxV29DU0ZGbkhDU0NDTXpnWlZJd0Jn?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-25T10:13:41+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-24T12:04:53+00:00",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+     "published": "2026-12-25T09:57:25+00:00",
+     "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+     "impact": 0
+    },
+    {
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+     "source": "AP News",
+     "published": "2026-12-25T09:30:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-25T08:39:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Russia Launches 101 Assaults and 4,033 Drones on First Day of US-Brokered Christmas Truce",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPX3J3dVBCQUJoYmxzUlJkUTF5bDdIN3BUTTJIN2s1cDhjZTRBSGI1WE5fQ3hrUklxSzJleGY4RTl5NFNrblF6cXRpSQ?oc=5",
+     "source": "Kyiv Post",
+     "published": "2026-12-25T07:36:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5",
+     "source": "The Times of Israel",
+     "published": "2026-12-25T07:23:58+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-25T06:37:13+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGMtM3FtRmZGV3hTWXQzMWxCenpZSW5aUjhtaF91Q2xFNHBwOWlxMHh4V2kxZ1M1RTlyQTFIT2pUWUhYcURXRUdnTlh4TFFuQlR4NjFIVHFZdmpwRUFYUjBYMnpxU1pEa0ZmN0E1YWt4V1gtWkthX2lfVUdnSDlFM2JZVlU?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-25T05:01:31+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-25T05:01:20+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUh3bnRfc1VFU0VjRmpZeGs4QVZtQ09nUzJYdHNhY0h5OVFMRDhNcDVRbUdxN25wQjk1OXdQZ0xDVE5ubm8yMmxKWkxRajAyUlUzRG5YOFNhYlByNnZ0eDh6bHg2Q2dwbkhRbXNOUHhYZ00zVmtzS0d3dUQwRWczeVFHcl9xekN5OXBnTkJaUHlKWHdyZ3FKYzJwbTBfRndPSE12SVJDNVg4UQ?oc=5",
+     "source": "The Independent",
+     "published": "2026-12-25T04:39:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Ex-Mossad chief recounts details of Hezbollah pager op, Haniyeh killing, Oct. 7 aftermath",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3JzVWJrUEJKd2hBVEJtZkRsN2RnTnE3a0dMNUd0Wl9pbUJaalVSRHRTM01BS3ltTGVqQzNyRWM2cnduNWhVYjdFVW9za3VpQTRfanY4NG1EaHBzV0E0WUxwcjdGUEhjMlFDMDc4OUtTMEh2amxIdGpxODhWeTFUYlY1VVBJb3RJbjlLS2NwQy02dWRfR1NpMkJycV9Nek1tS3BnS1BuY1ZEVkZoQXBzcUtqbmFOZGQ10gG-AUFVX3lxTE9pallJM1dzSy1wdFJuZ1hUcXlleEVmekVhcWFadnFxc3R6ODdmNm43U0NGRGo3RjJ1bk9KSm5rNHQydzNZdlQ4X1BrZkY5b3A0eDB0eEF5X2VTTUFBREJ0d2R5VkZsMVdCT1FXOVU0NEhaZ2gzNnFDcWdiYmhFSUJ4U3VPVUxsX1lpNkdjd2c2NmFxWko0RU9oOXQ1QUdwVnRwSVlZTVBPTlpQdTVSeG5zdjZDZnlpUTdtREpEN1E?oc=5",
+     "source": "The Times of Israel",
+     "published": "2026-12-25T03:56:05+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "source": "AP News",
+     "published": "2026-12-25T01:24:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-25T01:21:15+00:00",
+     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+     "impact": 0
+    },
+    {
+     "title": "European country slaps steep new surcharge for short-stay cruisegoers",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUnI0N2ljTkFUU2VSdklIV21QSTFnMzQ5NlUzckFyOW1FTWw2SlMzeUNXRFJzNnJoUHZ4N1pacnM5UTBxYU5lSlhXbGl1Y3RCam8tY2NTVFJHOXBqdFZFTjRfenp0c09xR2k3ZDZxZVNwempCTTZDNEhqelJKeThUZmw2cjdnX2QzWU9yUzIwTE5ZM2NISHhDWUNzenlQZjlJ?oc=5",
+     "source": "New York Post",
+     "published": "2026-12-25T00:46:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-25T00:22:28+00:00",
+     "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+     "impact": 0
+    },
+    {
+     "title": "Why I Disappeared",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MY2NnVDVoQVJlWHFGaVBiTTYtbUt3VUc2cEUwY0M2LUtVUkZ6ajQ2ZWo3YUFoc1Nnd3ZCS1dZVTdtSFRUWEszMnV3S3p0ZEQwN1lma3YyUHAxX016eEVlTFFhbjBVZw?oc=5",
+     "source": "Ken Klippenstein | Substack",
+     "published": "2026-12-24T23:54:45+00:00",
+     "summary": "Why I Disappeared Ken Klippenstein | Substack",
+     "image": null,
      "impact": 0
     },
     {
      "title": "Australian mainland set for first white Christmas in 20 years",
      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-24T11:29:05+00:00",
+     "published": "2026-12-24T23:45:25+00:00",
      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
      "impact": 0
     },
     {
-     "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-24T11:15:33+00:00",
-     "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
-     "impact": 1
-    },
-    {
-     "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-24T10:53:36+00:00",
-     "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
-     "impact": 0
-    },
-    {
-     "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
      "source": "Reuters",
-     "published": "2026-12-24T10:50:03+00:00",
+     "published": "2026-12-24T23:03:13+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-     "source": "NBC News",
-     "published": "2026-12-24T10:03:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NG1DQ3BBN1A2VVltYWtjcENhbUxhSGNyeXVEX3VKZ1dteGthd1Aza0pPa3A5N25lTk10ck9URU44Q0hYNnJiNC1LcThYaDZtVkpueS11dlFDV1BnNkdsYmNnLVp1NGV6OGowRnlhUFV5Sm5ReHFN?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-24T10:00:51+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHE0cXBnZy1kTzJ4OGVSeU1VNVBZTlVGY3Q0dkc5ZWZ6M05GMmpEaC1zOVd3dmdOQjNtM1ByYUowbDFJdXhUY3YyNnhZS2FFdTZlV0hMcWtfenAwRm9BcUd2eDN5T01wcXFpLUFab3podHZ5RHBqUW5fUUpKX0l4RVhVSjhfdw?oc=5",
-     "source": "NPR",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYk9aVVd2SVlIZmhYZ3hTbzdUdGttZEJSNHBRM3ZGdENNSzBudXQ1NFR0VUpRSEFFLXpsdWUyc1VENHZBMXZOdVVGLTJkM0ZEOHB4ZVNKZXhGZlk3WmxlcVdUX2F1QTd1c1VMcnBWLUNBeFozOEVWSk44VUNCTVBmOTJpOU9tWTZmcmRNeVZ5eXFnbXhxTE1IUWsxOGtjT0xCQnRrVlRsZC1DUEZzUU5VeGNOaGMwd3c1Q3l2RWMtRzJWTkwwV002cQ?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-24T08:43:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
-     "source": "AP News",
-     "published": "2026-12-24T06:06:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Can Europe shield its defence industry from Russian sabotage?",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDJoMks2SkdldUNyaXE4QWh5anM4VjU0dnJ1Rkc2SlBhempsTXVPNzVDZTNLRGo2LUJWN0ZoX3F5R3hFV2VmejhUMmFZU1lid0JGeHhfSVZqVGF1S1BUY0ZnZ193X0JNbjlSTHAzQkVkMmZwcEdjRnJ1TTVLTG54SjNOWHE3bkVkWE5lQU9TV014X1BYYkpBSm9NMzU?oc=5",
-     "source": "Euronews.com",
-     "published": "2026-12-24T05:52:26+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-24T04:50:47+00:00",
-     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-     "impact": 2
-    },
-    {
-     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-24T04:06:39+00:00",
-     "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-     "impact": 0
-    },
-    {
-     "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUFMeGZoaWc1WVYzMzdldmkzelF6bjZtMkZCOThKeG1WVW45VFNtbDk3bHdEUWRHS3dFdHBXWU9vMGRTOTBWTnJLb3V4cGhSeWRWWktNNTZDdkhWYzRuQXlacjJRUmJCU0xveFBhcDVLcXA4U0JHM2luRVhxU3JYYl9mOEhHS1VHMWNFTUl6Nm1YbkljcGhHSzVzTjdZQkN6V2I2ZlJHZXM?oc=5",
-     "source": "AP News",
-     "published": "2026-12-24T04:06:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
-     "source": "AP News",
-     "published": "2026-12-24T03:48:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Peru landslide death toll jumps as rescue efforts continue",
-     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-24T03:38:18+00:00",
-     "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
-     "impact": 0
-    },
-    {
-     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-     "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-24T03:20:17+00:00",
-     "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-     "impact": 0
-    },
-    {
-     "title": "Court closes case against Mexican vampire author accused of inciting real-life murder",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRLcUFtWThGcm5GMkVWbkZoeWY5TGxWVnpFa1pac1UyU2F2RHc5a1g0SWdUR3hnN3hpQlpUQkVUSU9jNFNESllJQUZTc3doVXZuY090ZkZ1dnlIWHRGR1poaHhxUGhUM3dYMWQxU1hBZGRFaFBPLV9TVnBmTHhjdkRkMmtXVHV0WTh2U0diZDVoNHJVZFhoYm5oTzVQRFVtREljWU94R2FTWXpy?oc=5",
-     "source": "AP News",
-     "published": "2026-12-24T02:38:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "South Korean students march on parliament for democracy over judge impeachment",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T02:34:52+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-12-24T02:27:01+00:00",
-     "summary": "",
-     "image": null,
+     "published": "2026-12-24T22:55:49+00:00",
+     "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg",
      "impact": 0
     }
    ]
@@ -559,190 +460,289 @@
    "label": "Global markets",
    "items": [
     {
-     "title": "MP Materials, Nvidia, Strategy, and Other Stocks That Explain Today’s Market",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXo3VkE3a2tPQ18yYWFVNnc2TnlleUNlOGVvZXNvUW9sVVFUeHBOWmRJb2Zwbkh2QXgwSGMzTDZUME9aRkFBWGFOc3NhQnR2Z3FHOVR5Uy1qc01xSkJ4VVIzLVBJV0l1MERYeWk1djBwWUlKSk9mc1N5TFBRbTRrUElMdUg3TC1kSmdZVWVDelJpQkRyXzJUZl91d1FIWXZzRmJqSVpJT3dhQ01GcExibWZPbXU?oc=5",
-     "source": "Barron's",
-     "published": "2026-12-24T12:01:00+00:00",
+     "title": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFF6bmlSOE5HTVFXVXl1aHN1aHRBbEJMZG1tTERtaXFLUzJ5c1RqN2RzZ0VMODJQRTBMNnBpSktWNElVZnpQODJtcDFzQ1QtdEEyUUZ1TVd0RkRHN3lVcDZDVWZhcnNob1dIRHpzTklRdGZ6TUx3bHZyRHVpRndmZXgtQVB0NDBuSm5GSGFKc1FkWWVwa3JnNDJrMnVKRW52ZmhvbmswZ0RtaV9CeWFKdDcwTnVPUDVhb2RKX01URWh1bk14RUpRSzhpV29ZUjRHMDh3dXg3cDlWWjNi?oc=5",
+     "source": "Facebook",
+     "published": "2026-12-25T11:29:37+00:00",
      "summary": "",
      "image": null,
      "impact": 1
     },
     {
-     "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5",
+     "source": "Robinhood",
+     "published": "2026-12-25T10:18:19+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "AMD Stock Quote Price and Forecast",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBndUxfbjJEeVZYMi1wd2lPajZ3LTVYZkF0NVZ2Q1RuNDBPWkhGN184UlFoQ09FdmNBdl8wNFYtMURTNUU0Qm14aWVwcXFuV28?oc=5",
+     "source": "CNN",
+     "published": "2026-12-25T10:04:10+00:00",
+     "summary": "AMD Stock Quote Price and Forecast CNN",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Kuwaiti Oil Price Down by USD 2.31 pb",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVGo3dUdJV0JMajZsN0QweV9zYnJRR2ZWMjZ5N0VuZDVDMXpaU2pHN0duQUVaUmstVjJncmdpZTg3SVlmUFFUeEthRW4zOXVkdkJfVXFWOE9RNGxoUTZ1X0szdXByNEZpTkVURWNtRkdXcm9OMmlvRVR4Nk5TSExleQ?oc=5",
+     "source": "Fana News -",
+     "published": "2026-12-25T09:54:13+00:00",
+     "summary": "Kuwaiti Oil Price Down by USD 2.31 pb Fana News -",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWNCalZzQjZEMjJ0SENnQ2g2RGdKbmhtY29MV25FdXctQ2VvX093alVSb0ZqS0JJU1Nna3VMYXpBRnZLaGdXMEVaME5kN1pvWHdIZ0VkN2R3WHFkeTZZSWd3WWVfNGstLTZkR2l1YzhBeEpSNjlocVVmXzVqcjl4NkhBVUwyUkVXMXBfc1VhbVRNd2NyUzEyRVBWRnlFTzVRSG0tcnZreGIzMFNhMVVRcHdDWVNyYXBfLW4tZ3N5VjRmRnVqTDhIZS13?oc=5",
+     "source": "www.stonex.com",
+     "published": "2026-12-25T09:43:49+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+     "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-24T11:59:46+00:00",
-     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+     "published": "2026-12-25T08:19:46+00:00",
+     "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
      "impact": 0
     },
     {
-     "title": "Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1ZYQWRpZS13Q3EwQVhpeXJONW5Sd1VJbTVuMWxncmVGWFJEc3BiMnVxY3Rmb05JemZCRWI5RERVZUVUNlJENnVxcC1VS2R1cHllNVp5aVMxVHFTZ1RULUw0a0YwRHQyakJKSjBEQjZxajYzcnZTQk1CTmJBNGR5dEFyRG9sVjRJS2hwUk43a3JfVjZsUDduYzliWmxIb21f?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:38:11+00:00",
+     "title": "BTC price news: Bitcoin zooms above $50,000 in Christmas rally",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
+     "source": "CoinDesk",
+     "published": "2026-12-25T08:12:34+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZsYS15RVdaVERIVTZZTkdaWFNkeFBCWFJTUmpiSE1Cd3dLTHRSRHh4NzRWNll4VVdWNExkbFhFRTk2R0I1SndfcFBtTUt6aTZNdm9Sa2JqdWdUQmljb29tcnpzZjlrVW0xMGNXNGhfVTdxWlRpLTZwaHVPQXpRaFhxbEMzd202Uko0RGMxeVdxbHRsMEZHSk1RYmVoMVNOZkVB?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-24T11:30:00+00:00",
+     "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+     "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-25T07:52:16+00:00",
+     "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg",
+     "impact": 0
+    },
+    {
+     "title": "YEAR-ENDER - Global oil markets brace for 2027 surplus after turbulent year",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2QxdWFvMDBCazZnRGtBSXpYaWdDRll2M19tZXdmdDFBajZjNms2eDFHbU1yanhXTXdYZXQ5QjFnemp2Y09tYm1xdXdVUzY2QktjU3RmMHlaNGREMW9vT05zeXp1bm1UckxrdDRndVJxMUhJVDFnLW1wSGE3SUo4WjhqcDlOT0N3eUFTbGozVEh6bmgtM1BISURjOGVXLVJkS0wwcnJYZTlETWpobUFr?oc=5",
+     "source": "Anadolu Ajansı",
+     "published": "2026-12-25T07:37:20+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcjV0RHVQd1FPMGw1ZjdKTVNHOVRReDhtSS1KNkN6TnpmZTluY3JZZkZCNEV5TERnVFlhSnJ5TDZUenNLNEFIZm5SSFFyQmU1M2pDbzROYmhHcWh4UWtlelk4NTIwWkZJV2RQTjl5WS1IeENtSWhHWjJZSUpJcEtPZGd5amxUNGp6RzNlWGxzQW5oSllfWkc1cDNidnFWZHA4R3JnVXZQNlc2d1JQS1Vsek5FTVNIanU5Q0ZkTTNNX09fblVmNU9MejdVeEVDZ1B3YTdBQWR3cDBMVVh5MDFfbGVOVlJvVGdSQ0ZIY2RhNnREYV9HQUFHZE9HVkR0dFJidy1PZjN1UC04STkzVC0tUVNvQmxJaTFEZ0tOR1N30gGmAkFVX3lxTFBhR0ZZalFPR05yRTU4ckw2NjlSUDhQNldMdlh4TEdPYnY0bmhZQ2tMa1pxT3J0Nktxa3BoS0czNFZGQU9RRW9hTUNtZlF1bEVMb2ZNZ2wyWUx0RWdEdi0xdGdUWi1QNlhTT3JXczh0aHozTENUWG0xeS1BTHZ2d3MtSWdPaUR2NlFjOHRrc0RJRlpCZklXNVVLcnFlcXFKeE5XR1I4dXMxOWJFaFNoN3o0VXhSZkU1V0F5Qk43TjZEdzg2SkRZNUhSaVA1clljVGdKc1VrUFNRQzRfbnk3Q25fczJTa21senZCLVZkNHZXc0dkWC1PbDFCX292TWhRcE5HZ0ltVGR4aHRCNlp0MldkNWgxVF84MExFNzl6U0l3LXczcFl3QQ?oc=5",
+     "source": "NDTV Profit",
+     "published": "2026-12-25T06:30:06+00:00",
      "summary": "",
      "image": null,
      "impact": 0
     },
     {
-     "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-24T11:25:12+00:00",
+     "title": "Azerbaijani oil loses $1.02 on global markets",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZXJVZE0wdUhhek1GeS1CSm16Smx1Y0lneURpYU9uSU44bXRxMmh6UW1pUGhVcUEwRG81Ni1pd3dNbk9zVG9FbTNpX3RrVnJrYnBTaXdQcHdjRkllNGo5Z3Q0TWJ6c2FKb1hmdTVyWnczUQ?oc=5",
+     "source": "Latest news from Azerbaijan",
+     "published": "2026-12-25T06:10:47+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Brent Crude Oil Price Today: $90.80 (25 Dec 2026) | GOS",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5",
+     "source": "globaloilshock.com",
+     "published": "2026-12-25T04:50:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXBLZXZ1WUo5VVdMUFc5dzVSUy1HTFZfSkp2czl1VGNXaUJMRXhfVklsRjB0R3FsVzIwUGlWODRjcHRHYlZtMUNJaFVKZUo3VVljVTl6d0tMSjVjUFRxeUNzNVE0ZFpWR0JieEltQkI3ZUFKOWNHQ3lYbkxrYnpqQmJ4d3lmTl9PejNhOFgtWml5ZUktb1VPV2VPLVI0VjJVV0ZqcVY1WER1b3k5empIb0xXSTdjTDNZMzR0eGROUQ?oc=5",
+     "source": "Audacy",
+     "published": "2026-12-25T04:34:00+00:00",
      "summary": "",
      "image": null,
      "impact": 2
     },
     {
-     "title": "US-China trade truce gives stocks Christmas lift",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T11:22:23+00:00",
-     "summary": "",
+     "title": "Oil Price (WTI) on Dec 29, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXlyb3lMb1RnbUxzR2o3d0M1M0F1MG40UDBGZEtiVENySm5jYXNmZVlYaDhzNnJFdjYycTJxTjZ1OG82Xy1OYktSd0dRVlRIakE2Y3JnSVM4Y3ZqU1dLNE1WVi1rTVR3ZDA2RjRBcXBOUjVfQ1RUb2hOWWJQV1dfd3pxVU1tYTRVdTJQTDVfTGdTanRyb1pnVHIzb195LXRVcWNKMmhNOEE?oc=5",
+     "source": "Robinhood",
+     "published": "2026-12-25T00:41:11+00:00",
+     "summary": "Oil Price (WTI) on Dec 29, 2026 Robinhood",
      "image": null,
-     "impact": 3
+     "impact": 1
     },
     {
-     "title": "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVVPbUtpcUxETHdMZWxPVzQwV2ZNRHREOUgwSnRUWmw5RTBEblc0ZGY0VEhMSmUzV2NQR0lOVGZKZmttcHhpRlNiVGlNQkkybnBXOUFmbkl4VldLUHNwTDZaaHMxRG9NanVsb0NwS05hbll1UWZxSVo4Q2t4NmhJWnBOM0U0Mnh5RGd0cDJNTWRGZzY1d0d0dUxn?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:17:17+00:00",
+     "title": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5",
+     "source": "The Dark Side Of The Boom",
+     "published": "2026-12-24T23:30:39+00:00",
      "summary": "",
      "image": null,
      "impact": 1
     },
     {
-     "title": "Goldman Sachs Group (GS) Issues Fresh Bonds, Is The Stock Still 19% Undervalued?",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDNldGZCZXZXX3VKUVdfMXhTTVNiSjcwamRUNnZTNUxIUnJ0SE5pQUlHWVNiODFseFh1QjZqMnNLcFZfVzhRTDY0NGw5Y0NYWWYyVzZfYUF1Q1A4Rm96Qm51cVhHWEVGLTlHbTlYTlgtLXhkcEtzTDl5NFlld0c1c2FLaUcyUktrbjJReW1wcTNwbUdHZE9yazdB?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:10:34+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "3 Korean Luxury Retail Stocks Worth Watching As Chip Worker Bonuses Flow",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0NVd0stcUJMcjBVVmNfNHpMWjJabEdhbjJXT2dmOE96djZhS3pIZzl3TVRFWlFZTHVHY01QekRERVpnaVQ3aWZZX1ZITV9EblVEQXM1ZmduQU1uNFdobU1lQ3hlZ2RiT3NxcHJqWnVLS0QzT19kVnZlMC02MjktWHd0YWdEN1JicnJybVZiRG9CcGhHSE5qcDBR?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:10:31+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "DHT Holdings (DHT) Stock Looks Pricey After Ordering Another VLCC",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHR2M2FrVVVRMzVKdnpBcURfVlJMZDlXa3otRDVNcDZ3NWQ4TFhzaVF5MmFsd2h0TUZrNjlXMmsxVWpXMEg4amNEdDBLYWhZeXBYY3JmWDFhdmY3SW05bHg3NER3OWYta2FzTHVGQWN0cXhjQng0X2M1eXFlOTEzUkYtM2diWHdBOVQ0NVN5Nmo5NnFzZTBNQg?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:09:44+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Pinterest (PINS) Stock Still Looks Overvalued As Shares Fell 45%",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTkzTkRSY0QwbEZiSDNEdjZiTHNKRWRpWDNlc19GSXU1S2JLQjR1Uk5UcklWdjZLRVlXaHo3eGpGYTk2bjg4LWxuR2dWb1BWQ1hWMFllWC1qRHVQcXpCLTdLS2R1bEJRTEo4SHVlMGNfRjJ5aWNPZTZjNzhvU2pqX2Rkb0RMazZ0OTk3X19WU1UxRGM1U0stcVg0dTBDZw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:09:21+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "CSX (CSX) Stock Looks Fully Priced On Its Cash Flow Outlook",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTQ5enJBSE1xQ2RGMFp2SHItZjlybG9rbEFjV1A4MDVjak81UzRyTmpJd2I2RVFMVnZRYlRTMnd3M1VseHRuQkdUdUJJQ3U2bThFMzl2eURFRWstdjJaR0ttelg0NDdyZlJMOGJDWk12U1d3R21GZ3pzV194VmJNbUNZeFhhUTdPdUhqRU11bHZTNUV2?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T11:09:21+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T11:08:20+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "What the Stock Market's Santa Claus Rally Period Could Tell Investors",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzBYLVo2am94NXNkUGs2MEVNdjV5NkVYZXZsUG5fd04tcG5JOUJrRExpZS1BQjRqZ2xQWVRYODc3cXVOYmFERnczTGJXSmpGVm04LVltbldUYWhnQ2Zwai16OWNPcTJZZ1pKUGFmOEMycTlaM2M2dXI5am9IY3dSWGJFcHJDbml4X055dktsTWNNUDNSWmxQVTZBSU1Md1hi?oc=5",
+     "title": "AT&T Inc. (T) Stock Price and Data",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fS2ViWktQTXVjbGxaYmd4dlJrZF85SEQ5dGJRSzdmWklHQXFqTi1zOU9URUYxZUdVclN5eHBwR1dWWm13WmJQcXcwZ0ZGeThCV0ZYRExQVU1JR3pXREJuWVpoOGU?oc=5",
      "source": "Business Insider",
-     "published": "2026-12-24T11:01:00+00:00",
-     "summary": "",
+     "published": "2026-12-24T22:14:39+00:00",
+     "summary": "AT&T Inc. (T) Stock Price and Data Business Insider",
      "image": null,
      "impact": 0
     },
     {
-     "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEY3dGZSbkNjMWh6MWQ5Wlp1RE9hOXJEQlhmaC1uUGRUelgxQ2x0aXNoRFluS3ZWalUtOEhIRjFCalhOQ1FsNnhjRE92TXMySEtQMmVjTV9qUm9rSmZ6M3N5MFNobkFIOTFZOTN5YU1GLWZLQ3RmZ0NNeXdhNmF1MFJEYWJuMERlejIzakZaUjRSck9KNnZJSQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T10:42:41+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 2
-    },
-    {
-     "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VmlnWW8wU2RIQTdZRHNkNlhzSXhpMHUwd29BNmZIV0x2R0pUYkN3SjhldXZIeW5xQTh6UkxienZKWHpwMExhaXZwYXZHM3dBUmc?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-24T10:40:37+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Prediction: Berkshire Hathaway Stock Rises at Least 20% by the End of 2028",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeERPaUZvSHk1VmxiaENBQVNDVjJnbk1DN2Vwd1BRUmpaUWpESTVPdWJfTWJSemFGbEV0bHktM3g4dGR1RUQyX0xuNS1xZUxoYU9UdHl3YWdqdTBDTDhyNTN2UFFTTnV5bVYzRzUwU1Y4RHNZc0xiNkw5eDlnTnVZcGdqTmI1Ykk3bklUQjB4MkZ4T2hObGVyNFF2QzJYY0tQVWV0eWxrZFNYQQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T10:38:02+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Indian shares post worst week in 2 months on rate, oil woes",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T10:32:13+00:00",
+     "title": "2027 Oil Market Outlook: Why the Big Surplus May Not Arrive",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3NlczVURFlOdDhhSWZvVUZlc1FxWkFxcTdwc1poay1VSHlQcEx4bEQwWkN6Tms0TGhLR3A1Qm5qZXVvY1pIVkMzemMxWGN4ek9yd3VMbDNpZmZBSEVyM3ZEaFZodWhqMmNYTzV5cTVLLWh1bkN3YmxqaEVEVGI1TzdSMklnZGQzdng2RkNMenZ4bFJHWnZtd2JiUmY5OE1sVDhMVVNBUm9lVHA2U3FjSHF3?oc=5",
+     "source": "VanEck",
+     "published": "2026-12-24T22:01:49+00:00",
      "summary": "",
      "image": null,
      "impact": 1
     },
     {
-     "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-24T10:31:09+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 3
-    },
-    {
-     "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-24T10:30:00+00:00",
+     "title": "US stocks rise to the finish of a second straight winning week",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+     "source": "AP News",
+     "published": "2026-12-24T21:50:00+00:00",
      "summary": "",
      "image": null,
      "impact": 1
+    },
+    {
+     "title": "Tourmaline Oil Corp. stock rises Thursday, still underperforms market",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNTdlTFN3Z1VqX3NOT1d2WnViQU10dnBfeG9iT1NjVjM3WS1lU3J5c1psb3lCeElXdGNkT094QzdtMzBiYzJ2RXd2ZUhQblJRaXB6a3NKMjZDQ1lHWENqaWJRTnF4UEZhRWxyWUd1eWRXb29yUWxmZy1LS0M3S0Q1dDlxYlpnc3lyc056MDdrd1ZOb0dPMkozS085SjhmM0hXcXVMQlhVMmNydFVaVDZwYUZ0RFRpMm1wd3hZNzgxbUVMMVVsNWZmTWo1V2NfYU9GMDQyN2Z6YkEtdUhxWFE?oc=5",
+     "source": "MarketWatch",
+     "published": "2026-12-24T21:35:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
+     "source": "www.stonex.com",
+     "published": "2026-12-24T21:24:46+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
     }
    ]
   },
   "mexico": {
    "label": "Mexico",
    "items": [
+    {
+     "title": "Mexico, Brazil and Canada, a new progressive alliance to counter Donald Trump",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWjF0YTI0dmw4YXpCdm5NMlE4aElfQkQxMHNlVWhzUFc0NDctZFVOVzU2VFRpTFFWYjFtRmE1SmlpTHRUdFNSRGpsQ1FXdjZJVko5VzRFOUMyTDhIdlRjY3dsOG4ydUJmT1BfaDAyaXNsbnc2NmdGMnJxY1A5OHRUTFVKcEJkRVIzYl9hejVBd0txQmVnSGMxNFVzNmNyRkw1NFNOLVZXV2pGN2NnVnNhRE5CdVMtMm1DNnUtUTFtTGVNcm1raTU4VUJyS3bSAeABQVVfeXFMUGFYU19HeFl2Q2xjYjEwTlpfa2ZyOWZzejczWFMxMGprZGY2X3VHM2JjX3BWbWxxMVU3bXliWkhubG0zOGNNUFJGcGNFVWtFMFY5dUxKQk9EMmhjV0t1Um5RX01TSGYteXFaTnlJTlVVWmpsZkNTam0zSmlVbGNxUnZFY3lhdE03UUxFTlloY24yV2NGb25LLWFtM0xTeE1ZRGxESEV5Q2FPVkRSclZpenczbWRuYnF2WllwSGJOdDVOdHE4eWJmVjR0TENTRHhXZkdYckU1enNBN3dLS1kxRlI?oc=5",
+     "source": "EL PAÍS English",
+     "published": "2026-12-25T10:06:40+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "'Love Is What Matters Most': Sheinbaum Sends Christmas Message to Mexicans",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOFdaSlFRbG1xa0NSLVRTZnYwMkV6dS04TWwtWjVrLXNtLTlrZ3JWWDdDQW9zYUg1NWlVQ2NMcnVOZENUblkyQTVya2RrWTdKWExQMU9TaUEwR2FmODFLUHl0VUphNTAwR1M3ZWVwS0FlamUyVk14empXbmwzOWVUbkl2d1RtN1FHWU1kTjVfSmtHMzBCTUdpQjFHY29MZWgyVzYzWkx0X1hlRFJ2U0RNT2VMUjYxUlpjNENIb1ZtU2drUjVVamhqZG1PTQ?oc=5",
+     "source": "Heraldo USA",
+     "published": "2026-12-24T22:58:23+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Interoceanic Train will reopen to passengers in mid-2027, Sheinbaum says",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdIc2FuWEk2N3h6ZlFfTy1STzdwRjRqUEY4T3JSaGJYSnF4TjBsdFdjZlIxcy1zTzhJeG41d0ZnMzJUUVRvYkNzMlBNeXRUYjdnOWxDa1JZQVczU1pLQzFWZWJFMGxvX2NlRXdOb0RXc3JVSlZZVkIzTlNmV0JVZ2hzNFhpUURSRHR2VFp1TGVFalJUMjFHVnFubW45ajBRNTM3dUZvQmZfZ28?oc=5",
+     "source": "Mexico News Daily",
+     "published": "2026-12-24T19:48:45+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Mexican Peso Loses Ground on Christmas Eve; Dollar Trades Near 20 Pesos",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQbFNhb0Q2ZUJzbGZMN0NZLWRmeTl0eFhJLUpxbkZRaFZCcGtGRUtPYVJoWkRoMHZvbVVlb1RvanVBVXdTaWtqbHppOFhwdjNsV25JYkhMNG5BTWVTdXZPaDZwVW1FWDUzdXo2RjUydWQ4Zk0zSFE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-24T17:55:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Mexico’s Economy Rebounds as Trade Surplus Tops US$10 Billion",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbThNczY1WUlQSHV0WDhaaDNoOXhCSUdXOG1ZY1kxTlhLTldrTGhfTUk3bl9ZaUlYTFRXbG5tYWpJQlE5dlBmakgxOU1Fem42eGdkSHFJTFRvbEl2cWExOXZxNzVPUlJnYlRzZXZtVkNVQl9kSXNiaXBNY2p6dGlLU0VXZlRrRXd5QlM5MnhlZ1p5SkIx?oc=5",
+     "source": "Vallarta Daily",
+     "published": "2026-12-24T17:24:48+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Satirizing Sheinbaum, sargassum and tourism strategy: The best of MND's El Jalapeño in 2026",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNFhTVUEzSjRTZ1ZWZjhFVFZpMWtzWlJCQml2SkU1am01NlBuN2pPZ19tZXE4aUtxdDJ5eVMxaGQ5NlZlQXNNQXExcm1VOExzTDFCQlo3UnFXNXBrSzRBYmVXZGJOSnVodmFyVzZtMWFqSnkzbnc?oc=5",
+     "source": "Mexico News Daily",
+     "published": "2026-12-24T17:00:29+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Inflation Hits 4.68%, Banxico's 6.25% Rate: The Week in Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNlWHhhZEg5Q1I1dnAwLWZBdGVtRmtiNklhaU5HdFdxc2Q5T242ZXp3MDFvN0JiX1JFOVprTzBWVm11M0RKTWZObkVrbDF5YlFGX2ZjWkdMcUFpaC1uMUtxdUJTNk9icjA0MFByT1U5YUtxUUI3UWRpQU0tX2UxaDJyN29leHFadGRBNmRfblQ0R1BD?oc=5",
+     "source": "Mexico Business News",
+     "published": "2026-12-24T16:05:25+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Mexico's Sustainability Agenda in 2026: A Year in Review",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGh5elVnT0pGVE1kVnU1Z1o2LVoxT2FhOVBnTlRURFhKUS1TeEw4RXJYanVnWUgtaDVTZkhQenVpemxBZGR1czR4Q3NsZm5VR0tGUWlBT0llTVhacmQzenF4VDY1TFMtdWU4bmtyM0I1bDdOR3plYVJ4aGdxWHJ2R2RHUkVlOWhTYnpXcXdBMjlvZjVSZlZxN0JR?oc=5",
+     "source": "Mexico Business News",
+     "published": "2026-12-24T14:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Mexico’s Place in Latin America’s Economy: Per-Capita GDP and New Growth Signals",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1POHdXLWQ3T096TmpFTWIxMEhTWnFudlg0MzcxVFJHczRvZFVoMGxBVDZEVXBlMHBCd09VeGlMN2tVbVhCZHloanI0UHVkM2NNVGlfdlBHLUFodExsWk9vQmVHczhHYWtaU0o0NUNB?oc=5",
+     "source": "International Business Times",
+     "published": "2026-12-24T13:45:43+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Mexico Weighs Ending Military Policing",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYXVFQ25NeFFRaFJnYWpfSlAtR2VZdDBuUmdURmdHZGdJYkJ4RXZQd0pPRDYxNDBZTEZWQUI4UEY2aHVsYlhjM2FWVkJ4aFp2RHBaS1hlUW02MTQzcV81LWVKZ2luNGJMQ3lYNnJEenRNT1dYb0pNQQ?oc=5",
+     "source": "Vallarta Daily",
+     "published": "2026-12-24T13:31:53+00:00",
+     "summary": "Mexico Weighs Ending Military Policing Vallarta Daily",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Dollar Price: What's the Rate Today, Dec. 24, 2026?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3FleDZOOFFCVUVISlUxSnNuZld5Y0pDajUxOG5RX3cwQXJiRkJRNk9wMUg2YmI0N0dvMUpnREk1NmR0TGtKaE0xdFdxdVRMcmJZU0ltZkZ0Ml9kLUdaN2pYZ3lZTlJuSmRUaWZaQ29qb1VqbmhGUzV4dks3dDZSRUhibVlsbUNkb3lDNzRiVjg1akJaak5kYUJlYlFWOEpLMEh4MGNuRQ?oc=5",
+     "source": "Heraldo USA",
+     "published": "2026-12-24T11:54:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
     {
      "title": "Latin American Currencies Slide. Who Cashes In on the Dollar?",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMU14Zy1PREp2dVM0aE1NVDJxc01oRXpaaE8yY2JPeGpoTXBpWHFwX0I5R1hHMzZWdGxsUERabG9UTkRHaDVwTkVtRnQ3dURCWHBMNmlTSjh6aktHMGtuTl9GbU01ZDR3eEpqOXlmdy1NWEtHNDN5QzBtdkI4bjJod2I4dHlHUmxYelZDSngzdlRwQ0dnVi05bUhlZ016STZESGlV?oc=5",
@@ -751,6 +751,33 @@
      "summary": "",
      "image": null,
      "impact": 0
+    },
+    {
+     "title": "Mexico raises tourist entry tax by 17.8% and increases visa fees from January 2027",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZk81a3dybU9Oc2ZHYkNMTEo4cWVrcmlxZ1laSV9QcEQ1b2hWZXdUQk1NZnJfU3VuaHIxVnNMOG9SMTVfN3BxeURZNzl0UEsxSnY0a3RHYjU4TThDWW1ZWXdEVTJzTEVzUVdvbk9sVGNDRjc4UVdwWjJuNi12amdZdy1tZEt2QQ?oc=5",
+     "source": "Travel Daily News International",
+     "published": "2026-12-24T06:35:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
+    },
+    {
+     "title": "Mexico announced it would continue providing humanitarian aid to Cuba and called for the lifting of the embargo.",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbTNtWmJNZ24xWENmNHB4WVY0MVR4S0sxLTE1dTdydWRoc0Vyclp3THZMS180Q3VOVFRtNlNfbG0wMmNNQWxyTmY4dlZNMEE0cXczUk9hLUxCRW9Pc0UtMGZ4X0hWajRESnRGQmVxNU1WYWtraXVPY0NITDN1ZmFsZVFhSEZsaDJNZDlFYVZjU0hHNkdvenlZNjZqZldFcmxI?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-24T02:40:50+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 0
+    },
+    {
+     "title": "Sheinbaum says U.S. trade requests are not tied to security issues",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzBvMUpBSnFybmEyRjl0U3lsbkVUY1BWeW9Yd08wQXhoRmg5Si1JQUJ2bk9vVTZkZ0FyTmRmQWQwYjlnYTItUDlLdmZRZ2RwUTFhTzlzWXM2VWdNd3BSa1lIWnVGY0FIOGNDMWVjTTdBTjVTeFdiLVVOVVBCbEd0ZkpPRVpVVGE2NHlBcThnYUJYMkVCMVM2a0gzT3htN3dySVN4cWNoTmhaNENXWVdacDQtRkRQeVZPVVdlakJnQTlkZw?oc=5",
+     "source": "Heraldo USA",
+     "published": "2026-12-24T01:00:00+00:00",
+     "summary": "",
+     "image": null,
+     "impact": 1
     },
     {
      "title": "Sheinbaum tells US Mexico will continue supporting Cuba despite military tensions",
@@ -789,136 +816,10 @@
      "impact": 0
     },
     {
-     "title": "Mexico claims it took back a tourist town from a cartel. Residents say otherwise",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUx4RU1IVUloUWt1ZC1HNnJ1bVhxTFdhbmdWQ3ZWQ19nOEEtZng3Y0FCb1dUT1JRODdOUW9reUZJVVlwT2kzWEdnaUtUakhQWWt3TnNYNDlmMU1ZTGZBWkQ2dGRjRmVON1NRUHplRm5udWpwYndXWE1qZ0I3ZU8xMmRmX0d0dk5YN3czXzI2RlplV3g4aDJwZUJYNmFpQWVxUnE1dFZzU0VDaXlONGxQUFN0b251WTA?oc=5",
-     "source": "inkl",
-     "published": "2026-12-23T20:06:56+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "President of Mexico Dismisses US Narrative About Cuban Doctors and Praise Their Work",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTRBOHl2YzExdU9hZjc0SkNRbDkzZWZjdFBwRWJJZ1g4b1VQM1BCU0JiRUtwbzdmWkxTUEtKV2ZQckIwcDZkd2FWQk1TMDJFenBNalNxOHgwb3htOVhTMXNfVEpTcUdBcl9NZ3g2MEVENXdfN2ZuN3ExT1NCYl9HQVVURnN1eWtmcHdJQXlSM2lSQ1BjakswajdpQmw4SW1PUlREZENBMzktLVV2OFdpd0Nn?oc=5",
-     "source": "Orinoco Tribune",
-     "published": "2026-12-23T18:24:13+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mexico’s Electronics Exports Surge by 120%",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81YWozRDNKT1ZlM0pwcktGSjNTcGJkZjdTeFlBRmtCMDVqUU1SMXYwSWRTbGw0Zy02eWdJUGNwcE8yZFJ6YTZSS0NIOFp6X3g3N1FNM1NxUzEtRmZ3UGhiNzVzREdoalZVeERmVi1KMTNvdw?oc=5",
-     "source": "MEXICONOW",
-     "published": "2026-12-23T17:32:47+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Banxico Cuts Rate 25bp Despite Rising Inflation",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnAzZnBpVHNMczhpSWJpUXFsTlNBZktjSnFudFZUY0ZUZlZydmU1cEVtdTRRR0ZLdUNQTGR4QUNGS3BQTHB6cUFlcWlkMmhpOVp0dm41RklzWk54QkRwNzUzQ1hpcjY5aExqWVczMmh6MFFScmhZV193cG0ybXM0d0wzcjdxazhzUkZfQWlobkRabXFpUEZvWVlqa3Zydmh4czNXQ29n?oc=5",
-     "source": "Briefs Finance",
-     "published": "2026-12-23T17:31:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico-US Tariff Talks Face Constitutional Disputes",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFNKellMcTZWUHcwUU1ucjFJWGhMQU1GTjAxbEJOVERXRzhMamoxSmctVldEOWJWbl9ibGFXUGZfTHRDbGJwUXFuTUUyaW92UGhSNkh2aUdFSFgtWDNSQUZEeWdSZ1FRckxnNXpyV3hnV09SVlZGODVhTGF2SXhUcE9CNVBhLXJsOU5Zak1fc1lRNUxVSGpNbjlDX1RpdW9DMTVLUWppdVQ?oc=5",
-     "source": "Mexico Business News",
-     "published": "2026-12-23T16:46:49+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico Inflation Jumps to 4.68% in Early December as Tomato Prices Soar",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTN3LXJ1NGU2bGowZFRpNlhrcGNoekx6b0pqQm9DVXVobzFOcS01bDZmTWFENU5veTVLaWtzaWNFMHJoOG1kc0pfeVh2b3hxSkVybmdVNUlaVXRKLWZGaEZmTG9ObzBSTnYyUFQ2TFY5ZGJqZ2EzZUFqTmRaNzZrVGRjc3cwazN4TlVaYkxYSHRRUQ?oc=5",
-     "source": "Briefs Finance",
-     "published": "2026-12-23T16:31:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico’s annual inflation hits 4.68% as tomato prices jump 58.2% in two weeks",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0ktTFJJOVoxRlYtdmllQ25EX3d1Wi11Tk9DOUlFOVVBTktaVllWdEJVdUpnWWUxUmtKcDJMT0F1WkNBc2cxSlNrMnNFenZpYVdrR2RXYkVWWUFySkRFaWJzaXR2SUNNeTdSZzZWdklGUUV1UkNXZlVmcHNHNDQ3eFRuQUtsV29xOE1ETjRLN2haSndkM25vVWNrOU00THZQWldHRA?oc=5",
-     "source": "www.razonysaber.com",
-     "published": "2026-12-23T16:28:48+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico Sees US$1.26 Billion Trade Surplus in November 2026",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVG14QUFwSnhabWpjZUZELTlzOEtqS3JDNmVHWmlCWXQwZFdyampOeHFqME1NWENXZTZNRjhQWnNIdU5wREZ5VGlRWU80WGNDTXJhSkVHc0NsUkc2akVMX3JZZEtwOHRMTHVzSVFncERRNjhuUHJFSmhjVjhRbXl5M0c5cUl1LWZ1ZjI0ZmJYdy1qTmJHN3dySmVB?oc=5",
-     "source": "Mexico Business News",
-     "published": "2026-12-23T16:13:06+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Tourism Ministry: More than 80 new flights to take off from Mexico in 2027",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zeFNSb25VWTRkY1JhZ1E4OFAxeG1Bb2xFaHIwbFVoME5FWmZ0bzNtWGt2am5wTXEzMU4ydmREbWRXNkRJTGdyMEpUUnRtcEt2c1VCM24wTl9QUW1rd2pwQjh6YUd5WTlaZmdCUG9jRlJGWjV1RkFsS3RsZw?oc=5",
-     "source": "Mexico News Daily",
-     "published": "2026-12-23T15:38:27+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico’s Annual Inflation Reaches 4.68% in Early December 2026",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWW9PQTluWkRjZmV3UVlIdUYwUXpHWWI3SXdNOGxDcFdrZWF1dzVYSUZEd0tCTWw4dXEwVllwNEgtUUh5Uy1wYlptYzNkdE5UaGdaMkk4ZTZ2a0VSRmdFOHRuWktKallCQm1RbWVtTlQ0V0lXMWp0YkVXODJ3azFxcnp4V2ZZZGpYdXZxNGszOTFXNmRvYUVqdk5fUEhjdw?oc=5",
-     "source": "Mexico Business News",
-     "published": "2026-12-23T15:28:39+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "The MND Peso Index™ for December: At 20, MXN is now 9.8% undervalued against USD",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWW1ZRlNSby1Ga1BJeGI0LXJqSWJyLXJKM3hnS21LMDlTRE40b2xQVkh0c196QS12WjV3U1VpbTFnRjF5VWw5ODlOMlhBcS1qSFJmb2RuMEJvUlJnNlM1LVJsWExweDdGbHZJdVItTWZEbWxzQmdibXZ4aUNlaUJTeUVhbElSM3JYTW5UUlhn?oc=5",
-     "source": "Mexico News Daily",
-     "published": "2026-12-23T15:18:52+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Rate Cuts, Digital Payments, Debt: The Year in Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3JPT2FkMzhQVUlkU2I3T05RUWplWVlNWjU1UkttRHZJQjJQWk81VUUzY01vMnBXX091YnM1TkltY28zSlllQWFNR0VtUG5BbUNnS2JqUzRNdlJYUEs3OGp2N1hGcW5vcHFCN3BIM3B3ZENBeW5Hc3RhdjZ0NVdFcThsSnpFc0J1WDlxNEdwc0lhSTht?oc=5",
-     "source": "Mexico Business News",
-     "published": "2026-12-23T14:56:39+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Mexican inflation soars to highest in two years in early December",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWZQRm0tSTBsSGg3bWpPdmtPM1hST3FjNFhaWUYxVmRyQm9nR2o5VzFTbTBfMHVvUmU2eHlfdjJUajRpSVZoWndCRWk5NHZYSloyUVRVRjZwY2pDX0RzZ21xcl9vS3lOT1JzSnBwekpDbWhGRDJhc0ZWVGFuZUpldlEtRkdIaW9yT0dXUDhJSERhajFsWHZsRVJVTQ?oc=5",
-     "source": "KELO-AM",
-     "published": "2026-12-23T13:50:42+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 1
-    },
-    {
-     "title": "Mexico Has New Rules for Traveling With Kids—Here’s What Hotels and Tour Operators May Ask to See",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZk9obE9qRThOWklBSVZMOVQ1cmpublFXVVA3MmtITzZ1cG11NzJPdmtaT2NtWHVDLUp0VE5iTmxYWW5laXQ2R3BqYy0zU25zdTg1dHZ3TzdrWUpJVE9oSU5wcFJUbkxQUzJ4ZEs0c0ZlSU5GcV84ZGNtbkZqMkNpTUZsekRCalFsNGh4cjJzN3lhQUJISXBvdy1PRkhVQQ?oc=5",
-     "source": "Travel + Leisure",
-     "published": "2026-12-23T13:25:00+00:00",
-     "summary": "",
-     "image": null,
-     "impact": 0
-    },
-    {
-     "title": "Claudia Sheinbaum Condemns ICE Treatment of Mexicans as Death Toll Rises",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVhaaU5RVHVuRFAyWF8tUl9HU1l1VHlhdHlCYlc2ckZMMVQ3NXZzTmdoQTFDQzFCQ09xdVBTRzlfVXZ1MnVwMFpvY0RnM0R3NEc0RFRLRW52eURuX1RsUWVJNTZlT2dvNG9KQ091WWw3T0NQeGRkTy0yaTRKYXQ5bXh0cDhfQ3ZySC1KWk80UHprVGZmQ21zbmZ0bHg4ZHRQelE?oc=5",
-     "source": "Newsweek",
-     "published": "2026-12-23T13:24:00+00:00",
+     "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story - ABC News",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNemtMcE11Y09LRFpkOUFvQnZ4SWlCQUtfTGNydV9XT19Sd1ZsaVNVTHgwLWJjelM4T0o1VmRRVEZlcGt6c21IMmRFTnl2YTdzdUJySEEwMzcyb0NjRmZ0YVlrWmlZMDBUWmxtMTMxd2dRMzVoUXV3NVRkRkVGeGVNMVU4SGx6RzBIXzdQSzZhV0F1enVhSDA3ZVlJdDNmZ3h4SVdN0gGoAUFVX3lxTE0yYUhGdndsWnZqTXBteWJZc1dDa0RwRVBoLWg0bmFPdUFteVEzU3JMWW9jb19DYXlsazZ5NUZjWGRLWHZoc2NtSTVzZm1GT0pWMFRZbmpnclVjUEJEamk0NmJPSTFDZ0gtYmRuTGFoM3dvSmd6bzkzenVabmFtOG1qWUlyMlFBTTJuVFkxTVZMV3Q1MnZJVFk0ZGt3aXFCRS13NEYzSWZNdA?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "published": "2026-12-23T21:12:09+00:00",
      "summary": "",
      "image": null,
      "impact": 0

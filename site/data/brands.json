@@ -5,15 +5,11 @@
    "name": "Marriott International",
    "ticker": "MAR",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 399.05,
-   "chg_1d_pct": -0.34,
-   "chg_ytd_pct": 28.6,
+   "date": "2026-12-24",
+   "close": 403.45,
+   "chg_1d_pct": 1.1,
+   "chg_ytd_pct": 30.0,
    "history": [
-    [
-     "2026-06-22",
-     384.19
-    ],
     [
      "2026-06-23",
      386.83
@@ -529,6 +525,10 @@
     [
      "2026-12-23",
      399.05
+    ],
+    [
+     "2026-12-24",
+     403.45
     ]
    ],
    "filings": [
@@ -559,15 +559,11 @@
    "name": "Hilton Worldwide",
    "ticker": "HLT",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 351.93,
-   "chg_1d_pct": 0.22,
-   "chg_ytd_pct": 22.5,
+   "date": "2026-12-24",
+   "close": 357.28,
+   "chg_1d_pct": 1.52,
+   "chg_ytd_pct": 24.4,
    "history": [
-    [
-     "2026-06-22",
-     342.93
-    ],
     [
      "2026-06-23",
      343.83
@@ -1083,6 +1079,10 @@
     [
      "2026-12-23",
      351.93
+    ],
+    [
+     "2026-12-24",
+     357.28
     ]
    ],
    "filings": [
@@ -1113,15 +1113,11 @@
    "name": "Hyatt Hotels",
    "ticker": "H",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 178.46,
-   "chg_1d_pct": -1.41,
-   "chg_ytd_pct": 11.3,
+   "date": "2026-12-24",
+   "close": 179.75,
+   "chg_1d_pct": 0.72,
+   "chg_ytd_pct": 12.1,
    "history": [
-    [
-     "2026-06-22",
-     196.33
-    ],
     [
      "2026-06-23",
      198.05
@@ -1637,6 +1633,10 @@
     [
      "2026-12-23",
      178.46
+    ],
+    [
+     "2026-12-24",
+     179.75
     ]
    ],
    "filings": [
@@ -1667,15 +1667,11 @@
    "name": "IHG Hotels & Resorts",
    "ticker": "IHG",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 173.24,
-   "chg_1d_pct": 0.41,
-   "chg_ytd_pct": 23.0,
+   "date": "2026-12-24",
+   "close": 173.83,
+   "chg_1d_pct": 0.34,
+   "chg_ytd_pct": 23.4,
    "history": [
-    [
-     "2026-06-22",
-     170.05
-    ],
     [
      "2026-06-23",
      170.88
@@ -2191,6 +2187,10 @@
     [
      "2026-12-23",
      173.24
+    ],
+    [
+     "2026-12-24",
+     173.83
     ]
    ]
   },
@@ -2199,15 +2199,11 @@
    "name": "Wyndham Hotels & Resorts",
    "ticker": "WH",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 75.9,
-   "chg_1d_pct": 0.54,
-   "chg_ytd_pct": 0.4,
+   "date": "2026-12-24",
+   "close": 75.69,
+   "chg_1d_pct": -0.28,
+   "chg_ytd_pct": 0.2,
    "history": [
-    [
-     "2026-06-22",
-     82.02
-    ],
     [
      "2026-06-23",
      84.65
@@ -2723,6 +2719,10 @@
     [
      "2026-12-23",
      75.9
+    ],
+    [
+     "2026-12-24",
+     75.69
     ]
    ],
    "filings": [
@@ -2753,15 +2753,11 @@
    "name": "Choice Hotels",
    "ticker": "CHH",
    "primary_source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "close": 116.22,
-   "chg_1d_pct": 0.8,
-   "chg_ytd_pct": 22.0,
+   "date": "2026-12-24",
+   "close": 117.03,
+   "chg_1d_pct": 0.7,
+   "chg_ytd_pct": 22.9,
    "history": [
-    [
-     "2026-06-22",
-     109.88
-    ],
     [
      "2026-06-23",
      111.6
@@ -3277,6 +3273,10 @@
     [
      "2026-12-23",
      116.22
+    ],
+    [
+     "2026-12-24",
+     117.03
     ]
    ],
    "filings": [
@@ -3308,9 +3308,9 @@
    "ticker": "AC.PA",
    "primary_source": "Yahoo Finance",
    "date": "2026-12-24",
-   "close": 50.24,
-   "chg_1d_pct": 0.86,
-   "chg_ytd_pct": 4.2,
+   "close": 50.48,
+   "chg_1d_pct": 1.35,
+   "chg_ytd_pct": 4.7,
    "history": [
     [
      "2026-06-26",
@@ -3830,7 +3830,7 @@
     ],
     [
      "2026-12-24",
-     50.24
+     50.48
     ]
    ]
   }
