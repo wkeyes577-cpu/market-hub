@@ -1,12 +1,81 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T12:05:30+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2026-12-25T12:11:15+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "Trump plans to sign a bill restricting China's access to AI chips, and Beijing is threatening retaliation.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Trump refused to rule out U.S. military action against Cuba as tensions escalate.",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5",
+    "source": "DW.com"
+   },
+   {
+    "text": "Ukraine and Russia are blaming each other for violations as a Christmas truce begins.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+    "source": "Reuters"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "A judge cleared the $30 million bankruptcy sale of a Miami Beach condo-hotel resort.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+    "source": "The Real Deal"
+   },
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   },
+   {
+    "text": "TSA screenings averaged 2.70 million a day over the past 7 days, up 20.0% from the prior week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "The office building at 1310 G St NW in Washington, D.C. sold for $20 million.",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFNQSHBieG5wNng1MDRLOFpvM2dWZDlMUGFPeGdOVWJzc0JvMkNaVEhRdGpDSFdtYzY5OHV1RkVCeWZ2SjNXMnd4eGt6QzJBQnZaVW1CVUN3NE1rdlFNUzhYcEgzdGZuMWlNZktrYlZqUjZ5eThmcm9xMGJwX21wdVl3d1RoYjhmU1YyX0pRZlVxUGhCT0FmUlJjWFJxS25hbjFZ?oc=5",
+    "source": "Hoodline"
+   },
+   {
+    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
+   },
+   {
+    "text": "Listed real estate rose 2.2% this week, with the Vanguard REIT ETF (VNQ) at $98.04."
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.02%, up 18 bp this week."
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
+   },
+   {
+    "text": "The 30-year mortgage rate is 7.21%, up 6 bp this week."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "New York has the highest experiences score at 82, followed by Jupiter at 77 and San Antonio at 63."
+   },
+   {
+    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
    "headline": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
-   "why": "",
+   "why": "The court's approval lets a distressed sale move ahead and gives a current price marker for hotel property in a core market.",
    "source": "The Real Deal",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
    "image": null,
@@ -14,35 +83,35 @@
   },
   {
    "category": "Hospitality real estate",
-   "headline": "Gencom Lands $275M Hotel Refinancing Deal in Manhattan: What's Behind the Move?",
-   "why": "",
-   "source": "Asian Hospitality",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
+   "headline": "Fifth Street Diner closes at Austin's Thompson Hotel",
+   "why": "A restaurant closing inside an upscale Austin hotel is a reminder to watch food and beverage performance in a core market.",
+   "source": "Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDNZeTliZ3pUVXdFTnhKb1M3dDFwc2xxd3g2eC1KeDhiSHY5OUpYcEdJeVViY0w3U2JoYmJRa2hGWTlycTcxSmJfdUJwcXR0Z3Q3SHBYZDlDTU05M1RWWm1aX3MzQ3JKY28xVTBSWkRxYmdLZTlsQWVyaDU2ZTMxR3JnbzZzd0ZGckxiOTNzb0d3ZWYz?oc=5",
    "image": null,
-   "candidate_id": 2
+   "candidate_id": 14
   },
   {
    "category": "Commercial real estate",
-   "headline": "Blackstone Mortgage Trust stock faces USD 244 million foreclosure",
-   "why": "",
-   "source": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVNxTGl4TDZHUzR2eDNmUTY5NExVdnJyS0lPTG5zeTVXSkpvTmpTQ25yM2otaU0zM080OU9jX1RJX2JDbFIySkNMUGRteEJZVTJHM0JQRXJqQlppaWlfbE1xNk9VN0ptem95ekNPMWlkajFxeVhWTEFyZUxibzdOcjNOTHBVejgwVUVvSUF2cUNsVHZlQTZGUlZLTjdtM2NVVDhGdncwcTUtNkI0WThiVm0tM3lXOUNIMjVxd3JnOWp0Zw?oc=5",
+   "headline": "Washington, D.C. office building at 1310 G St NW sells for $20M",
+   "why": "The sale adds a current downtown pricing marker in a core market, though office values are only a loose guide to hotel values.",
+   "source": "Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFNQSHBieG5wNng1MDRLOFpvM2dWZDlMUGFPeGdOVWJzc0JvMkNaVEhRdGpDSFdtYzY5OHV1RkVCeWZ2SjNXMnd4eGt6QzJBQnZaVW1CVUN3NE1rdlFNUzhYcEgzdGZuMWlNZktrYlZqUjZ5eThmcm9xMGJwX21wdVl3d1RoYjhmU1YyX0pRZlVxUGhCT0FmUlJjWFJxS25hbjFZ?oc=5",
    "image": null,
-   "candidate_id": 16
+   "candidate_id": 25
   },
   {
    "category": "Commercial real estate",
-   "headline": "Hutton Hotel, Nashville, a Tribute Portfolio Hotel | The Hotel Collection | Amex Travel CA",
-   "why": "",
-   "source": "American Express",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOd0txYmgyVC14RXl2NWNxSXd3NTNPYUlrZWNXUjZENzBYTVhtZUVuOGpQTnl2eUlDdDJwZnl3WkduQWhST1FTYWxyYTVtcGFpbVBXaW5RMkdDd2ZZZGRIOXlkbmNXd09tOUJ5V2RXRGZXV1VUNnh4dk84S2lpVGtOYmpQd09TREVpd2NVRkIyelcyLXRrcFV4WWVha0RsYW5zLUVvSlBIak0xTHU2WXJWM3lUZ1ZNSkluN01HdU9ibGhZUFQ2dGlrUUVwSlB3d0xraDdJUjZncjhuZGZJTk9kcnZILURrSC11QkhHQjBHUnI2SGt3X2xFWFVGMU9Xa0FnQ0t6YVcyelNLT1YwRkpjRzBLUnFiUWxEWW9SYkoxdV9OSjlkNjhQQTdiUHpkcHNjYmNrZEROZWEzaFdrVXA5cnJWbzh2QUxLaWdtYXkzRjdsRW9SaWxHS2pMT0c?oc=5",
+   "headline": "Rent increases accelerate across 26 large U.S. metros",
+   "why": "Faster rent growth could support apartment values and keep pressure on inflation, which is already at 3.7%, and on interest rates.",
+   "source": "Wolf Street",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2xZYVBQaGdOaThsdEozQllEa0h6STBuODdQR0NsUkxxcndaMjBVTjVKT2htM0ZZaVVPaU1ETm9ZSnJ5WS1uMFdMUDVPNzdxQmFUMUVieW5fYTAwQ0RwV3VibU5tZlVPNXZzRDRSUHVpdXV0UHJqdWYtQTc3SF9hOFhnd3hfNDdqN0E1c29NRWJuQWlFaHhzNVcyM1FaSUhRbnZnRERIeTlZTzA3Yll2aTJsX2E2aW54aW9XOQ?oc=5",
    "image": null,
-   "candidate_id": 17
+   "candidate_id": 26
   },
   {
    "category": "U.S. news",
-   "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "why": "",
+   "headline": "Trump says he will sign bill curbing China's access to advanced chips",
+   "why": "The move could strain U.S.-China relations, a risk for financial markets and for Chinese travel to gateway cities such as New York.",
    "source": "NPR",
    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
    "image": null,
@@ -50,103 +119,30 @@
   },
   {
    "category": "U.S. news",
-   "headline": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine",
-   "why": "",
-   "source": "WMTW",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
+   "headline": "Trump refuses to rule out U.S. military action against Cuba",
+   "why": "Rising tension close to South Florida could unsettle travel demand in Miami and Miami Beach.",
+   "source": "DW.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5",
    "image": null,
-   "candidate_id": 29
+   "candidate_id": 39
   },
   {
    "category": "Global news",
-   "headline": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-   "why": "",
-   "source": "Audacy",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXBLZXZ1WUo5VVdMUFc5dzVSUy1HTFZfSkp2czl1VGNXaUJMRXhfVklsRjB0R3FsVzIwUGlWODRjcHRHYlZtMUNJaFVKZUo3VVljVTl6d0tMSjVjUFRxeUNzNVE0ZFpWR0JieEltQkI3ZUFKOWNHQ3lYbkxrYnpqQmJ4d3lmTl9PejNhOFgtWml5ZUktb1VPV2VPLVI0VjJVV0ZqcVY1WER1b3k5empIb0xXSTdjTDNZMzR0eGROUQ?oc=5",
+   "headline": "Israel's security cabinet briefed as Iran strike plans reportedly advance",
+   "why": "A strike could push up oil prices, which would raise airfares and hotel operating costs.",
+   "source": "The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5",
    "image": null,
-   "candidate_id": 43
+   "candidate_id": 49
   },
   {
    "category": "Global news",
-   "headline": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4",
-   "why": "",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFF6bmlSOE5HTVFXVXl1aHN1aHRBbEJMZG1tTERtaXFLUzJ5c1RqN2RzZ0VMODJQRTBMNnBpSktWNElVZnpQODJtcDFzQ1QtdEEyUUZ1TVd0RkRHN3lVcDZDVWZhcnNob1dIRHpzTklRdGZ6TUx3bHZyRHVpRndmZXgtQVB0NDBuSm5GSGFKc1FkWWVwa3JnNDJrMnVKRW52ZmhvbmswZ0RtaV9CeWFKdDcwTnVPUDVhb2RKX01URWh1bk14RUpRSzhpV29ZUjRHMDh3dXg3cDlWWjNi?oc=5",
+   "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "why": "A shaky truce keeps geopolitical risk high, which can weigh on energy prices and international travel.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
    "image": null,
-   "candidate_id": 44
+   "candidate_id": 47
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.02%, up 18 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.21%, up 6 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Rahul Singh Joins Savills as Senior Executive Director",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UNm9NZ3dzQWJCMFk3dTAtSHYzcWE0eFNNWU90VnlYU3RnVk5VS0hoOGZvWVVqZVRESEpFdGMyMlQ1U2MyaXQxWk85dVhLNVdDWGs4MW8xQkgyZWVfclNsOE9CTkF6dE53MXJoeVpXMm9uNVpZWG5VTTFxdW9kcVU?oc=5",
-    "source": "https://hrtoday.in/"
-   },
-   {
-    "text": "Miami Beach hospitality property could be seized in foreclosure",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXg4clJDM0NGc0lkTWkzTFJ0VlA4M056cjhBY01hbkhFRUs4SGphREh0NEVPb0lCR3pSUlJTOTRzSlJtOEViUDdMUnpFZTJUMmpNNTRGZy1WMXVnR3lOdnZydFFyejVHLW9vNXJiTkoyUC13YU9hZ1RXWFJnb1plQXJWUFBmUm1hWXV1R1JIX29jeEV1TTU0OGgwT0pMQnAxLWFUR1lieHdUM2NrdTJJ?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 82, Jupiter 77, San Antonio 63."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
-    "source": "The Real Deal"
-   },
-   {
-    "text": "Restaurants Open Today Christmas Day In San Antonio",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOGhkUk9rMnF5VHJ4MDlrXy1yQnhnZW9QNGpiVXkwMmNjWE9fTDRtRVgzMmxBLV9DZkZOZHRFZFNXbnFhWFpCakNXdGd6Z3U0LWVBNTJibjl4b1dlSVBFSzFFQ1pGTk1BZHotMzlvdVFoczd3RWVuN1ZrM2llSW9USlEyVjVlekxObzZxN2g1N0ZyYWg4MXNyTTgxZnJ0STBRYXc?oc=5",
-    "source": "San Antonio Mom Blogs"
-   }
-  ],
-  "world": [
-   {
-    "text": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "source": "NPR"
-   },
-   {
-    "text": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-    "source": "Reuters"
-   },
-   {
-    "text": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXBLZXZ1WUo5VVdMUFc5dzVSUy1HTFZfSkp2czl1VGNXaUJMRXhfVklsRjB0R3FsVzIwUGlWODRjcHRHYlZtMUNJaFVKZUo3VVljVTl6d0tMSjVjUFRxeUNzNVE0ZFpWR0JieEltQkI3ZUFKOWNHQ3lYbkxrYnpqQmJ4d3lmTl9PejNhOFgtWml5ZUktb1VPV2VPLVI0VjJVV0ZqcVY1WER1b3k5empIb0xXSTdjTDNZMzR0eGROUQ?oc=5",
-    "source": "Audacy"
-   }
-  ]
- }
+ ]
 }
