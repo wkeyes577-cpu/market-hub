@@ -1,5 +1,5 @@
 {
- "cutoff": "2024-12-25",
+ "cutoff": "2024-12-26",
  "markets": {
   "austin": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Austin_Texas_Skyline.jpg/1280px-Austin_Texas_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -35,15 +35,6 @@
    "credit": "Wilfredo Rodríguez (Wilfredor)",
    "license": "CC0",
    "title": "Miami, Florida skyline.jpg",
-   "checked": "2026-12-24"
-  },
-  "jupiter": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/North_Palm_Beach_Heights_-_Jupiter_Park.jpg/1280px-North_Palm_Beach_Heights_-_Jupiter_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:North_Palm_Beach_Heights_-_Jupiter_Park.jpg",
-   "taken": "2024-12-25",
-   "credit": "Craig Talbert",
-   "license": "CC BY 2.0",
-   "title": "North Palm Beach Heights - Jupiter Park.jpg",
    "checked": "2026-12-24"
   },
   "scottsdale": {

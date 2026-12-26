@@ -11,7 +11,7 @@
     4.25
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "value": 4.25
    },
    "last_move": "2026-12-10",
@@ -2671,7 +2671,7 @@
    ],
    "check": {
     "source": "Fed funds target upper bound + 3 (standard prime rule)",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "value": 7.25,
     "status": "match"
    },
