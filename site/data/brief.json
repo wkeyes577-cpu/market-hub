@@ -1,147 +1,151 @@
 {
- "date": "2026-12-26",
- "generated": "2026-12-26T12:11:08+00:00",
- "generator": "claude",
+ "date": "2026-12-27",
+ "generated": "2026-12-27T12:02:06+00:00",
+ "generator": "ranked headlines (AI brief pending)",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Gencom lands $275M hotel refinancing in Manhattan",
-   "why": "A loan this size shows lenders will still finance large New York hotels, even with the 10-year Treasury yield at 5.02%.",
+   "headline": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
+   "why": "",
+   "source": "The Real Deal",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+   "image": null,
+   "candidate_id": 1
+  },
+  {
+   "category": "Hospitality real estate",
+   "headline": "Gencom Lands $275M Hotel Refinancing Deal in Manhattan: What's Behind the Move?",
+   "why": "",
    "source": "Asian Hospitality",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
    "image": null,
    "candidate_id": 2
   },
   {
-   "category": "Hospitality real estate",
-   "headline": "Hotel Trinity opens as downtown Austin's only Autograph Collection hotel",
-   "why": "The opening adds a new branded competitor in downtown Austin, a core market.",
-   "source": "Markets of Tomorrow",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGQxV0szaWM2eWxxN0RwTmljYWlVY09takdvTldkNl85NkxaX3JNa1I3a3Z3akNtZkFTQS1TRktaSm55WkV3OVhpbThMdTd1cHZjMXZKbzJZZWdiZ3JkNjBDNk85dnNhZVBIVkQ0SXYwZENtSG5mLU1id0JVSmRCUWREVGhlTHNHOHVZYkhpRlNaZUY1Ni1iUzdvNFk3TGZUM0VEMWNMRFEySVFmejFNYg?oc=5",
+   "category": "Commercial real estate",
+   "headline": "Housing sales fall 8% to 103,000 units across 9 cities in Oct-Dec: Report",
+   "why": "",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSnk4MWQ4VWxmalV6bE5ycVlnbndZVjRhX2RhN01aNFpuY2hsTHVIOGFUN2d2Tkw5bV9zdzV4SndlYmF4VlpvajNlNmVVZ1hScFZxTnFWNVkzb0Y3UUhram0tZmdCY2kxMlhqbVh4TTNfM2MtNTlTSGZHblZDcDlrQl9oWk5UZ0hhN2RWVkEzWmpiOFkyN3pnRldMb1RvaXdZUzk5em9ZamFpc3VrUkJtdVZCb2RfZDVlMDg1aDBxYmg5V1d0OG01clFTLUgxNHh1elg0YlZB0gHbAUFVX3lxTE5OY19yQWtmcmNPd2lzQ3FFWGl1SWxBQ1lYcmk4SG10Z2lVTzZfc3JvOW5OM0VzRTVHS0owYkwxWmpuNDJUaldKZ0pwaUNhdnk5SWZxOGhlVUxwd1Fkc1pYbkxJMWRhQlBGQm5oUGlzaUZMTDU5UEdNY2YyeHpvMF9RNGNHSHpyZmltQVdtR255WWRXNlo5bUlzN0pORGZUcGhMbUoxMG5NNnlQSnZVV1Z2c2prSVE1eE1saFZaQ0VQdmkwMzRiNzR4VFlMcFVwZnZodjRkRnI0QkFoaw?oc=5",
    "image": null,
-   "candidate_id": 9
+   "candidate_id": 16
   },
   {
    "category": "Commercial real estate",
-   "headline": "Blackstone Mortgage Trust faces $244M foreclosure",
-   "why": "Trouble at a major commercial property lender can tighten credit for borrowers, including hotel owners.",
-   "source": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVNxTGl4TDZHUzR2eDNmUTY5NExVdnJyS0lPTG5zeTVXSkpvTmpTQ25yM2otaU0zM080OU9jX1RJX2JDbFIySkNMUGRteEJZVTJHM0JQRXJqQlppaWlfbE1xNk9VN0ptem95ekNPMWlkajFxeVhWTEFyZUxibzdOcjNOTHBVejgwVUVvSUF2cUNsVHZlQTZGUlZLTjdtM2NVVDhGdncwcTUtNkI0WThiVm0tM3lXOUNIMjVxd3JnOWp0Zw?oc=5",
+   "headline": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+   "why": "",
+   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOSHQwT2x5aW92S1lLVVRYWkxvRWROcEM2djdvZGR1RmpMZEllUmVQcllxbzExaEs5dVRKRjB0VXRaWC14WS1BeEdaMG53cTBYTlowOVhnU1FSSW40ZUtQVkhVRFJER1g2MmZ4TjBic25wcHVFWnRTcFNMQkRzSENKVjN3elVfY0UxRWhBZDJSV1ctbHh6eDlIcGJPbXVERlFxLTFOam5hOGhZWkJkaFJ0cjBNNjZoaXFTeExUYXpvbWNNQXBTckVzd3pyRFVkaU5SVS1OS09UTTRGUUZ4c1lvdWRXMFFKVnpKWFlVekc2RHg2X1NXT1kzWXhzemNzMzBLeFYzUlg3V1ZQNVhiZmQwbGo5NG4xVThTc0ZLUUV6VV9fQnJGc0l0bkpCbFRKMGxT?oc=5",
    "image": null,
-   "candidate_id": 21
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Mumbai office leasing joins 17.9M sq ft flexible-space surge",
-   "why": "Growth in flexible offices abroad is only a loose signal for U.S. markets, but it shows how companies' space needs are shifting.",
-   "source": "Urban Acres",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9faEhBdFFQVTlDMEhnQTRMRUJ6b1diV1VBeVNrZkd5M3dtMldaaFZ1eFpHVGlFdm1GYmVsdXdSQzRDMUg0bnhIdDBUZjVXeTlSdnFENE55WXdZRDV2NEZpOGhUNXgwQzZVYnNkbEtwdnhVdFdrRUJwX09n?oc=5",
-   "image": null,
-   "candidate_id": 24
+   "candidate_id": 17
   },
   {
    "category": "U.S. news",
-   "headline": "Fed minutes lead a holiday-shortened week, with inflation in focus",
-   "why": "The minutes could shift rate expectations, which drive hotel borrowing costs, with inflation at 3.7% and the prime rate at 7.25%.",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
+   "headline": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
+   "why": "",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
    "image": null,
    "candidate_id": 28
   },
   {
    "category": "U.S. news",
-   "headline": "U.S. warship seen near Cuba after Trump's latest threat",
-   "why": "Rising tension close to South Florida could unsettle travel demand in Miami and Miami Beach.",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
+   "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "why": "",
+   "source": "NPR",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
    "image": null,
-   "candidate_id": 39
+   "candidate_id": 29
   },
   {
    "category": "Global news",
-   "headline": "Oil ends Christmas week near $91 after midweek drop",
-   "why": "Oil prices feed into airfares and hotel operating costs, so they affect both travel demand and margins.",
-   "source": "WE News English",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU53RktWVDVwVWFCb0ZGeTV3SjBKWFR5Unk0NE5vYmFod3NXR1dxaXliVHo2ZkRSdWxrZnNnVF93bTA4akVOWVlsU0o1ZVd3bTJ4REkwcldqV1lMZ3VCNmZXdUtpeFBSWHdVQktjbDh1S29oVHhjY3R1djFEYVNEXw?oc=5",
+   "headline": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+   "why": "",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
    "image": null,
-   "candidate_id": 56
+   "candidate_id": 43
   },
   {
    "category": "Global news",
-   "headline": "Russia resumes strikes across Ukraine after Christmas ceasefire ends",
-   "why": "Renewed fighting keeps geopolitical risk high, which can weigh on energy prices and international travel.",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "candidate_id": 47
+   "headline": "Iran’s oil exports plummet due to trade restrictions, says President Pezeshkian",
+   "why": "",
+   "source": "Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWliNVlhRjRyeHZLVWcwbGlkXzdwQ2lySjdzMHl6NnBMdlBFWUdZUjQ4US0yNDhnaXA2dGJzYkYxRFk1eTQzd19vbldaeC1JVzhwR1pPS3UxRmp6bDdzTlJ0UEI4c1BNY2MyOUZMNk4yZW9hRVVmcnByMXZQRGZpYmFINGtSS2RFTE5mYVlYMjBiYkRZWk5NNFRqWmRpQmtmWXl5OUJCM2w?oc=5",
+   "image": null,
+   "candidate_id": 44
   }
  ],
  "bulletins": {
-  "world": [
+  "economy": [
    {
-    "text": "A U.S. warship was seen near Cuba after Trump's latest threat.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-    "source": "Al Jazeera"
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
    },
    {
-    "text": "Russia resumed strikes across Ukraine after the Christmas ceasefire ended; one person was killed in Kyiv.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
+    "text": "10-year Treasury yield: 5.02%, up 18 bp this week."
    },
    {
-    "text": "More rain and snow are expected to affect travel in Northern California on Saturday.",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
-    "source": "KCRA"
-   }
-  ],
-  "hosp": [
-   {
-    "text": "Gencom landed a $275 million hotel refinancing in Manhattan.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhzV0tNY0ZlZnBJZFFDemgxOWI5WmdLZm51Y24weFVCZTM0NUc0TXdYdGY5NlFQOHlnNzBlNF9UZGpjeEFUSVdISXJUYl9ROEU2azVRcWF5bk1Bci12LVFGM2JMaHpnX0VmYlBCbHN1NUVLQVBTT0hXcTNZV25PQ3hn?oc=5",
-    "source": "Asian Hospitality"
-   },
-   {
-    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
-   },
-   {
-    "text": "The luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% year over year."
+    "text": "30-year mortgage rate (Freddie Mac): 7.21%, up 6 bp this week."
    }
   ],
   "cre": [
    {
-    "text": "San Francisco's Proper Hotel has a new owner in lieu of a foreclosure.",
+    "text": "Rahul Singh Joins Savills as Senior Executive Director",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UNm9NZ3dzQWJCMFk3dTAtSHYzcWE0eFNNWU90VnlYU3RnVk5VS0hoOGZvWVVqZVRESEpFdGMyMlQ1U2MyaXQxWk85dVhLNVdDWGs4MW8xQkgyZWVfclNsOE9CTkF6dE53MXJoeVpXMm9uNVpZWG5VTTFxdW9kcVU?oc=5",
+    "source": "https://hrtoday.in/"
+   },
+   {
+    "text": "San Francisco's Proper Hotel, known for Charmaine's rooftop bar, lands new owner in lieu of a foreclosure",
     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZm16ZlNXWm4tN0VWOUZVdVZzTzc1czAzSTZfVGdRWDZnWUM1Q3VzaGZJNXlyNXhjZ0o3TXFQYklMZTFZY05vajNDNi1vajZ1dkI2NW9lUEZFaHZoLUtiX3E4bnp2SjdycnN5dWMwcUstSzh4cXFNMFZyQU5LeGZXUTZ6MUZ5WDNIX0hFWnNxbHhhVFh6LUVzNHBOYWw0TlJGRTlPZnpPNktyWmxUaVd6UWdPUFV2RmRPY0tRQndrc0hzWEtMTGl6T2l2c1FsX0pIR2txWGVoTi12QVplcS05U3NOYzdPTlpSZVJJMVJITDZBZXFkMkpQZmhsRXFuZEpoQlI0MlhqU2VvWjRJNHJTd3ZSS1F5RDdCdHZVM2tHX1ZnUVF2aXZzTUdaSWVQUQ?oc=5",
     "source": "The Business Journals"
    },
    {
-    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
-   },
-   {
-    "text": "The CRE loan delinquency rate at banks is 1.48%, down 0.04 points from last quarter."
-   }
-  ],
-  "economy": [
-   {
-    "text": "The 10-year Treasury yield is 5.02%, up 18 bp this week."
-   },
-   {
-    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
-   },
-   {
-    "text": "The 30-year mortgage rate is 7.21%, up 6 bp this week."
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
    }
   ],
   "emerging": [
    {
-    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
    }
   ],
   "experiences": [
    {
-    "text": "New York has the highest experiences score at 87, followed by Jupiter at 72 and San Antonio at 63."
+    "text": "Highest experiences scores: New York 82, Jupiter 72, San Antonio 63."
    },
    {
-    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+    "source": "The Real Deal"
+   },
+   {
+    "text": "Four Seasons at The Surf Club vs. Faena: Which Miami Beach Hotel Should You Book?",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDJHYlRKM0xWcHZoVlZMV2dmYzFyb3htRFpHZHV2cU5pLVpmMzBDM1N0MEpYWHRkTVFTVUhpUEpOQmh1TzhSWHZ3WjNHWjdhV2VtcFl2Yk43OWpYbGZIbmNWVlN3T0hmc2pndE1IMnpGLS1lNThFRG9RcnMtTlpTajdORXl4bDdZTTBqejR3QXRnYjRYUjJNbGVDNmVOenc4VUxwLQ?oc=5",
+    "source": "Pursuitist"
+   }
+  ],
+  "world": [
+   {
+    "text": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "source": "NPR"
+   },
+   {
+    "text": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
+    "source": "The Guardian"
+   },
+   {
+    "text": "Iran’s oil exports plummet due to trade restrictions, says President Pezeshkian",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWliNVlhRjRyeHZLVWcwbGlkXzdwQ2lySjdzMHl6NnBMdlBFWUdZUjQ4US0yNDhnaXA2dGJzYkYxRFk1eTQzd19vbldaeC1JVzhwR1pPS3UxRmp6bDdzTlJ0UEI4c1BNY2MyOUZMNk4yZW9hRVVmcnByMXZQRGZpYmFINGtSS2RFTE5mYVlYMjBiYkRZWk5NNFRqWmRpQmtmWXl5OUJCM2w?oc=5",
+    "source": "Crypto Briefing"
    }
   ]
  }
