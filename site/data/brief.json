@@ -1,112 +1,150 @@
 {
- "date": "2026-12-27",
- "generated": "2026-12-27T12:11:04+00:00",
- "generator": "claude",
+ "date": "2026-12-28",
+ "generated": "2026-12-28T12:15:44+00:00",
+ "generator": "ranked headlines (AI brief pending)",
+ "bullets": [
+  {
+   "category": "Hospitality real estate",
+   "headline": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
+   "why": "",
+   "source": "The Real Deal",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+   "image": null,
+   "candidate_id": 1
+  },
+  {
+   "category": "Hospitality real estate",
+   "headline": "The Sleep Lab at Equinox Hotel New York as a Decade-Long Pursuit of Better Sleep",
+   "why": "",
+   "source": "Hospitality Net",
+   "link": "https://www.hospitalitynet.org/opinion/4135639/the-sleep-lab-at-equinox-hotel-new-york-as-a-decade-long-pursuit-of-better-sleep",
+   "image": null,
+   "candidate_id": 2
+  },
+  {
+   "category": "Commercial real estate",
+   "headline": "China police says 'multiple people injured' after car 'accident'",
+   "why": "",
+   "source": "Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUZzMFhNZE85bWo3b244MUMzdGJCcG4xYmtLZzJKSk93eTBMU1NnTEhSZEdZbl92am1CRGRrMms5VzhNeS01LXZYV0V0N1EtVjZsd3RXU015Y1dBQ0MyYUQ1c3U2cG9JWXIyZnB6eW5JTmp1eDNXZ0pMLXNkM0tIR19iNWQ4eUoybXE1cjZjUVJza0c5X09FaGk1VlNsVFlUY3N1dUJJb9IBugFBVV95cUxPX2pVVHFENHBFUzNQNk5vWWI5U0Q5ZFdRS2J2T2RldGk4aDRweVJ2STFidkJuUnpIUWU1M09YYXlCLTJuU1NFeEpfam9mcElPUkxwYXM1V0pvWXBOaEQ1bHJYRkU1UnhUdWFuRU1OanNERi15RnQ0Szl6aWtlQzFNVUZlRlpjdzlXejdhMWstSmV5R2p4UkUyNVJfV2dXUXBhVTN5OTAtUDRibkxjbklmWGhlWHR3ZUhzUmc?oc=5",
+   "image": null,
+   "candidate_id": 16
+  },
+  {
+   "category": "Commercial real estate",
+   "headline": "The real estate year in review: how property defied rising rates in 2026",
+   "why": "",
+   "source": "Mail & Guardian",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3lpV0NzUk1KeGpDMFJkUTdJV09kZzFhSmVCWVdwSl9uN01QTVJiUEp3UUFhV1RRN2NRYllTRlAyZFdEQ3NEeVpnclhpNXNEZnY0ZWhVSkZISmZHZ21yM254VEtuOTVkSDBobW5Ham9DNnVNbUJvLTZ5aklOQ2FaXzV5SllDZw?oc=5",
+   "image": null,
+   "candidate_id": 17
+  },
+  {
+   "category": "U.S. news",
+   "headline": "Oil futures stabilise after spike from US strike on Cuba",
+   "why": "",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "image": null,
+   "candidate_id": 28
+  },
+  {
+   "category": "U.S. news",
+   "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "why": "",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+   "image": null,
+   "candidate_id": 29
+  },
+  {
+   "category": "Global news",
+   "headline": "OPEC Monthly Oil Market Report, December 2026",
+   "why": "",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
+   "image": null,
+   "candidate_id": 43
+  },
+  {
+   "category": "Global news",
+   "headline": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+   "why": "",
+   "source": "The Independent",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
+   "image": null,
+   "candidate_id": 44
+  }
+ ],
  "bulletins": {
-  "world": [
+  "economy": [
    {
-    "text": "Hezbollah's top military commander was killed in an Israeli air strike.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
    },
    {
-    "text": "China threatened retaliation over a U.S. bill on AI chip exports.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-    "source": "NewsNation"
+    "text": "10-year Treasury yield: 5.02%, up 18 bp this week."
    },
    {
-    "text": "Zelenskyy warned that Russia is planning \"massive\" attacks before the next ceasefire.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-    "source": "The Guardian"
-   }
-  ],
-  "hosp": [
-   {
-    "text": "Four new luxury resorts are set to open in Los Cabos in 2027.",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2N4aGFCbUk5Wm5pR3N3Qnd3cXk4dXA3MWFkR2VSa3BxYWE0SmN1d19fWU1OTDhKUkl2ajFHLWRDR3o1QUtHUDdBNzJFX2tPQU5qeXBrNjRYSkxlcGFUX0tKZXp4RzR2cEMwOExXX3JiRkJqd3pPcFNTMGljZ2dndHhkRFA?oc=5",
-    "source": "Cabo Sun"
-   },
-   {
-    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
-   },
-   {
-    "text": "TSA screenings averaged 2.52 million a day over the past 7 days, up 9.1% from the prior week."
+    "text": "30-year mortgage rate (Freddie Mac): 7.21%, up 6 bp this week."
    }
   ],
   "cre": [
    {
-    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
+    "text": "Fannie Mae won’t say why Cleveland is a ‘pre-review’ market, but local experts want that to end",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2pwSDh3OWNwaDlHTUZUVENpeFVyNm9FZ0JldERyeGFhS1pwUnJJMmJmc09LODdBSUdUb0tJXzNxWmVrYUFYZ1Z4aEdHRmZ2Mnp3S2tiYlN5bjdpd0xBUFBtcTZwbGpTbmZ3a19HUXRyOWNsaGluME8yX01PcGVZWjdaV1Q4VXpoTEJSUlN5YklhaWpRMXItVUtzb2lGeklvQmc?oc=5",
+    "source": "Crain's Cleveland Business"
    },
    {
-    "text": "San Francisco's Proper Hotel has a new owner in lieu of a foreclosure.",
-    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZm16ZlNXWm4tN0VWOUZVdVZzTzc1czAzSTZfVGdRWDZnWUM1Q3VzaGZJNXlyNXhjZ0o3TXFQYklMZTFZY05vajNDNi1vajZ1dkI2NW9lUEZFaHZoLUtiX3E4bnp2SjdycnN5dWMwcUstSzh4cXFNMFZyQU5LeGZXUTZ6MUZ5WDNIX0hFWnNxbHhhVFh6LUVzNHBOYWw0TlJGRTlPZnpPNktyWmxUaVd6UWdPUFV2RmRPY0tRQndrc0hzWEtMTGl6T2l2c1FsX0pIR2txWGVoTi12QVplcS05U3NOYzdPTlpSZVJJMVJITDZBZXFkMkpQZmhsRXFuZEpoQlI0MlhqU2VvWjRJNHJTd3ZSS1F5RDdCdHZVM2tHX1ZnUVF2aXZzTUdaSWVQUQ?oc=5",
-    "source": "The Business Journals"
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
    },
    {
-    "text": "Listed real estate (Vanguard REIT ETF, VNQ) is at $98.04, up 2.22% this week."
-   }
-  ],
-  "economy": [
-   {
-    "text": "The 10-year Treasury yield is 5.02%, up 18 bp on the week."
-   },
-   {
-    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
-   },
-   {
-    "text": "Headline CPI inflation is 3.73%, up 0.02 points from last month, and unemployment is 4.0%."
+    "text": "Listed real estate (Vanguard REIT ETF, VNQ): $98.04, up 2.22% this week."
    }
   ],
   "emerging": [
    {
-    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
    }
   ],
   "experiences": [
    {
-    "text": "New York has the highest experiences score at 82, followed by Jupiter at 72 and San Antonio at 63."
+    "text": "Highest experiences scores: New York 82, Jupiter 72, San Antonio 69."
    },
    {
-    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+    "source": "The Real Deal"
+   },
+   {
+    "text": "Cabo Business Leader Says Prices Are Getting \"Excessive\" For Tourists",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREhuMlkxOXhUTG91RF8tOFNmZ2JrNXVna2FqeUItSkIzZmpwd0tYRDlza2lJTTdTTzhuZzVEVU1rQ0ZwdEpWUEw1ZWlubGtMUDI4MHlEYm1BZ29jel82MGZmTElWQlVDR0ptWDl5cjJPaDlXcThYaXd0a3VxVU5Ed2ZUZ05ob01ZeDNkWFVwN0xlNGw3UUE?oc=5",
+    "source": "Cabo Sun"
+   }
+  ],
+  "world": [
+   {
+    "text": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
+    "source": "The New York Times"
+   },
+   {
+    "text": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
+    "source": "The Independent"
+   },
+   {
+    "text": "OPEC Monthly Oil Market Report, December 2026",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
+    "source": "Seeking Alpha"
    }
   ]
- },
- "bullets": [
-  {
-   "category": "Hospitality real estate",
-   "headline": "Four new luxury resorts to open in Los Cabos in 2027",
-   "why": "New luxury supply in a core market means more competition for guests, which could pressure rates and occupancy at existing hotels.",
-   "source": "Cabo Sun",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2N4aGFCbUk5Wm5pR3N3Qnd3cXk4dXA3MWFkR2VSa3BxYWE0SmN1d19fWU1OTDhKUkl2ajFHLWRDR3o1QUtHUDdBNzJFX2tPQU5qeXBrNjRYSkxlcGFUX0tKZXp4RzR2cEMwOExXX3JiRkJqd3pPcFNTMGljZ2dndHhkRFA?oc=5",
-   "image": null,
-   "candidate_id": 7
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "1970s mall caught in $120M foreclosure fight",
-   "why": "Older retail property remains exposed to distress, and refinancing is harder with the 10-year Treasury yield at 5.02%.",
-   "source": "The Sun",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckxtSWxzOGZHNk81aVdZamlLOWlIV1ltYWpaYXlvaVZjVTY4ZU1INTUwb1VrYXVvQ0FpanROSTNEMWJkcktuclFSNU1GV0NTN1JlWWNuODczUmRSUmxzd0ptR0c0OWxZQXFZVWt4UXVHQkhVNnhwOU8tZElGME5EY19BUWpEaWc3cXlFeEFXaw?oc=5",
-   "image": null,
-   "candidate_id": 27
-  },
-  {
-   "category": "U.S. news",
-   "headline": "China threatens retaliation over U.S. AI chip export bill",
-   "why": "A renewed trade dispute could unsettle markets and business travel, which upscale full-service hotels depend on.",
-   "source": "NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-   "image": null,
-   "candidate_id": 34
-  },
-  {
-   "category": "Global news",
-   "headline": "Israeli air strike kills Hezbollah's top military commander",
-   "why": "Escalation in the Middle East could raise oil prices and airfares, and weigh on international travel demand.",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-   "candidate_id": 56
-  }
- ]
+ }
 }
