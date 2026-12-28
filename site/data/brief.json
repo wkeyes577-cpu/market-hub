@@ -1,57 +1,124 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T12:15:44+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2026-12-28T12:16:07+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "The U.S. struck a military facility in Havana; Cuba called the attack unjustified and vowed to defend itself.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "source": "NPR"
+   },
+   {
+    "text": "Taiwan rejected Trump's claim that the island is part of China.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
+    "source": "The New York Times"
+   },
+   {
+    "text": "Trump called the Federal Reserve the \"most dangerous enemy\" of the U.S. and urged lower rates.",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+    "source": "CNBC"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "A judge cleared the $30M bankruptcy sale of a Miami Beach condo-hotel resort.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+    "source": "The Real Deal"
+   },
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   },
+   {
+    "text": "The luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% from a year earlier."
+   }
+  ],
+  "cre": [
+   {
+    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
+   },
+   {
+    "text": "The CRE loan delinquency rate at banks is 1.48%, down 0.04 points from last quarter."
+   },
+   {
+    "text": "Listed real estate (Vanguard REIT ETF, VNQ) is at $98.04, up 2.22% this week."
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.02%, up 18 bp on the week."
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
+   },
+   {
+    "text": "Headline CPI inflation is 3.73%, up 0.02 points from last month, and unemployment is 4.0%."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Raleigh-Cary, NC ranks first among emerging metros, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "New York has the highest experiences score at 82, followed by Jupiter at 72 and San Antonio at 69."
+   },
+   {
+    "text": "Coming in the next 3 months: San Antonio Stock Show & Rodeo, Spurs home season and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
-   "why": "",
-   "source": "The Real Deal",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
+   "headline": "Santa Fe hotel rates hold above pre-pandemic levels as supply grows",
+   "why": "Santa Fe is close to Taos, and lagging occupancy plus new branded hotels could sharpen competition for northern New Mexico leisure guests.",
+   "source": "Hospitality Net",
+   "link": "https://www.hospitalitynet.org/report/4136250/santa-fes-hotel-market-drives-higher-rates-amid-new-developments",
    "image": null,
-   "candidate_id": 1
+   "candidate_id": 6
   },
   {
    "category": "Hospitality real estate",
-   "headline": "The Sleep Lab at Equinox Hotel New York as a Decade-Long Pursuit of Better Sleep",
-   "why": "",
-   "source": "Hospitality Net",
-   "link": "https://www.hospitalitynet.org/opinion/4135639/the-sleep-lab-at-equinox-hotel-new-york-as-a-decade-long-pursuit-of-better-sleep",
+   "headline": "Madrid's Hyatt Regency Hesperia is moving to Accor",
+   "why": "A full-service hotel switching between global brands shows that flags compete for established properties, which can give owners leverage.",
+   "source": "La Revue des Hôtels",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMi1jdTV2a0V1eHBuWlJsb0xGb0hBeUhXZWhkb2tWYWs4aU9YX2VqWG1pZmhwM180X0xLaWJWaXlKSW1FYWV0SGlzYlhFUjFITThHaDFXZkVhVUJfemR5aW1PY1BwYlFFU2dBN2p3LVQzbkYydjRRc0JHOG1FZ1JqbVdR?oc=5",
    "image": null,
-   "candidate_id": 2
+   "candidate_id": 15
   },
   {
    "category": "Commercial real estate",
-   "headline": "China police says 'multiple people injured' after car 'accident'",
-   "why": "",
-   "source": "Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUZzMFhNZE85bWo3b244MUMzdGJCcG4xYmtLZzJKSk93eTBMU1NnTEhSZEdZbl92am1CRGRrMms5VzhNeS01LXZYV0V0N1EtVjZsd3RXU015Y1dBQ0MyYUQ1c3U2cG9JWXIyZnB6eW5JTmp1eDNXZ0pMLXNkM0tIR19iNWQ4eUoybXE1cjZjUVJza0c5X09FaGk1VlNsVFlUY3N1dUJJb9IBugFBVV95cUxPX2pVVHFENHBFUzNQNk5vWWI5U0Q5ZFdRS2J2T2RldGk4aDRweVJ2STFidkJuUnpIUWU1M09YYXlCLTJuU1NFeEpfam9mcElPUkxwYXM1V0pvWXBOaEQ1bHJYRkU1UnhUdWFuRU1OanNERi15RnQ0Szl6aWtlQzFNVUZlRlpjdzlXejdhMWstSmV5R2p4UkUyNVJfV2dXUXBhVTN5OTAtUDRibkxjbklmWGhlWHR3ZUhzUmc?oc=5",
+   "headline": "Silverman buys Atlanta-area industrial portfolio for $334M",
+   "why": "A deal this size shows buyers are still closing on large portfolios even with the 10-year Treasury yield at 5.02%.",
+   "source": "CommercialSearch",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblRqenVzZlRvV1Rpb01BX3ozN0hiV0xoV3EyYjR6U1g3cDdTUTZqYjBUeV9qaG1aZlRSZnlLVndOcERRRE5OZlp2cDY4ZUNNZE9ueGJtZE5PMndIMjJmNGdSSXhKTGwyZERIM01FYk0wWE1aZUNrVmZmY1VUV1BxTDcwdFpQVE80aUZINk1qaTdoWWV1MDZGV3BLSUg?oc=5",
    "image": null,
-   "candidate_id": 16
+   "candidate_id": 21
   },
   {
    "category": "Commercial real estate",
-   "headline": "The real estate year in review: how property defied rising rates in 2026",
-   "why": "",
-   "source": "Mail & Guardian",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3lpV0NzUk1KeGpDMFJkUTdJV09kZzFhSmVCWVdwSl9uN01QTVJiUEp3UUFhV1RRN2NRYllTRlAyZFdEQ3NEeVpnclhpNXNEZnY0ZWhVSkZISmZHZ21yM254VEtuOTVkSDBobW5Ham9DNnVNbUJvLTZ5aklOQ2FaXzV5SllDZw?oc=5",
+   "headline": "County cuts Pasadena office building's 2024 value by over $51M",
+   "why": "Lower assessed values can reduce an owner's property taxes, but they also point to continued weakness in office pricing.",
+   "source": "Pasadena Now",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWhRdDJDOHI3Mmd6akFwR1BFTVl6SHYxUlh0NjJKWDc0M3liUmZSMmV5N2padUR6WjFIcWhNOXJEVXpLV2gwc2ppZjc3STVVcDQyX2VHU0N4TGZXSTgwWDRvcFFzakE3aTYwS0JHQkg2b0JYazlBRGN5NVA3RXlJMXF0MldyYlhuQURzcWJvc3hEN19DTzRkWTdoMHY0ZHpKbWV2ZlRXSHVmY194cjhFQnF3?oc=5",
    "image": null,
-   "candidate_id": 17
+   "candidate_id": 22
   },
   {
    "category": "U.S. news",
-   "headline": "Oil futures stabilise after spike from US strike on Cuba",
-   "why": "",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "headline": "U.S. strikes military facility in Havana; Cuba calls it unjustified",
+   "why": "Further escalation close to Florida could unsettle travel demand in Miami, Miami Beach and Jupiter.",
+   "source": "NPR",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
    "image": null,
-   "candidate_id": 28
+   "candidate_id": 33
   },
   {
    "category": "U.S. news",
-   "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "why": "",
+   "headline": "Trump calls Fed the \"most dangerous enemy\" of U.S., urges lower rates",
+   "why": "Pressure on the Fed adds uncertainty to borrowing costs ahead of its January 26-27 meeting.",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
    "image": null,
@@ -59,92 +126,21 @@
   },
   {
    "category": "Global news",
-   "headline": "OPEC Monthly Oil Market Report, December 2026",
-   "why": "",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
+   "headline": "Stocks falter on chip worries; Cuba attack lifts the dollar",
+   "why": "A stronger dollar makes U.S. hotels costlier for foreign visitors, and weaker stocks can dampen luxury spending.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
    "image": null,
-   "candidate_id": 43
+   "candidate_id": 51
   },
   {
    "category": "Global news",
-   "headline": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-   "why": "",
-   "source": "The Independent",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
+   "headline": "Oil prices stabilize after Cuba strikes as Iran talks offset risks",
+   "why": "Steadier oil would help contain airfares and hotel operating costs, though Middle East supply remains a risk.",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
    "image": null,
-   "candidate_id": 44
+   "candidate_id": 47
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.02%, up 18 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.21%, up 6 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Fannie Mae won’t say why Cleveland is a ‘pre-review’ market, but local experts want that to end",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2pwSDh3OWNwaDlHTUZUVENpeFVyNm9FZ0JldERyeGFhS1pwUnJJMmJmc09LODdBSUdUb0tJXzNxWmVrYUFYZ1Z4aEdHRmZ2Mnp3S2tiYlN5bjdpd0xBUFBtcTZwbGpTbmZ3a19HUXRyOWNsaGluME8yX01PcGVZWjdaV1Q4VXpoTEJSUlN5YklhaWpRMXItVUtzb2lGeklvQmc?oc=5",
-    "source": "Crain's Cleveland Business"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   },
-   {
-    "text": "Listed real estate (Vanguard REIT ETF, VNQ): $98.04, up 2.22% this week."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: New York 82, Jupiter 72, San Antonio 69."
-   },
-   {
-    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhSMjZHeWpkeW1LNTdZLS1ERUFzXzJ3OXZldUIteVVHSVB4TTFCMDJPN1owVFJmb0lzUUN3b0NXaUJUSERJN1BIVXdUWXBhVlFiUFF5dHVmcllCcXVsQlhrR3NBblJqZFRyVlhjQVJIVGNhXzFxVUZ6T0VUNzRrb09abXBCTC04VG9GV0MyYnQ0MUE3Ykp5QTJPVnNkTUhqbEE?oc=5",
-    "source": "The Real Deal"
-   },
-   {
-    "text": "Cabo Business Leader Says Prices Are Getting \"Excessive\" For Tourists",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREhuMlkxOXhUTG91RF8tOFNmZ2JrNXVna2FqeUItSkIzZmpwd0tYRDlza2lJTTdTTzhuZzVEVU1rQ0ZwdEpWUEw1ZWlubGtMUDI4MHlEYm1BZ29jel82MGZmTElWQlVDR0ptWDl5cjJPaDlXcThYaXd0a3VxVU5Ed2ZUZ05ob01ZeDNkWFVwN0xlNGw3UUE?oc=5",
-    "source": "Cabo Sun"
-   }
-  ],
-  "world": [
-   {
-    "text": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
-    "source": "The New York Times"
-   },
-   {
-    "text": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
-    "source": "The Independent"
-   },
-   {
-    "text": "OPEC Monthly Oil Market Report, December 2026",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
-    "source": "Seeking Alpha"
-   }
-  ]
- }
+ ]
 }
