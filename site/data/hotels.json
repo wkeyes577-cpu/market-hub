@@ -22,17 +22,13 @@
  },
  "tsa": {
   "latest": {
-   "date": "2026-12-27",
-   "value": 2879446
+   "date": "2026-12-28",
+   "value": 2651487
   },
-  "avg7": 2565608,
-  "avg7_vs_prior_week_pct": 4.8,
+  "avg7": 2567880,
+  "avg7_vs_prior_week_pct": 2.7,
   "avg7_vs_last_year_pct": null,
   "history": [
-   [
-    "2026-08-30",
-    2551084
-   ],
    [
     "2026-08-31",
     2338573
@@ -508,6 +504,10 @@
    [
     "2026-12-27",
     2879446
+   ],
+   [
+    "2026-12-28",
+    2651487
    ]
   ],
   "source": "TSA checkpoint travel numbers",
