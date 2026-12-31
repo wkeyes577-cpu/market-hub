@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:08:50+00:00",
+ "updated": "2026-12-31T12:08:31+00:00",
  "sections": [
   {
    "section": "news",
@@ -42,32 +42,32 @@
     {
      "source": "Google News: San Antonio, TX",
      "ok": true,
-     "detail": "57 items"
+     "detail": "60 items"
     },
     {
      "source": "Deal news: San Antonio, TX",
      "ok": true,
-     "detail": "10 items"
+     "detail": "11 items"
     },
     {
      "source": "Google News: New York, NY",
      "ok": true,
-     "detail": "55 items"
+     "detail": "54 items"
     },
     {
      "source": "Deal news: New York, NY",
      "ok": true,
-     "detail": "20 items"
+     "detail": "22 items"
     },
     {
      "source": "Google News: Washington, DC",
-     "ok": false,
-     "detail": "HTTP 429"
+     "ok": true,
+     "detail": "60 items"
     },
     {
      "source": "Deal news: Washington, DC",
      "ok": true,
-     "detail": "6 items"
+     "detail": "8 items"
     },
     {
      "source": "Google News: Miami and Miami Beach, FL",
@@ -77,22 +77,22 @@
     {
      "source": "Deal news: Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "13 items"
+     "detail": "14 items"
     },
     {
      "source": "Google News: Jupiter, FL",
      "ok": true,
-     "detail": "13 items"
+     "detail": "8 items"
     },
     {
      "source": "Deal news: Jupiter, FL",
      "ok": true,
-     "detail": "1 items"
+     "detail": "0 items"
     },
     {
      "source": "Google News: Taos, NM",
      "ok": true,
-     "detail": "21 items"
+     "detail": "13 items"
     },
     {
      "source": "Deal news: Taos, NM",
@@ -102,17 +102,17 @@
     {
      "source": "Google News: Huntsville, AL",
      "ok": true,
-     "detail": "8 items"
+     "detail": "7 items"
     },
     {
      "source": "Deal news: Huntsville, AL",
      "ok": true,
-     "detail": "3 items"
+     "detail": "4 items"
     },
     {
      "source": "Google News: Los Cabos, Mexico",
      "ok": true,
-     "detail": "41 items"
+     "detail": "31 items"
     },
     {
      "source": "Deal news: Los Cabos, Mexico",
@@ -132,22 +132,22 @@
     {
      "source": "Google News: Scottsdale, AZ",
      "ok": true,
-     "detail": "46 items"
+     "detail": "40 items"
     },
     {
      "source": "Deal news: Scottsdale, AZ",
      "ok": true,
-     "detail": "2 items"
+     "detail": "4 items"
     },
     {
      "source": "Google News: Nashville, TN",
      "ok": true,
-     "detail": "60 items"
+     "detail": "59 items"
     },
     {
      "source": "Deal news: Nashville, TN",
      "ok": true,
-     "detail": "6 items"
+     "detail": "5 items"
     },
     {
      "source": "Google News: Charleston, SC",
@@ -157,12 +157,12 @@
     {
      "source": "Deal news: Charleston, SC",
      "ok": true,
-     "detail": "7 items"
+     "detail": "9 items"
     },
     {
      "source": "Google News: Aspen, CO",
      "ok": true,
-     "detail": "49 items"
+     "detail": "46 items"
     },
     {
      "source": "Deal news: Aspen, CO",
@@ -177,7 +177,7 @@
     {
      "source": "Google News: Hilton Worldwide",
      "ok": true,
-     "detail": "56 items"
+     "detail": "54 items"
     },
     {
      "source": "Google News: Hyatt Hotels",
@@ -187,22 +187,22 @@
     {
      "source": "Google News: IHG Hotels & Resorts",
      "ok": true,
-     "detail": "60 items"
+     "detail": "58 items"
     },
     {
      "source": "Google News: Wyndham Hotels & Resorts",
      "ok": true,
-     "detail": "37 items"
+     "detail": "32 items"
     },
     {
      "source": "Google News: Choice Hotels",
      "ok": true,
-     "detail": "45 items"
+     "detail": "49 items"
     },
     {
      "source": "Google News: Accor",
      "ok": true,
-     "detail": "58 items"
+     "detail": "60 items"
     },
     {
      "source": "Google News: Four Seasons",
@@ -212,17 +212,17 @@
     {
      "source": "Google News: Rosewood",
      "ok": true,
-     "detail": "28 items"
+     "detail": "29 items"
     },
     {
      "source": "Google News: Auberge Resorts",
      "ok": true,
-     "detail": "5 items"
+     "detail": "1 items"
     },
     {
      "source": "Google News: Montage",
      "ok": true,
-     "detail": "30 items"
+     "detail": "21 items"
     },
     {
      "source": "Google News: Aman",
@@ -232,7 +232,7 @@
     {
      "source": "Google News: 1 Hotels",
      "ok": true,
-     "detail": "14 items"
+     "detail": "16 items"
     }
    ]
   },
@@ -252,7 +252,7 @@
     {
      "source": "Google News: Business",
      "ok": true,
-     "detail": "60 items"
+     "detail": "48 items"
     },
     {
      "source": "NPR Economy",
@@ -267,7 +267,7 @@
     {
      "source": "BBC World",
      "ok": true,
-     "detail": "34 items"
+     "detail": "32 items"
     },
     {
      "source": "Google News: global markets",
@@ -277,7 +277,7 @@
     {
      "source": "BBC Business",
      "ok": true,
-     "detail": "34 items"
+     "detail": "33 items"
     },
     {
      "source": "Google News: Mexico",
@@ -442,7 +442,7 @@
     {
      "source": "Google News: commercial real estate",
      "ok": true,
-     "detail": "41 items"
+     "detail": "40 items"
     },
     {
      "source": "Commercial Observer",
@@ -452,17 +452,17 @@
     {
      "source": "Google News: CRE deals",
      "ok": true,
-     "detail": "58 items"
+     "detail": "60 items"
     },
     {
      "source": "Google News: CRE lending",
      "ok": true,
-     "detail": "9 items"
+     "detail": "11 items"
     },
     {
      "source": "Google News: CRE sectors",
      "ok": true,
-     "detail": "48 items"
+     "detail": "55 items"
     }
    ]
   },
@@ -482,7 +482,7 @@
     {
      "source": "TSA checkpoint numbers",
      "ok": true,
-     "detail": "2026-12-28"
+     "detail": "2026-12-29"
     }
    ]
   },
@@ -567,32 +567,32 @@
     {
      "source": "SeatGeek Austin, TX",
      "ok": true,
-     "detail": "746"
+     "detail": "754"
     },
     {
      "source": "SeatGeek San Antonio, TX",
      "ok": true,
-     "detail": "488"
+     "detail": "485"
     },
     {
      "source": "SeatGeek New York, NY",
      "ok": true,
-     "detail": "6787"
+     "detail": "6723"
     },
     {
      "source": "SeatGeek Washington, DC",
      "ok": true,
-     "detail": "1483"
+     "detail": "1466"
     },
     {
      "source": "SeatGeek Miami and Miami Beach, FL",
      "ok": true,
-     "detail": "459"
+     "detail": "464"
     },
     {
      "source": "SeatGeek Jupiter, FL",
      "ok": true,
-     "detail": "325"
+     "detail": "324"
     },
     {
      "source": "SeatGeek Taos, NM",
@@ -602,7 +602,7 @@
     {
      "source": "SeatGeek Huntsville, AL",
      "ok": true,
-     "detail": "147"
+     "detail": "146"
     },
     {
      "source": "SeatGeek Los Cabos, Mexico",
@@ -617,22 +617,22 @@
     {
      "source": "SeatGeek Scottsdale, AZ",
      "ok": true,
-     "detail": "1531"
+     "detail": "1525"
     },
     {
      "source": "SeatGeek Nashville, TN",
      "ok": true,
-     "detail": "839"
+     "detail": "843"
     },
     {
      "source": "SeatGeek Charleston, SC",
      "ok": true,
-     "detail": "291"
+     "detail": "293"
     },
     {
      "source": "SeatGeek Aspen, CO",
      "ok": true,
-     "detail": "87"
+     "detail": "85"
     },
     {
      "source": "National Hurricane Center",
@@ -644,16 +644,6 @@
   {
    "section": "images",
    "items": [
-    {
-     "source": "Photo Austin, TX",
-     "ok": true,
-     "detail": "2025-03-01"
-    },
-    {
-     "source": "Photo New York, NY",
-     "ok": true,
-     "detail": "2026-04-17"
-    },
     {
      "source": "Photo Washington, DC",
      "ok": true,
@@ -687,7 +677,12 @@
     {
      "source": "Photo Scottsdale, AZ",
      "ok": true,
-     "detail": "no current photo; colored panel shown"
+     "detail": "2025-05-08"
+    },
+    {
+     "source": "Photo Nashville, TN",
+     "ok": true,
+     "detail": "2026-02-24"
     },
     {
      "source": "Photo Charleston, SC",

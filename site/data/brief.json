@@ -1,99 +1,30 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-30T12:10:57+00:00",
- "generator": "claude",
- "bulletins": {
-  "world": [
-   {
-    "text": "A massive storm reached California, which is bracing for flooding and blizzard conditions.",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-    "source": "NPR"
-   },
-   {
-    "text": "Six people died in the East Coast storm, which also cut power and disrupted roads.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "War and oil prices have weighed on markets, and 2027 performance is seen hinging on earnings.",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSEVKaU5jRGItUmFFek8ySjNUNGIzaWpKeFNZWjN0ZFA5V04wSVc1cGszNDFNUzA2QW1IWW9ncm9hOVhRblJKYlUyaWhaaDVWRmNLS3BKbnBaNVBjSVI3aFNzNXhrZml1bUUzOEE3SnFSSHFOWC00cTFnU2E3Nm05QUVXVTJleXhTX0N4OEZCbG9Yb1E3NUJGYUxqUlBWeXk2WU9PeU9Qa0JpZkk?oc=5",
-    "source": "TradingView"
-   }
-  ],
-  "hosp": [
-   {
-    "text": "San Antonio hotels posted their best September on record as group and leisure travel surged.",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEhKbnQzUEVXd0pGUmh3eEFubWN6Mk9UYTRHYTU3b0pIQTYzUi1WM1UzVnpPT1ZfUEdKVmt3QXM2R296WlI2eDNvcjktNVh1NVRlUm10Q2FDYWNxUGtBX1BlaHVVN1RhRmlrbVYtaWoxY1dGZVlhSmRPWnF6dFVmejVZVWt6Sk4yNWlISENDek1ybjJRVDJyNTBZRzR0eG5jMXRUZVl3?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
-   },
-   {
-    "text": "The luxury hotel pipeline reached a record 108 projects in Q3 2026, up 14% from a year earlier."
-   }
-  ],
-  "cre": [
-   {
-    "text": "A net 8.8% of banks are tightening CRE lending standards, up 20.1 points from last quarter."
-   },
-   {
-    "text": "A downtown D.C. office owned by Dave Schaeffer went to its lender in a deed in lieu of foreclosure.",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFrd2p3dng4UDZublhZR0FhVklWTWducUJlN1Z0VWthVTlqazdTd19wVmM0RlRtSFJMV1F4Qnp3aFQ2UWdtQWNReHZlTk81OGZCSlYzNkpYVDZPMjdoa3B2ZjhLVEFTSzRDT3ZBV1RnMy1aTFpTOTJNMTYyWlc2UzRKMHA3THJzMTB2YlZ0TGtaMlA3a1BMNzJvNlUtaTZ2bTlQWURhTHozNFNt?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "The CRE loan delinquency rate at banks is 1.48%, down 0.04 points from last quarter."
-   }
-  ],
-  "economy": [
-   {
-    "text": "The Fed funds target range is 4.00% to 4.25%, and the next Fed meeting is January 26-27, 2027."
-   },
-   {
-    "text": "The 10-year Treasury yield is 5.04%, up 2 basis points this week."
-   },
-   {
-    "text": "The 30-year mortgage rate is 7.21%, up 6 basis points this week."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Raleigh-Cary, NC leads the emerging metros ranking, followed by Fayetteville-Springdale-Rogers, AR and Greenville-Anderson-Greer, SC."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "New York has the highest experiences score at 83, followed by Jupiter at 66 and Miami and Miami Beach at 61."
-   },
-   {
-    "text": "Signature events in the next three months include the San Antonio Stock Show & Rodeo and New York Fashion Week."
-   }
-  ]
- },
+ "date": "2026-12-31",
+ "generated": "2026-12-31T12:08:31+00:00",
+ "generator": "ranked headlines (AI brief pending)",
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "San Antonio hotels post their best September on record",
-   "why": "Record results driven by group and leisure travel point to firm demand in a core market.",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEhKbnQzUEVXd0pGUmh3eEFubWN6Mk9UYTRHYTU3b0pIQTYzUi1WM1UzVnpPT1ZfUEdKVmt3QXM2R296WlI2eDNvcjktNVh1NVRlUm10Q2FDYWNxUGtBX1BlaHVVN1RhRmlrbVYtaWoxY1dGZVlhSmRPWnF6dFVmejVZVWt6Sk4yNWlISENDek1ybjJRVDJyNTBZRzR0eG5jMXRUZVl3?oc=5",
+   "headline": "Fall asleep by the fire in Manhattan: the Aman New York hotel, from €2,663 a night",
+   "why": "",
+   "source": "La Revue des Hôtels",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aUJkOXNoajk4S3kwLXI5dWlZMU1aSWhIRXFJSVNPbHRDWWhGUVluWHhFM2gwa2h1X3RmazdoQ2FXTDIyNGhRaTNhcDdPUmdhVnZUYWtONE1hc1ZKTzNZN0xhc2x0amE5S0IyUmpkYXBQV3lSOXc?oc=5",
    "image": null,
    "candidate_id": 1
   },
   {
    "category": "Hospitality real estate",
-   "headline": "Miami Beach hotel seeks fewer guest rooms, adding 'obtainable luxury' residences",
-   "why": "A shift from hotel rooms to residences would trim competing supply in a core market and shows owners weighing residential use.",
-   "source": "Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVlBUDVXcjdaSno1cHdKUEhWcE1sYlRkTDcxb0lveUlWN2tVcno4Uzl6ZXpiYzZqSVlWcUhaM0NpWHBwbGlHUTFhT1gzQWJRX21WRE9KaVhiYXNSTVZBWEJWWktsMjNPUWZOc2NjanlXM3JmNE1NWlJRVDF2azdYOUFrXzczQ3NyeXJQUmw0NWNhZEhRM051NtIBmAFBVV95cUxQRkVicWQ2Vi03bzVXTExZQ09HOE1wUjRmdkVOTDZCQ01Gc21JLU1tZlJWNFlNLUNGbzhFV0FGbDZrREFzNmpoVFJ1cGUteE44anFicGJPWm9aTGk5TXZIcVZvemtWUUFoX0VIYTJnbnQ3TkhfbEMwdHJTb1RVczZRSHFOVWxqVXQ3LU5xSEYzUEdSaFFTSUd3bQ?oc=5",
+   "headline": "Marriott Sued After New York Hotel Allegedly Discards Safe Containing $100,000 in Jewelry",
+   "why": "",
+   "source": "Law Commentary",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQckhNRTV6R2kwVS1hQ2ljNDlCQi1PaTR4UEN6LUVhRVV4ZUFEUHAzU1drM1FwLW40eDZPQkl5aHpXWW11VFYwRXhQYS1PM3h4SjZfN2hxaUVUZHJUeGZJZmk3dVVCdGZrMXJJN1loM3lXbGg0bmZNMkFxRWpKU2s2aHpIempWcHQ1S1E?oc=5",
    "image": null,
-   "candidate_id": 9
+   "candidate_id": 2
   },
   {
    "category": "Commercial real estate",
-   "headline": "Paramus Park Mall listed for sale after $120 million mortgage default",
-   "why": "A defaulted mall coming to market in New Jersey, near New York, is a fresh test of pricing for distressed property.",
+   "headline": "Paramus Park Mall Listed for Sale After Default on $120 Million Mortgage",
+   "why": "",
    "source": "Jersey Digs",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdG1fdGNCeDc5bmFrZk1sSFcxeDd4TGFvUFFXSFVEMGNVd1JCZThsTFV4NE15b3oxY2VtSHl6ZWUtNzlnUWdzTkd1ZTNBYUl3NEdqRGtLRHNDbXBlT2ZYUHJKVm5iQTdG?oc=5",
    "image": null,
@@ -101,48 +32,121 @@
   },
   {
    "category": "Commercial real estate",
-   "headline": "Bank OZK lends $93 million for Boca Raton rental project",
-   "why": "A regional bank is still funding South Florida construction, but is cutting its exposure to very large condo loans.",
-   "source": "Commercial Observer",
-   "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/",
+   "headline": "New York County Supreme Court Reiterates Stricter Approach To NY UCC’s Requirement That An Allonge Must Be “Firmly Affixed” To A Commercial Mortgage Note",
+   "why": "",
+   "source": "Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPNHZjaXduUWZkOGRNTXR0aVF1cVFZdG5NcnpYREZWeUZtaF9DRHYyWnRPQnRMRTZGaE9xZVkya2J1SE02VEFYSkYxYmNFQjRiOFVNQjFaS2Jock05MDBhMEIyZTg5XzlwVXRGUF90dm40Q3BiOEYtd29qd2RNVWVwNFNWM3pmbVRYYkNvM1lRTVJuREh0cFZKRlV5U21zV1BTM0F1RUFpWVBoWnRacVhXWWZOQkdnSWZJRnNIZDVQcV9CVHdBeXZjRjgtbXpId09wQkoxN3A1alFNMTh0NlFrYzNIc05TVkRXNXZqczdPczFoVzlid3VzUVNyMTV4U3A4bEJhSkZSOWFWYWNLRlZDMy01NVBfOS1YdzlDZWZuY3RZQmZxUkd6eURWUW9LNHJ6RzUyY08zcEoxNmdfeXRLZ0MycVdZZHZIYy1DNTNfNHdhQzFpUm84ZXk5TQ?oc=5",
    "image": null,
-   "candidate_id": 18
+   "candidate_id": 17
   },
   {
    "category": "U.S. news",
-   "headline": "Treasury yields edge up before Fed minutes as traders weigh January hike",
-   "why": "With the 10-year Treasury at 5.04%, a further rate increase would raise borrowing costs for hotel purchases and refinancing.",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
+   "headline": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+   "why": "",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "image": null,
    "candidate_id": 28
   },
   {
    "category": "U.S. news",
-   "headline": "Massive winter storm hits California, threatening flooding and blizzard conditions",
-   "why": "Several days of rain, wind and high surf could disrupt New Year's travel and hotel stays along the coast.",
-   "source": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+   "headline": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "why": "",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
    "image": null,
-   "candidate_id": 31
+   "candidate_id": 29
   },
   {
    "category": "Global news",
-   "headline": "Dollar climbs to near a 22-month high ahead of Fed minutes",
-   "why": "A strong dollar makes U.S. trips costlier for foreign visitors, a headwind for gateway markets such as New York and Miami.",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "headline": "Medikal Travel Launches Medical Tourism Operating System Starting in Mexico",
+   "why": "",
+   "source": "Tallahassee Democrat",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY3QxaFN6dTJGeTNXbjJ4S0EwT3ZVNF81WWVyS2ZBS0J6SkVnRkl2MlNKMGI0RWlpYl9makZQWVNqME11eEZXRUJjeE9XakV0NF9CLWJwVXBjTUoyMnRvLU5lWnp2SWhIb0cxNi1selVPeEo0cXRXTWxUYXFfUGF5LXJobHE1WU5iVnluZkhqWVU2dVNxT3F4MlA3SGJJVzBxdi1STE5NZFJESVBNaDJhSUZ3WlhBWHVwN2VrRVpHTDFZVFM0OERtTWpTSQ?oc=5",
    "image": null,
-   "candidate_id": 54
+   "candidate_id": 43
   },
   {
    "category": "Global news",
-   "headline": "U.S. leaders give their reasons for the strike on Cuba",
-   "why": "Military action in Havana, close to South Florida, adds uncertainty for travel demand and investor sentiment in the region.",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg",
-   "candidate_id": 48
+   "headline": "Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets",
+   "why": "",
+   "source": "Middle East Online",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWt1Unh3T1B6dTNhTjJxcTVMZnlwLXJrZVJxWHJaOWhDNmNiZWJud3l6MlhtcXlrZXhDcVY4Z2FkVVdQeEdhZ2xOS0p4NXMxYWVtMGlaMTYyMFlBdXREN2FiclV3NTFKRi0wdEdtRGJ0S2dVWlRLSEdpdmJ1LWpPRDFzSUJaNWtzNkpuMFk2a3kxdkIzUlJqSzlMSWFidlBIVjFVUTVB?oc=5",
+   "image": null,
+   "candidate_id": 44
   }
- ]
+ ],
+ "bulletins": {
+  "economy": [
+   {
+    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
+   },
+   {
+    "text": "10-year Treasury yield: 5.07%, up 5 bp this week."
+   },
+   {
+    "text": "30-year mortgage rate (Freddie Mac): 7.21%, up 6 bp this week."
+   }
+  ],
+  "cre": [
+   {
+    "text": "Dubai Commercial Real Estate: Why Flexible Oaffice",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa3Y2d1AxWUEydUpNZXpER3FlVnE1SkNiXzFDWWFRQ3VPaVdidzFKRlotZ3FUakg4M2JDVjhhNUI2a1lqRjkzaTA5RXJDMmdmdC1ZcTZYZU5JOERDQURaV3VwXzZVYzZOVGJUcGE5V3JNQkFVSU1zRlFJN2x4YVRldEFCZWllQVRaVkdQSjE1SThzdDJWWWRuVW1iS05KWjduZEpBTWlMR2RFTk5UVWZVUWZuRnU5OTBvREs2alhDOGlmdWNjR2JteUFmdkR2aUZFMGVSTjRzQXVzek9X?oc=5",
+    "source": "businessnewsthisweek.com"
+   },
+   {
+    "text": "Assemblage of parcels in Downtown Raleigh sold right after foreclosure sale",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVktuYXgxR0VkSkhacl8tU0VCVXRHVFZSY3JxeGttbnpKMndGcm5CaHowQ0R3WGVOVzU3U1VwM2RobWNlTnhnX2VvR3FIZHlrMmozalJfdmJtaHBFR3JybS1SczBPNW1hWkpCNko3eW1xaVZmaXJwMzg0R2Frd01mM05Mc2RuMzA0Mm5qZ1V3U1BtNmdqWE56RERPWlVjWV9k?oc=5",
+    "source": "The Business Journals"
+   },
+   {
+    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: 1. Raleigh-Cary, NC, 2. Fayetteville-Springdale-Rogers, AR, 3. Greenville-Anderson-Greer, SC."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Highest experiences scores: New York 84, Jupiter 66, San Antonio 64."
+   },
+   {
+    "text": "Signature events in the next 3 months: San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York); Holiday season (New York)."
+   }
+  ],
+  "hosp": [
+   {
+    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
+   },
+   {
+    "text": "Fall asleep by the fire in Manhattan: the Aman New York hotel, from €2,663 a night",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aUJkOXNoajk4S3kwLXI5dWlZMU1aSWhIRXFJSVNPbHRDWWhGUVluWHhFM2gwa2h1X3RmazdoQ2FXTDIyNGhRaTNhcDdPUmdhVnZUYWtONE1hc1ZKTzNZN0xhc2x0amE5S0IyUmpkYXBQV3lSOXc?oc=5",
+    "source": "La Revue des Hôtels"
+   },
+   {
+    "text": "Woman Says Hotel Refused Her Entry Into Her Room For An Hour, Then Finally Let Her In When Her Dad Intervened",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeERDYlU0aE9TUUI5SS10R2N6QVFuakM0TThfNU0zTDBLc1FIaWN3d3VwYkIyVU0xSUxtWDYyQlRmUjJiX2JqV2x1SnlTNU1hQlhMa0hYY0dNNmF5TmJpVmVhZXVKMERnaGZpYXpSMzF1ZDlaYk5mZlFzdnA?oc=5",
+    "source": "AOL.com"
+   }
+  ],
+  "world": [
+   {
+    "text": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+    "source": "Bloomberg.com"
+   },
+   {
+    "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWt1Unh3T1B6dTNhTjJxcTVMZnlwLXJrZVJxWHJaOWhDNmNiZWJud3l6MlhtcXlrZXhDcVY4Z2FkVVdQeEdhZ2xOS0p4NXMxYWVtMGlaMTYyMFlBdXREN2FiclV3NTFKRi0wdEdtRGJ0S2dVWlRLSEdpdmJ1LWpPRDFzSUJaNWtzNkpuMFk2a3kxdkIzUlJqSzlMSWFidlBIVjFVUTVB?oc=5",
+    "source": "Middle East Online"
+   }
+  ]
+ }
 }
