@@ -1,155 +1,153 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T12:07:15+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2027-01-01T12:11:19+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "Crude oil is up sharply on escalating Middle East tensions.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLW9fVG9pRjZjQTRybVFGdGtuVE1LUVJ6ZG9YQVNvYWN1YnZfZE5xRW9jejl4NTZ2XzdyRURuZDVQLUR4V2JMV2NrOW8zelNuZlBIaVE2RDhzYWZzanRRVURtSVNwVTNRM3ZSbFZtSjhBMVlhV3pZVUJCTHhQNVFzZ0xNR0pCWXFMOE5TNlluUnV5ODNGVGlSX2laRjhEUVlUWTM1bHNoR0hWLVdJMUIwWFdVRmNWV0tJTnl4eHQwekdNaEdOc1ZB0gHMAUFVX3lxTE1fMDdqME9KdGI3RTZHZG5FTE16UVllMmJwci1jT2F4WlI1eDc4enFnSS03MW5YTGJlcU1BdlFXeHdXdjgxbHZBdi1SVmVUbnhQTTROV3VDbENPTC1tZ1BnN3NFOWtiZFdJU1drR21WT241WDNlWDFPWHI2czUzQ0JVV2xqbVRWVXY3SmZJLW9yQ2pUQk1CVzRSZWs5OG5GeVhOZlhIRExfbjhTcmJ1ajgyZXdVb0JLM2RxZkxsX01Ka3FrYkFZcWVVcXAtcQ?oc=5",
+    "source": "Business Standard"
+   },
+   {
+    "text": "Trump raised U.S. auto tariffs on Canada, escalating the trade war.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   },
+   {
+    "text": "Deb Haaland, New Mexico's governor, promises to put the state's oil wealth to work.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
+    "source": "AP News"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "Austin hotel revenue soared in 2026, although hotels had braced for a downturn.",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGZpMG5BamtiOWhsZHNyajdoajU3bXVSaUhWTl9wRVROR29EbEFPVVRGUXRHeFRpQmZKLS1IQVVDUnlESFUzNi02Y1hsMDBQYnIxTUFZdjkzR21PdWxsdzJBbVdYYmtQdkJRVTdIOUZSZkFxVzk2OVJxbE5hNjgzTDFNSGxndVk5SkprdllMdDNMcWNFb3lmVFhyWUUwb2M1dkFOQWFiejhzcnJ5Y0tkRnNyRHhFbzdzNUVFOFptYUVmWDlCZWd2RFl2UGVKb3JW?oc=5",
+    "source": "KVUE"
+   },
+   {
+    "text": "Washington, D.C. hotels face a test in 2027 after the America 250 celebrations.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmFzdzFBaTBHV0NiMTZIS3N1TUFOYmhlREd1ZTVzbmF0b1dvVDFZRk82Nll2Sm5lc2RpLTdLZWNXQmJzeGsydFpaRDR4bXI4bVlZSVo1NVJtZGJaano4b1V5TkdqbmQ5cW5XLUZncTJvOEc4WnpGN3Z4WHlzRml2dFJpUQ?oc=5",
+    "source": "Asian Hospitality"
+   },
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   }
+  ],
+  "cre": [
+   {
+    "text": "More banks are tightening CRE lending standards: a net 8.8%, up 20.1 points from last quarter."
+   },
+   {
+    "text": "Listed real estate (VNQ) fell 3.29% this week to $94.81."
+   },
+   {
+    "text": "The lender on Colonie Center filed a new foreclosure complaint.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1A2akVNNFVGSkE0ejRiM2k4b2NLN18wb0JNelVnQUJ0elNqb0w5UmhkbWJ2V1hkWkFkOE5wQy1USndFd0dULWFzd2kwUkVhTDdJN2tyZWVkOGlLNTg2S0YwWDVWcnZWaXZRMjVfOWMtb1l4UHpFN3ROcDF2WnV2Y3dwM0lTdnZFeGdFMXdLaVp6QkQzYlE?oc=5",
+    "source": "The Business Journals"
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.06%, up 3 bp this week."
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%; the next Fed meeting is January 26-27."
+   },
+   {
+    "text": "Headline CPI inflation is 3.73%, up 0.02 points from the prior month; unemployment is 4.0%."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: Fayetteville-Springdale-Rogers, AR; Raleigh-Cary, NC; and Cape Coral-Fort Myers, FL."
+   },
+   {
+    "text": "Allentown-Bethlehem-Easton, PA-NJ is the biggest riser, up 17 places to #41."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Jupiter has the highest experiences score at 69, followed by Miami and Miami Beach at 64 and New York at 58."
+   },
+   {
+    "text": "Events in the next 3 months include SXSW in Austin, the San Antonio Stock Show & Rodeo and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "Alta scores $139M construction debt for “resort-style” student housing near University of Miami",
-   "why": "",
-   "source": "The Real Deal",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2ZRVXFwTFNzSmp4dkpJX21KbTBlV0M5Q1Bib0NaVHhqQjZfVU8tdFVkVmJpbzVHV252MThwWk9IVjdEYWdBeFV2TUNMbUloWmVCV1VEbF9sVnhxQmYxZHRVTlVWQlZsbGg5TF8zY2tKOEdUTDNjMGp2blVkWWpQSTBmUUJUVEpKZi1rWFNHbGFnOXloU1NSd3FFUzB6WHhK?oc=5",
+   "headline": "Austin hotel revenue soared in 2026 despite fears of a downturn",
+   "why": "Austin is a core market, and stronger revenue than hotels expected supports the case for demand there going into 2027.",
+   "source": "KVUE",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGZpMG5BamtiOWhsZHNyajdoajU3bXVSaUhWTl9wRVROR29EbEFPVVRGUXRHeFRpQmZKLS1IQVVDUnlESFUzNi02Y1hsMDBQYnIxTUFZdjkzR21PdWxsdzJBbVdYYmtQdkJRVTdIOUZSZkFxVzk2OVJxbE5hNjgzTDFNSGxndVk5SkprdllMdDNMcWNFb3lmVFhyWUUwb2M1dkFOQWFiejhzcnJ5Y0tkRnNyRHhFbzdzNUVFOFptYUVmWDlCZWd2RFl2UGVKb3JW?oc=5",
    "image": null,
-   "candidate_id": 1
+   "candidate_id": 12
   },
   {
    "category": "Hospitality real estate",
-   "headline": "Fall asleep by the fire in Manhattan: the Aman New York hotel, from €2,663 a night",
-   "why": "",
-   "source": "La Revue des Hôtels",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aUJkOXNoajk4S3kwLXI5dWlZMU1aSWhIRXFJSVNPbHRDWWhGUVluWHhFM2gwa2h1X3RmazdoQ2FXTDIyNGhRaTNhcDdPUmdhVnZUYWtONE1hc1ZKTzNZN0xhc2x0amE5S0IyUmpkYXBQV3lSOXc?oc=5",
+   "headline": "Nomura refinances Ocean Drive hotel in Miami Beach with $53 million",
+   "why": "The loan shows a lender is still willing to finance Miami Beach hotels even with the 10-year Treasury yield at 5.06%.",
+   "source": "Commercial Observer",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUjJfclh6a05GMkZqMnRhbk1oMVZsV0c2S1dTQWpRd0V0cUZiMDNLTEVSMUQ1T2tYNGJNYVhvNm1YYjl0aFBWaEotM0hrMUlEN2ZWU1hybDhBQmE2a0RnM1BzRm5DSEpMM0dsVUtNV2tDeGJoNW1BemM2dWt3OW1YX0ktVHlZLVlTU2pHSQ?oc=5",
    "image": null,
-   "candidate_id": 2
+   "candidate_id": 11
   },
   {
    "category": "Commercial real estate",
-   "headline": "Paramus Park Mall Listed for Sale After Default on $120 Million Mortgage",
-   "why": "",
-   "source": "Jersey Digs",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdG1fdGNCeDc5bmFrZk1sSFcxeDd4TGFvUFFXSFVEMGNVd1JCZThsTFV4NE15b3oxY2VtSHl6ZWUtNzlnUWdzTkd1ZTNBYUl3NEdqRGtLRHNDbXBlT2ZYUHJKVm5iQTdG?oc=5",
-   "image": null,
-   "candidate_id": 16
-  },
-  {
-   "category": "Commercial real estate",
-   "headline": "Interest rate increases have further pressured commercial real estate prices, says Hessam Nadji",
-   "why": "",
+   "headline": "Rising interest rates are pushing commercial property prices lower, Hessam Nadji says",
+   "why": "Higher borrowing costs reduce what buyers can pay, which weighs on values but can open better entry prices for hotel buyers.",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzdBN0c2d1VOdDhWWUVlOGF1ek50a2xXRmlBQlZxcWN6WWJsUERnczRQT04xSXgzZ012ajVyS0h6REZDZTRkNXNwZFQ1ZWFBQnFiY2xiMFE5ODQ0MDlmdzBtdV9KUU9pSGdsNGVySjJ5UnoxU3B4dS16WEFQSkdfLWxRVUhvWUFhcVZKMGpXaEJXZEg1OF9SQV9IeUx5OUlGc2pDaHkyLUNYaEhwbC1qYWdVTjJoUVBRNlpmQkhEYnFadGc4UzkxUWhZaW4tTzRqWW9Z?oc=5",
    "image": null,
    "candidate_id": 17
   },
   {
-   "category": "U.S. news",
-   "headline": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-   "why": "",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WkJvQkNMS1VhRkxGcy00Mm5ydHdiTXJ0SGFxRUFCXy0wM1ZLd1BfZnNXcFpZajVCd18yLWczazdWeW5YYzd2NTlpRkhMRkZPUVlCZW9fanRNT09WS04zVF9ZdVNFSUp5NGdIc0tERDVfRXVVQk44aXFWLVg5QQ?oc=5",
+   "category": "Commercial real estate",
+   "headline": "Innisbrook Resort and Golf Club, home of the Valspar Championship, is sold",
+   "why": "The sale shows that large hospitality properties with a signature event are still changing hands.",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTQ0UF9JN2RtUTBtU1FxYkVqc25FTHBfb1FBbFpHWFgyVWFjbGVpdDBJa0R0amx0b2dyaVdsV1BvYkJlM0tYMmtfSTloQXlPTFY0cU9DV213M1dYSGRnZ2IxSTQ3UzRiYTVJbDBHRUgyQTladGZHZjJVUUxjUE5kQ2hxT0ZwWGhMY1M2cTlIN1FNQkVQRm9sZmsyVE5DaEhYQ3VjbA?oc=5",
    "image": null,
-   "candidate_id": 28
+   "candidate_id": 27
   },
   {
    "category": "U.S. news",
-   "headline": "Roundup: China EV deliveries in December 2026",
-   "why": "",
-   "source": "CnEVPost",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yVm1fRXBnVVR0ckVILXdmUHNMVDFiVkVyN2hqMWtsUHR1Nl9RNEx6b3ZFWW10dEVPTFViaThOMjR5VHYyNFA4Vl95S2dnNlVuVG9sSFgzZlVqanp0WF9NSTV5ZjdNWTNMMHRvTzhybEhqcUwzTHk0Rg?oc=5",
+   "headline": "U.S. stocks end 2026 with a fourth straight daily loss",
+   "why": "Falling stock prices can make affluent travelers more cautious, a risk for luxury room rates.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
    "image": null,
-   "candidate_id": 29
+   "candidate_id": 37
+  },
+  {
+   "category": "U.S. news",
+   "headline": "Tornado hits Altadena in Los Angeles as storm disrupts New Year celebrations",
+   "why": "Severe weather can disrupt holiday travel and adds to concerns over property damage and insurance costs.",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5",
+   "image": null,
+   "candidate_id": 36
   },
   {
    "category": "Global news",
-   "headline": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-   "why": "",
-   "source": "Dallas News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3NKX096bXM5U0w2UmJWYjk2c3A0R1V6WXRPNGVxMkNJVmRrWGs0R1hiUHRXZHo1SUZ6TTMyTDRMZUM1cTkzdEY4WE1SRklaUkhxOEVMd2E2TmluZXB1T1YtVUZJc3RUaDZ2Z29VR25PYVBublJXYXRHcGVncDBUTkRpWWpPQlVIaXE4ZGpxbVhvT2xPVG9XZGhCQnVOME1Hc1QxWmxnbVdUSHU5?oc=5",
+   "headline": "Crude oil jumps as Middle East tensions escalate",
+   "why": "Costlier oil can raise airfares and hotel operating costs, and could add to inflation already running at 3.73%.",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLW9fVG9pRjZjQTRybVFGdGtuVE1LUVJ6ZG9YQVNvYWN1YnZfZE5xRW9jejl4NTZ2XzdyRURuZDVQLUR4V2JMV2NrOW8zelNuZlBIaVE2RDhzYWZzanRRVURtSVNwVTNRM3ZSbFZtSjhBMVlhV3pZVUJCTHhQNVFzZ0xNR0pCWXFMOE5TNlluUnV5ODNGVGlSX2laRjhEUVlUWTM1bHNoR0hWLVdJMUIwWFdVRmNWV0tJTnl4eHQwekdNaEdOc1ZB0gHMAUFVX3lxTE1fMDdqME9KdGI3RTZHZG5FTE16UVllMmJwci1jT2F4WlI1eDc4enFnSS03MW5YTGJlcU1BdlFXeHdXdjgxbHZBdi1SVmVUbnhQTTROV3VDbENPTC1tZ1BnN3NFOWtiZFdJU1drR21WT241WDNlWDFPWHI2czUzQ0JVV2xqbVRWVXY3SmZJLW9yQ2pUQk1CVzRSZWs5OG5GeVhOZlhIRExfbjhTcmJ1ajgyZXdVb0JLM2RxZkxsX01Ka3FrYkFZcWVVcXAtcQ?oc=5",
    "image": null,
-   "candidate_id": 43
+   "candidate_id": 53
   },
   {
    "category": "Global news",
-   "headline": "3 Energy Stocks Investors Are Finding Through Oil And LNG Supply Risk",
-   "why": "",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejFZTGJKQktLSHhac2tCYmlLbmFOR09RTGNtYzBhT08wbEg2aGozTXVaXzQ0YV8xMXhqSE9rcThyU2tIY1FDTU1DTU9JSDVLcHk5OWVJbU5qVUFnWnZaX09leVNTQWZpVkUzY092MVpGZXpOM1BMQmNQcDFrN2N0M3hILTlzSW9XN1l0bHVscnp4VnAy?oc=5",
-   "image": null,
-   "candidate_id": 44
+   "headline": "Trump raises U.S. auto tariffs on Canada, escalating the trade war",
+   "why": "Wider trade tension could weigh on cross-border business and travel, and on North American growth.",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "candidate_id": 45
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.06%, up 3 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.25%, up 4 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Titus Albrecht - realxdata Co-founder and Former CEO, Moody’s Analytics CRE",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBMTI2cHNyUzZzWEliWjlic0NIVkEzVHQxeWF6SWQ1TTN6dzFqZjVUcEJDRUZCUGRIQVJ3TWRXOGtQVVJlR1hCLVd3?oc=5",
-    "source": "yespress.io"
-   },
-   {
-    "text": "Colonie Center lender files new foreclosure complaint - Albany Business Review",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1A2akVNNFVGSkE0ejRiM2k4b2NLN18wb0JNelVnQUJ0elNqb0w5UmhkbWJ2V1hkWkFkOE5wQy1USndFd0dULWFzd2kwUkVhTDdJN2tyZWVkOGlLNTg2S0YwWDVWcnZWaXZRMjVfOWMtb1l4UHpFN3ROcDF2WnV2Y3dwM0lTdnZFeGdFMXdLaVp6QkQzYlE?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Fayetteville-Springdale-Rogers, AR, 2. Raleigh-Cary, NC, 3. Cape Coral-Fort Myers, FL."
-   },
-   {
-    "text": "Biggest riser: Allentown-Bethlehem-Easton, PA-NJ, up 17 places to #41."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: Jupiter 69, Miami and Miami Beach 64, New York 58."
-   },
-   {
-    "text": "Signature events in the next 3 months: SXSW (Austin); San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "Alta scores $139M construction debt for “resort-style” student housing near University of Miami",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2ZRVXFwTFNzSmp4dkpJX21KbTBlV0M5Q1Bib0NaVHhqQjZfVU8tdFVkVmJpbzVHV252MThwWk9IVjdEYWdBeFV2TUNMbUloWmVCV1VEbF9sVnhxQmYxZHRVTlVWQlZsbGg5TF8zY2tKOEdUTDNjMGp2blVkWWpQSTBmUUJUVEpKZi1rWFNHbGFnOXloU1NSd3FFUzB6WHhK?oc=5",
-    "source": "The Real Deal"
-   },
-   {
-    "text": "Hotel Review: 1Hotel, Austin, Texas in the USA",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUlwQnZIOHlvVmtMWW9sN1pzOEx6YXFWckxYcTlTVFhLVGtQamxQdE5pM2R4WWxXbFdMUE1DMHN5V2ZWVENtWXloZlE1X3BEVmpvM0ZEUFFjM3dfcE9Yem1yRUstZHp4Qjc3RklucmR2YVY3Tm94bWFUNXk1WGFiTUhHWFdvMFRXTmNmMUhLLWtrZw?oc=5",
-    "source": "Luxury Lifestyle Magazine"
-   }
-  ],
-  "world": [
-   {
-    "text": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WkJvQkNMS1VhRkxGcy00Mm5ydHdiTXJ0SGFxRUFCXy0wM1ZLd1BfZnNXcFpZajVCd18yLWczazdWeW5YYzd2NTlpRkhMRkZPUVlCZW9fanRNT09WS04zVF9ZdVNFSUp5NGdIc0tERDVfRXVVQk44aXFWLVg5QQ?oc=5",
-    "source": "The New York Times"
-   },
-   {
-    "text": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3NKX096bXM5U0w2UmJWYjk2c3A0R1V6WXRPNGVxMkNJVmRrWGs0R1hiUHRXZHo1SUZ6TTMyTDRMZUM1cTkzdEY4WE1SRklaUkhxOEVMd2E2TmluZXB1T1YtVUZJc3RUaDZ2Z29VR25PYVBublJXYXRHcGVncDBUTkRpWWpPQlVIaXE4ZGpxbVhvT2xPVG9XZGhCQnVOME1Hc1QxWmxnbVdUSHU5?oc=5",
-    "source": "Dallas News"
-   }
-  ]
- }
+ ]
 }
