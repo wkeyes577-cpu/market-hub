@@ -1,39 +1,111 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T12:02:01+00:00",
- "generator": "ranked headlines (AI brief pending)",
+ "generated": "2027-01-02T12:11:24+00:00",
+ "generator": "claude",
+ "bulletins": {
+  "world": [
+   {
+    "text": "The U.S. and Israel struck Iran in a major escalation of the 10-month-old war.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "source": "Reuters"
+   },
+   {
+    "text": "Renewed strikes on Iran and Dubai are rattling oil markets.",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSmVzTDA0VTZuZWZtRnlKbWVWQmpQODVENFRhS1J1M2wwLUp6SjEwZWtHZDk4bWJwMktUYTdLdE1kYmQtZGwwd29reEl6d0pud3p0d200ZkVjRHJqMTZ2YzBmR1dQSEZadWdJR3REN3MxUFNGRmhPVnltSjZodktMYXotNk1ZWUQ3VlVuWUl2eWpyUWlVenRUZjRQbzZlNWRLbmFyck5JTGNvTC1HQy15TURfVGxmX25NbXM0Tm1zQWtVdWNsX0NUNzV2cUdfbk5XaklPam5rTThEZUY1N2hEVVFGZkVFQ2JlUDJNM0VRTGZTZWF2ZzktWC1DeHotN1lqZlBmZNIBigJBVV95cUxOTHFqajVJRGJITGlLdGFRdGVQQldDZXdFMkxVUGVWNUh6OEJucll0aDlhT2oyclVNcDNTX3hjNzRsUFAtNW1valdxZ3Y0Q3dXWjE3M2R2VmFWNkxjQ0h2ZW5Gb3pCY3lOd0M3S185V3QyeDRNblNyMi1uTkpFTDF4NjlaSlh5X2tNNVJXTWlfWVJyUWhrclFZVDdZMjFsVjd6NlZLTlRSejJ3VXFadDMwZi02U000b0t2dks2UHVhTmZiZWpCMUZiUzAxX3ZaTU0zZ0VreFlFQU5jMERzNWVXWnFuOFZub1pNcE5MRldidGxLTzI0Zldab01RYjdHeVFFcnpjcEZXUUJwZw?oc=5",
+    "source": "Livemint"
+   },
+   {
+    "text": "President Trump faces a fight with Congress over the renewed Iran war, a BBC analysis says.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+   }
+  ],
+  "hosp": [
+   {
+    "text": "A New York hotel group filed for Chapter 11 bankruptcy.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5",
+    "source": "TheStreet"
+   },
+   {
+    "text": "U.S. hotel RevPAR was $95.32 in the week ending December 5, up 3.8% from a year earlier, with occupancy at 57.8%."
+   },
+   {
+    "text": "The luxury hotel pipeline hit a record 108 projects in Q3 2026, up 14% from a year earlier."
+   }
+  ],
+  "cre": [
+   {
+    "text": "More banks are tightening CRE lending standards: a net 8.8%, up 20.1 points from last quarter."
+   },
+   {
+    "text": "Listed real estate (VNQ) fell 3.29% this week to $94.81."
+   },
+   {
+    "text": "The lender on Colonie Center filed a new foreclosure complaint.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1A2akVNNFVGSkE0ejRiM2k4b2NLN18wb0JNelVnQUJ0elNqb0w5UmhkbWJ2V1hkWkFkOE5wQy1USndFd0dULWFzd2kwUkVhTDdJN2tyZWVkOGlLNTg2S0YwWDVWcnZWaXZRMjVfOWMtb1l4UHpFN3ROcDF2WnV2Y3dwM0lTdnZFeGdFMXdLaVp6QkQzYlE?oc=5",
+    "source": "The Business Journals"
+   }
+  ],
+  "economy": [
+   {
+    "text": "The 10-year Treasury yield is 5.06%, up 3 bp this week."
+   },
+   {
+    "text": "The Fed funds target range is 4.00% to 4.25%; the next Fed meeting is January 26-27."
+   },
+   {
+    "text": "Headline CPI inflation is 3.73%, up 0.02 points from the prior month; unemployment is 4.0%."
+   }
+  ],
+  "emerging": [
+   {
+    "text": "Top emerging metros: Fayetteville-Springdale-Rogers, AR; Raleigh-Cary, NC; and Cape Coral-Fort Myers, FL."
+   },
+   {
+    "text": "Allentown-Bethlehem-Easton, PA-NJ is the biggest riser, up 17 places to #41."
+   }
+  ],
+  "experiences": [
+   {
+    "text": "Jupiter has the highest experiences score at 69, followed by Miami and Miami Beach at 64 and New York at 57."
+   },
+   {
+    "text": "Events in the next 3 months include SXSW in Austin, the San Antonio Stock Show & Rodeo and New York Fashion Week."
+   }
+  ]
+ },
  "bullets": [
   {
    "category": "Hospitality real estate",
-   "headline": "SUV crashes into exterior wall of Courtyard Marriott hotel in Miami",
-   "why": "",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGFTRDhtZU1SdTFzZVFlMUdGODA0eGt3bGJ6eFBaNlBtOG5qN3J1ZVZ5elk0VXJqRG5RQ3FHVTg5dU85QTFtemNLXzNxN3RDY2VIc1g0Zi1tYkpoakY1ZUdLdk1xU3BDTnJGT2ZvUjVOUV9DOHg0RU9oczY5cGZZQlVsTTRVVFJDSDhhNGxKaTBmUUNjcGduYzA1NGhIWDN4REotY2FVWGxXQlZXbXg3NA?oc=5",
+   "headline": "New York hotel group files for Chapter 11 bankruptcy",
+   "why": "A bankruptcy can lead to restructured debt or hotel sales, so it is worth watching for openings in a core market.",
+   "source": "TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5",
    "image": null,
-   "candidate_id": 1
+   "candidate_id": 5
   },
   {
    "category": "Hospitality real estate",
-   "headline": "Fall asleep by the fire in Manhattan: the Aman New York hotel, from €2,663 a night",
-   "why": "",
-   "source": "La Revue des Hôtels",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aUJkOXNoajk4S3kwLXI5dWlZMU1aSWhIRXFJSVNPbHRDWWhGUVluWHhFM2gwa2h1X3RmazdoQ2FXTDIyNGhRaTNhcDdPUmdhVnZUYWtONE1hc1ZKTzNZN0xhc2x0amE5S0IyUmpkYXBQV3lSOXc?oc=5",
+   "headline": "Iconic New York hotel to close for at least four years",
+   "why": "A long closure takes rooms out of a core market, which could help competing hotels while it lasts.",
+   "source": "Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWdabjJnLXlFYTFVYUkxMmNDd2ptcVRZS29YUk01a3VWQWxFdF9sUEJCV2h2YWZMaVdvYk42ZWh2N3paS0JxaGVvYjdFSzd0a1Y1UFVuUlh2RzAwemxmWWY3LW0zdHdianRlSVNNQVpvbXVZYXluRFE1WHFnNllaXzFPOEhmeXVxWV9FSFYxNHRqNDFwWEtBclVsSjVrOXR6akM2MEdn?oc=5",
    "image": null,
-   "candidate_id": 2
+   "candidate_id": 8
   },
   {
    "category": "Commercial real estate",
-   "headline": "Countdown to Budget: Real estate sector seeks affordability push, tax relief, and investment reforms",
-   "why": "",
-   "source": "Fortune India",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS0prdTRzaGdNbU9SRW84VnQ0bWRqeHJHUnhzckRsLTB5Sl9IWXVCdUJKWmgzVkh3cUNDUzdzRWVRblpsMHZfRnNQdmJLdWZRVlFpQkZZMENXLWxSM3pFNWd1UmJwU2t3MkF4R1VaaWZFSzMxYThNMTd5UzZrZVVfV0VoWFNaUGZmUG1GNy0tdEdIVlpTWm9ER01MN1VSbjQ1NXhwbjVVWDljNmh2amJXcVM2UzJ3X21uUmQtZ3JyRXV3cXJvQmxDaEtJbTEzUGd3TTc3TlE4TGI3X2xjNFHSAesBQVVfeXFMTzZ0SDlBd01IbmZCMEp0a2dyS21oVjdXZlVUUURYaW9SeTRWUzV1TGROVHNPdF93Yk5ZMHB3TXloWGtSQnpmbkM3V2lpTFlnUjhGTjc1WlBaR3FxU0xlLV9zYnZteXVwdV9JdkwwMWpkcmdyNUhGN0MtOUlEcklfT0hpdlNkU2RpVjVQWEtpNEtxVkltTGEzRUVkY05saTQwSEtSVTd3czBVc2xlek8teXBEYTNQckJEbkpzOFFfUFlWYk45Q3NLdFcxS25mcGNMcjRXbDhjWDVaT2FtcXQzbFF0eGpjMjk2eEtTTQ?oc=5",
+   "headline": "Eyal Ofer buys Verizon-leased North Carolina office for $40.5 million",
+   "why": "The purchase shows private capital is still buying leased property with the 10-year Treasury yield at 5.06%.",
+   "source": "Billionaires.Africa",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVmo3Sm9vU3k5OGxJQmpZb1oyZnU0bl9xM2ZxSXlmWFhSVTJGNmlJXzNJbFdMS1EwYW9aLXBKU01RYWVfSkpMOWJ0WGRleTA2TG9mY1FJd1B2cU55T3BDVlBKbXh5cVBrbW9QcDZKQ0FWUDdNWDdOdEttdE5GVDdFVjFQVm9La2d4aldzbXk5eFdCVHhwOXc0c0FuQ2Q3MkxFUkNvUThBdTMxelZMUzVpcjVONWtxSlpjUGJMQW8tVlNueGhjWUZfUlRZNA?oc=5",
    "image": null,
-   "candidate_id": 16
+   "candidate_id": 27
   },
   {
    "category": "Commercial real estate",
-   "headline": "Final price revealed for sale of Seattle's US Bank Center tower",
-   "why": "",
+   "headline": "Final sale price revealed for Seattle's US Bank Center tower",
+   "why": "A confirmed price on a major downtown tower gives investors a fresh marker for large-asset values.",
    "source": "The Business Journals",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWp2VkRCS0Q4dkFmclNmVXV6LUJGTkloS2J6YVgyTUl1bTdrbU9vdjhuSXo0aU5ycmpmdTBxbnQxVzNxTDRjRDhET0o2Q19wY29Ic3dHU3NxMjIxWmNQczNGNEoxZGZpSW1lZjZMN21DcDgzYm1vT3M4OUJCRkppWDJJdFloeTVFRXYtMWhudVUyTFJLTzd3X3ZDbC1EWkZxUUJiWVBB?oc=5",
    "image": null,
@@ -41,8 +113,8 @@
   },
   {
    "category": "U.S. news",
-   "headline": "US, Israel strike Iran in major escalation of 10-month-old war",
-   "why": "",
+   "headline": "U.S. and Israel strike Iran, escalating a 10-month-old war",
+   "why": "A wider war could unsettle markets and international travel, both of which matter to luxury hotel demand.",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
    "image": null,
@@ -50,106 +122,30 @@
   },
   {
    "category": "U.S. news",
-   "headline": "Iran retaliates across Middle East after US and Israel reignite war",
-   "why": "",
-   "source": "CNN",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
+   "headline": "Homebuilder sentiment falls to a 15-year low",
+   "why": "The gloom extends to custom luxury homebuilders, with the 30-year mortgage rate at 7.25%.",
+   "source": "NPR",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
    "image": null,
-   "candidate_id": 29
+   "candidate_id": 36
   },
   {
    "category": "Global news",
-   "headline": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?",
-   "why": "",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSmVzTDA0VTZuZWZtRnlKbWVWQmpQODVENFRhS1J1M2wwLUp6SjEwZWtHZDk4bWJwMktUYTdLdE1kYmQtZGwwd29reEl6d0pud3p0d200ZkVjRHJqMTZ2YzBmR1dQSEZadWdJR3REN3MxUFNGRmhPVnltSjZodktMYXotNk1ZWUQ3VlVuWUl2eWpyUWlVenRUZjRQbzZlNWRLbmFyck5JTGNvTC1HQy15TURfVGxmX25NbXM0Tm1zQWtVdWNsX0NUNzV2cUdfbk5XaklPam5rTThEZUY1N2hEVVFGZkVFQ2JlUDJNM0VRTGZTZWF2ZzktWC1DeHotN1lqZlBmZNIBigJBVV95cUxOTHFqajVJRGJITGlLdGFRdGVQQldDZXdFMkxVUGVWNUh6OEJucll0aDlhT2oyclVNcDNTX3hjNzRsUFAtNW1valdxZ3Y0Q3dXWjE3M2R2VmFWNkxjQ0h2ZW5Gb3pCY3lOd0M3S185V3QyeDRNblNyMi1uTkpFTDF4NjlaSlh5X2tNNVJXTWlfWVJyUWhrclFZVDdZMjFsVjd6NlZLTlRSejJ3VXFadDMwZi02U000b0t2dks2UHVhTmZiZWpCMUZiUzAxX3ZaTU0zZ0VreFlFQU5jMERzNWVXWnFuOFZub1pNcE5MRldidGxLTzI0Zldab01RYjdHeVFFcnpjcEZXUUJwZw?oc=5",
+   "headline": "Oil could top $100 again after Iran strikes, analysts say",
+   "why": "Costlier oil can raise airfares and hotel operating costs, and could add to inflation already running at 3.73%.",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFd0bjRDbE5feVZUeGVXSDVjeW9uckFEZkdweFVTN05XRHRUd3pta3NOVENCVkRVTGNsc2tqSjJwN0hFb195U1FRZTZ0NnBXR3EtSXdMcEJLSngxT1pFTTBOOWp0X0J2eEtDVjZMNnQwMThUUldCRXRGNEM3S240TUx3ZjdncGtGUHV5Z3RaUjdGbjlKNGxWelVaMnczRW9JdTlFZdIBqgFBVV95cUxNSWcxczBTV0ItWWppMzVZMDUxN1BhTzkxSzhFMURvT0dma1lJeVZFN0lSUWc5bVpGRDJWYk5mOGpGTGNJUG1lVzFUWGgxUXJ2ZjB0b3pJam5JbE9VZWJGVnlWQTlzMWV2dWVtWG5xTDE5VUFRZmZRM2hqTjgyMkQ0STBTa3ZGM3o4a0dnQ0EySzJOTHBsb1pXUHV5WE5tZWp3VmR5cm1uNkNsdw?oc=5",
    "image": null,
-   "candidate_id": 43
+   "candidate_id": 53
   },
   {
    "category": "Global news",
-   "headline": "Tehran stocks plunge as renewed war rattles Iranian markets",
-   "why": "",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzaS0tbGt6UjQ5cjNpd2xqeVN6cVFDSC10cjRwN0tVd2owMk5FWGFFdWU4LWx0VnJWWTFNTENMS0RQRURNaDBNaE52NTdReTFBYUE?oc=5",
-   "image": null,
-   "candidate_id": 44
+   "headline": "Middle East conflict could push world closer to recession, economist warns",
+   "why": "Mohamed El-Erian says higher energy costs and mortgage rates are almost inevitable if the escalation continues, a risk to travel demand and financing.",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+   "candidate_id": 51
   }
- ],
- "bulletins": {
-  "economy": [
-   {
-    "text": "Fed funds target range: 4.00% to 4.25%; next Fed meeting Jan 26-27, 2027."
-   },
-   {
-    "text": "10-year Treasury yield: 5.06%, up 3 bp this week."
-   },
-   {
-    "text": "30-year mortgage rate (Freddie Mac): 7.25%, up 4 bp this week."
-   }
-  ],
-  "cre": [
-   {
-    "text": "Sanford “Sandy” Sigal - Founder, Chairman, President and CEO, NewMark Merrill Companies",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51UDVFOTlJUHhHbVBJbDA1aWlZM1lra2dlZFdteDJzanZ4dDl0VWJsSXNIaGhyNERfVXFaSmxkUExTNzM5cXc?oc=5",
-    "source": "yespress.io"
-   },
-   {
-    "text": "Colonie Center lender files new foreclosure complaint - Albany Business Review",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1A2akVNNFVGSkE0ejRiM2k4b2NLN18wb0JNelVnQUJ0elNqb0w5UmhkbWJ2V1hkWkFkOE5wQy1USndFd0dULWFzd2kwUkVhTDdJN2tyZWVkOGlLNTg2S0YwWDVWcnZWaXZRMjVfOWMtb1l4UHpFN3ROcDF2WnV2Y3dwM0lTdnZFeGdFMXdLaVp6QkQzYlE?oc=5",
-    "source": "The Business Journals"
-   },
-   {
-    "text": "CRE loan delinquency rate (banks): 1.48%, down 0.04 pp from last quarter."
-   }
-  ],
-  "emerging": [
-   {
-    "text": "Top emerging metros: 1. Fayetteville-Springdale-Rogers, AR, 2. Raleigh-Cary, NC, 3. Cape Coral-Fort Myers, FL."
-   },
-   {
-    "text": "Biggest riser: Allentown-Bethlehem-Easton, PA-NJ, up 17 places to #41."
-   }
-  ],
-  "experiences": [
-   {
-    "text": "Highest experiences scores: Jupiter 69, Miami and Miami Beach 64, New York 57."
-   },
-   {
-    "text": "Signature events in the next 3 months: SXSW (Austin); San Antonio Stock Show & Rodeo (San Antonio); Spurs home season (San Antonio); New York Fashion Week (New York)."
-   }
-  ],
-  "hosp": [
-   {
-    "text": "U.S. hotels, week ending 2026-12-05: RevPAR $95.32 (+3.8% y/y), occupancy 57.8%, ADR $165.02."
-   },
-   {
-    "text": "SUV crashes into exterior wall of Courtyard Marriott hotel in Miami",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGFTRDhtZU1SdTFzZVFlMUdGODA0eGt3bGJ6eFBaNlBtOG5qN3J1ZVZ5elk0VXJqRG5RQ3FHVTg5dU85QTFtemNLXzNxN3RDY2VIc1g0Zi1tYkpoakY1ZUdLdk1xU3BDTnJGT2ZvUjVOUV9DOHg0RU9oczY5cGZZQlVsTTRVVFJDSDhhNGxKaTBmUUNjcGduYzA1NGhIWDN4REotY2FVWGxXQlZXbXg3NA?oc=5",
-    "source": "WPLG Local 10"
-   },
-   {
-    "text": "76-year-old man with abdominal pain at hotel lobby, Washington DC",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFF2ZUw3cmMzZ21ybGxnMkhIaDMzbkpCcGJFQ0RJc2M4elFFak5OMXVCVmdmb0d2YUZzel9KeGROdzBNS0Exdzc3SjdPR3FjdVlYbGdlTnpxWldtR0E3YnRBMGg3LTZGNFhvbms1dV92M01icENGT0tLRFFKc3ROM1p4VHhaUGRSWVo2aUcza2U4RDE0RXd6YjdSVlRIRUtnVEdNcGJKYzBCS0I1VFZYSXFjTjJfcW1FOUJoUllqWjlEeHM?oc=5",
-    "source": "NewsBreak: Local News & Alerts"
-   }
-  ],
-  "world": [
-   {
-    "text": "US, Israel strike Iran in major escalation of 10-month-old war",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-    "source": "Reuters"
-   },
-   {
-    "text": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-   },
-   {
-    "text": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSmVzTDA0VTZuZWZtRnlKbWVWQmpQODVENFRhS1J1M2wwLUp6SjEwZWtHZDk4bWJwMktUYTdLdE1kYmQtZGwwd29reEl6d0pud3p0d200ZkVjRHJqMTZ2YzBmR1dQSEZadWdJR3REN3MxUFNGRmhPVnltSjZodktMYXotNk1ZWUQ3VlVuWUl2eWpyUWlVenRUZjRQbzZlNWRLbmFyck5JTGNvTC1HQy15TURfVGxmX25NbXM0Tm1zQWtVdWNsX0NUNzV2cUdfbk5XaklPam5rTThEZUY1N2hEVVFGZkVFQ2JlUDJNM0VRTGZTZWF2ZzktWC1DeHotN1lqZlBmZNIBigJBVV95cUxOTHFqajVJRGJITGlLdGFRdGVQQldDZXdFMkxVUGVWNUh6OEJucll0aDlhT2oyclVNcDNTX3hjNzRsUFAtNW1valdxZ3Y0Q3dXWjE3M2R2VmFWNkxjQ0h2ZW5Gb3pCY3lOd0M3S185V3QyeDRNblNyMi1uTkpFTDF4NjlaSlh5X2tNNVJXTWlfWVJyUWhrclFZVDdZMjFsVjd6NlZLTlRSejJ3VXFadDMwZi02U000b0t2dks2UHVhTmZiZWpCMUZiUzAxX3ZaTU0zZ0VreFlFQU5jMERzNWVXWnFuOFZub1pNcE5MRldidGxLTzI0Zldab01RYjdHeVFFcnpjcEZXUUJwZw?oc=5",
-    "source": "Livemint"
-   }
-  ]
- }
+ ]
 }
